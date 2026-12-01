@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-01T22:29:09.125951+08:00",
+ "generated_at": "2026-12-02T00:31:33.564095+08:00",
  "sources": [
   {
    "id": "cna",
    "name": "中央社",
    "ok": true,
-   "count": 76,
+   "count": 74,
    "via_fallback": false,
    "errors": []
   },
@@ -21,7 +21,7 @@
    "id": "udn",
    "name": "聯合新聞網",
    "ok": true,
-   "count": 99,
+   "count": 92,
    "via_fallback": true,
    "errors": []
   },
@@ -37,7 +37,7 @@
    "id": "chinatimes",
    "name": "中時新聞網",
    "ok": true,
-   "count": 99,
+   "count": 100,
    "via_fallback": true,
    "errors": []
   },
@@ -77,7 +77,7 @@
    "id": "mirror",
    "name": "鏡週刊",
    "ok": true,
-   "count": 135,
+   "count": 136,
    "via_fallback": false,
    "errors": []
   },
@@ -92,10 +92,12 @@
   {
    "id": "storm",
    "name": "風傳媒",
-   "ok": true,
-   "count": 100,
-   "via_fallback": true,
-   "errors": []
+   "ok": false,
+   "count": 0,
+   "via_fallback": false,
+   "errors": [
+    "fallback: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:storm.mg%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+   ]
   },
   {
    "id": "newtalk",
