@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-03T20:39:43.051418+08:00",
+ "generated_at": "2026-12-03T22:32:34.255769+08:00",
  "sources": [
   {
    "id": "cna",
    "name": "中央社",
    "ok": true,
-   "count": 71,
+   "count": 73,
    "via_fallback": false,
    "errors": []
   },
@@ -21,7 +21,7 @@
    "id": "udn",
    "name": "聯合新聞網",
    "ok": true,
-   "count": 95,
+   "count": 99,
    "via_fallback": true,
    "errors": []
   },
@@ -37,7 +37,7 @@
    "id": "chinatimes",
    "name": "中時新聞網",
    "ok": true,
-   "count": 100,
+   "count": 99,
    "via_fallback": true,
    "errors": []
   },
@@ -69,7 +69,7 @@
    "id": "ebc",
    "name": "東森新聞",
    "ok": true,
-   "count": 9,
+   "count": 7,
    "via_fallback": false,
    "errors": []
   },
@@ -93,17 +93,19 @@
    "id": "storm",
    "name": "風傳媒",
    "ok": true,
-   "count": 97,
+   "count": 96,
    "via_fallback": true,
    "errors": []
   },
   {
    "id": "newtalk",
    "name": "新頭殼",
-   "ok": true,
-   "count": 93,
-   "via_fallback": true,
-   "errors": []
+   "ok": false,
+   "count": 0,
+   "via_fallback": false,
+   "errors": [
+    "fallback: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:newtalk.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+   ]
   },
   {
    "id": "nownews",
