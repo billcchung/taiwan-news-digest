@@ -1,9 +1,9 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T04:24:23.672519+08:00",
+ "generated_at": "2026-12-05T06:23:57.061198+08:00",
  "events": [
   {
-   "id": "17b0ab451619",
+   "id": "8c32637ff600",
    "title": "黃仁勳赴國會閉門約談　議員：再延長2小時",
    "outlet_count": 13,
    "outlets": [
@@ -21,27 +21,37 @@
     "tvbs",
     "udn"
    ],
-   "article_count": 211,
-   "first_seen": "2026-12-02T05:01:00+08:00",
-   "last_updated": "2026-12-05T04:12:04+08:00",
+   "article_count": 121,
+   "first_seen": "2026-12-02T06:38:00+08:00",
+   "last_updated": "2026-12-04T23:30:08+08:00",
    "tags": [
     "黃仁勳"
    ],
    "claims": [
     {
-     "type": "金額",
+     "type": "金額（美元）",
      "agree": false,
-     "outlet_count": 8,
+     "outlet_count": 2,
      "values": [
       {
-       "value": "4萬元",
+       "value": "10兆美元",
        "outlets": [
-        "今日新聞",
-        "公視新聞",
-        "自由時報",
         "風傳媒"
        ]
       },
+      {
+       "value": "550萬美元",
+       "outlets": [
+        "自由時報"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "金額",
+     "agree": true,
+     "outlet_count": 3,
+     "values": [
       {
        "value": "412億元",
        "outlets": [
@@ -49,155 +59,11 @@
         "新頭殼",
         "聯合新聞網"
        ]
-      },
-      {
-       "value": "7500億元",
-       "outlets": [
-        "三立新聞網"
-       ]
       }
      ]
     }
    ],
    "articles": [
-    {
-     "title": "川普出席台積電亞利桑那州擴廠動土　美晶片製造回流關鍵計畫",
-     "link": "https://ec.ltn.com.tw/article/breakingnews/5663551",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-05T04:12:04+08:00",
-     "description": "美國總統川普今天出席台積電亞利桑那州廠第5期工程動土典禮，這是承諾投資額達2650億美元計畫的一環。這項投資已經成為華府推動先進晶片製造回流美國的試金石。\n \n路透社報導，台積電董事長暨總裁...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "OpenAI財務拉警報？年化營收落後目標兩成　7500億算力支出成重擔",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBLY3dVNmxudk9haXBub21fNlJWaDM4TUxJM1B3Q3pFa2F0V0xVREVFeTE5eXhPTXdFaWRwaHVLYWd6dmFzOWMzONIBTEFVX3lxTFBBRVJpT21oS1pXdlVqRGV5VWp3TENySWE3Vk9vdEU5aEV4T2l4ZG5qYlVNVk44cHZuTW5IUTdjQ1FjdTN5d01tcUUtY3I?oc=5",
-     "source": "setn",
-     "source_name": "三立新聞網",
-     "published": "2026-12-05T03:10:00+08:00",
-     "description": "OpenAI財務拉警報？年化營收落後目標兩成　7500億算力支出成重擔  三立新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "特斯拉股東年會... 馬斯克談AI願景避談合併案| 全球財經| 全球",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OaUx6R1FmTUljSDJoMXU4cUhUcUFVWThMaGRCc1JOTTREM2dGY2VOcHlVMVd3dHBHcVQwY0NzaXliNWd6OXhVbm5iVmtTcnMx?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-05T02:23:07+08:00",
-     "description": "特斯拉股東年會... 馬斯克談AI願景避談合併案| 全球財經| 全球  UDN",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "台積電亞利桑那擴廠動土典禮 美國總統川普出席致詞",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UcnJJbWh6RFIzUXZjdzd3bEswcFYzTi1OMW5GMEI4VGlsT0ZneWdRcDM0bHhJck4tajhjdE0xYlgyLWFTN3BwendVY3JpcjF60gFWQVVfeXFMTzBvYWo1RkJpWjJYOGgtRzkwUG5hcGRLV294T2ZaMkp3OGlKcW5IRm02a2ZHQTZibVdTX2RDcGEycXlGaHp5anR6Yk1fWEJpMWFaUlIyN0E?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-05T01:57:49+08:00",
-     "description": "台積電亞利桑那擴廠動土典禮 美國總統川普出席致詞  UDN",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "OpenAI營收成長停滯獲利疑慮引爆市場新賣壓| 全球財經| 全球",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xal9weUpVZDJZZ3pmeDBDT0JWckVaRWpjWVJpNW9rU1Q5aXFkMHlLbDVVdlMzMGtPMEJtWm5ZY2MwSFI3czdYWTA3Y2E0ampT?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-05T01:19:24+08:00",
-     "description": "OpenAI營收成長停滯獲利疑慮引爆市場新賣壓| 全球財經| 全球  UDN",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "川普曝台積電可能赴德州設廠！　再挺黃仁勳：沒看到違法跡象",
-     "link": "https://www.ettoday.net/news/20261205/3283711.htm",
-     "source": "ettoday",
-     "source_name": "ETtoday",
-     "published": "2026-12-05T01:00:00+08:00",
-     "description": "美國總統川普（Donald Trump）4日啟程前往亞利桑那州鳳凰城，參加台積電擴廠動土典禮，並將與台積電董事長暨總裁魏哲家會面。他也再度力挺輝達創辦人黃仁勳（Jensen Huang），直言未發現其有違法跡象，希望國會聽證會早日落幕，讓黃仁勳回到工作崗位。\n\n 《詳全文...》",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
-     }
-    },
-    {
-     "title": "川普力挺黃仁勳 搬出魏哲家撐腰「他也會說黃最聰明」",
-     "link": "https://news.ebc.net.tw/news/world/583967",
-     "source": "ebc",
-     "source_name": "東森新聞",
-     "published": "2026-12-05T00:25:16.676250+08:00",
-     "description": "川普4日赴亞利桑那出席台積電第5期擴廠動土並會面魏哲家，出發前再挺黃仁勳是「晶片界貝比魯斯」，並預告魏哲家也會認同黃仁勳是最聰明的人。",
-     "category": "world",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "scraper",
-      "category": "world",
-      "feed_url": "https://news.ebc.net.tw/realtime"
-     }
-    },
-    {
-     "title": "AI類股全倒！輝達延後提交財報文件早盤重摔9％  台積電ADR跌5％",
-     "link": "https://ec.ltn.com.tw/article/breakingnews/5663535",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-05T00:12:49+08:00",
-     "description": "在網路媒體《Semafor》披露，輝達預料將延後提交其季度財報文件（10-Q）後，人工智慧（AI）類股承壓，費城半導體4日早盤暴跌6.8%、輝達重挫逾9%，台積電ADR跌近5%...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
     {
      "title": "川普再挺黃仁勳！稱「沒看到犯罪行為」 喊話國會：讓他回去工作",
      "link": "https://ec.ltn.com.tw/article/breakingnews/5663526",
@@ -216,27 +82,162 @@
      }
     },
     {
-     "title": "川普將赴台積電亞利桑那廠會魏哲家　稱沒看到黃仁勳違法跡象",
-     "link": "https://www.cna.com.tw/news/aopl/202612040321.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-04T23:16:32+08:00",
-     "description": "（中央社記者侯姿瑩華盛頓4日專電）美國總統川普今天將前往亞利桑那州鳳凰城，出席台積電擴廠動土典禮。他在出發前表示，將會晤台積電董事長暨總裁魏哲家，魏哲家被視為製造晶片的最頂尖人物；川普也說，沒看到輝達執行長黃仁勳的違法跡象，盼國會聽證會早點結束，讓黃重返工作。",
-     "author": "侯姿瑩",
+     "title": "川普喊話國會快結束聽證會力挺黃仁勳：沒看到犯罪證據| 國際",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Ub3h5R21vQ0hTbkVaam91WGxCRVB2Ynl3MktmR2tfZzl5cFZsRWR0azVORnpITmdtbG5MWHhiMmIxNEFCQzBVWQ?oc=5",
+     "source": "setn",
+     "source_name": "三立新聞網",
+     "published": "2026-12-04T23:16:00+08:00",
+     "description": "川普喊話國會快結束聽證會力挺黃仁勳：沒看到犯罪證據| 國際  三立新聞",
      "metadata": {
       "schema_version": 1,
       "author": {
-       "name": "侯姿瑩",
-       "source": "description"
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "川普喊話國會快結束聽證會　力挺黃仁勳：沒看到犯罪證據",
+     "link": "https://www.mirrormedia.mg/story/20261204edi081",
+     "source": "mirror",
+     "source_name": "鏡週刊",
+     "published": "2026-12-04T22:41:00+08:00",
+     "description": "",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
       },
       "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/intworld"
+      "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
+     }
+    },
+    {
+     "title": "聖嬰現象史上最強！11月全球氣溫首度單月突破升溫2度，世界氣象組織：找不到更強烈的形容詞| BBC News 中文 | 新聞",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DTEQ3Y01xa2otbGJyUGdtZnRxRUFYcWdKV0ZEa0FhVlA5ZWk1T2FfelZQSFM3YXhxSzFjTDd2bFhDQVJfWjNib1A2NjNnZw?oc=5",
+     "source": "storm",
+     "source_name": "風傳媒",
+     "published": "2026-12-04T22:06:00+08:00",
+     "description": "聖嬰現象史上最強！11月全球氣溫首度單月突破升溫2度，世界氣象組織：找不到更強烈的形容詞| BBC News 中文 | 新聞  風傳媒",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:storm.mg%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "老黃麻煩大了？遭控國會作證說謊 美議員撂話：這是重罪",
+     "link": "https://ec.ltn.com.tw/article/breakingnews/5663423",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-04T21:58:16+08:00",
+     "description": "〔財經頻道／綜合報導〕美國參議院銀行委員會民主黨首席議員華倫（Elizabeth Warren）在聽證會後提出嚴重指控，直言黃仁勳顯然對國會說謊，「這是重罪！」她更透露，將與委員會其他成員討論，...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "黃仁勳國會聽證後風暴未歇！CNBC：輝達股價恐陷停滯，未來還有更多調查等著他| 李靖棠| 新聞",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoOWw2UGF2cVhaaGExVUZhRlcwbHFFWWJlb252eW5DcFlJczZnbVRITmlORGliTEx6UkxqNGFhUm8xcGlCZWJobERnQ0E1dw?oc=5",
+     "source": "storm",
+     "source_name": "風傳媒",
+     "published": "2026-12-04T21:40:00+08:00",
+     "description": "黃仁勳國會聽證後風暴未歇！CNBC：輝達股價恐陷停滯，未來還有更多調查等著他| 李靖棠| 新聞  風傳媒",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:storm.mg%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "海納百川》從黃仁勳國會作證 看中美AI晶片競爭（李其澤）",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UVEZyWVZacWs0MmtnVzNSYVlRdjRKSFBDaG91RE1ZZmFNLUJWTjlaMWJOMmpyVG9mSGJra1pBWEZSVFJ5U3FrYlktRU41dzJ2cUd2dFJWRnhLOF9fdjhvek9IYU5Mc3c?oc=5",
+     "source": "chinatimes",
+     "source_name": "中時新聞網",
+     "published": "2026-12-04T19:39:37+08:00",
+     "description": "海納百川》從黃仁勳國會作證 看中美AI晶片競爭（李其澤）  中時新聞網",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "台積電在美擴廠動土 紐約證交所最新開盤｜原音呈現LIVE",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41NjZsSDNRTW91YldrTlN6N04ybFVVLWpqVkZYZ2ZTaE9PT1lQQWlVVGp2MmNhSjdTU2tjTHF3UjcxanJwUGVDR3N4R000WURDOHBobHh3?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-04T19:12:53+08:00",
+     "description": "台積電在美擴廠動土 紐約證交所最新開盤｜原音呈現LIVE  TVBS新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "外資賣超412億調節主動中信台灣收益逾12萬張居冠| 股市要聞| 股市",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1N0hVNFN4UzhWd1dEUmFZVHcxdERvaC1SZE16NTNNRWMwWEFyc1haeWJDX19FYnlTdkJwbkp4eG9ZTExJVmlfM0JmM0R4MnA1?oc=5",
+     "source": "udn",
+     "source_name": "聯合新聞網",
+     "published": "2026-12-04T18:44:18+08:00",
+     "description": "外資賣超412億調節主動中信台灣收益逾12萬張居冠| 股市要聞| 股市  UDN",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "外資賣超412億！這檔ETF狂砍12萬張 0050也倒貨",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA0RVZvMF92Rkw1VHlZZGxKRmpIZi1ZRkY4NW50TW5lQU9tLV9Jbmd0cU8xOE5STHNmZE5EMTFGaTRDTVdVNmpYcnY2d2RRSTg?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-04T18:35:00+08:00",
+     "description": "外資賣超412億！這檔ETF狂砍12萬張 0050也倒貨  TVBS新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
     }
    ]
   },
   {
-   "id": "7e6e6bc8ffb8",
+   "id": "a98436457834",
    "title": "巴菲特Warren Buffett辭世享壽96歲　波克夏海瑟威證實",
    "outlet_count": 13,
    "outlets": [
@@ -254,7 +255,7 @@
     "tvbs",
     "udn"
    ],
-   "article_count": 311,
+   "article_count": 324,
    "first_seen": "2026-12-02T07:08:21+08:00",
    "last_updated": "2026-12-04T22:37:18+08:00",
    "tags": [],
@@ -262,14 +263,13 @@
     {
      "type": "金額",
      "agree": false,
-     "outlet_count": 8,
+     "outlet_count": 7,
      "values": [
       {
        "value": "5800億元",
        "outlets": [
         "中時新聞網",
-        "鏡週刊",
-        "風傳媒"
+        "鏡週刊"
        ]
       },
       {
@@ -392,6 +392,23 @@
      }
     },
     {
+     "title": "明天天氣／日夜溫差大！周日超熱恐飆破高溫紀錄　下周三變天轉涼",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90aEl4akNPRHFTazNQajlqTVlSdVdFQXRSSnZqQjRnNE5Xa3FUUEk4ZHBMM1MwYkthVEFYSXB4NEFIajdzYVlWNjJCRC1PbWhXcFHSAVJBVV95cUxPdGhJeGpDT0RxU2szUGo5ak1ZUnVXRUF0Ukp2akI0ZzROV2txVFBJOGRwTDNTMGJLYVRBWElweDRBSGo3c2FZVjYyQkQtT21oV3BR?oc=5",
+     "source": "nownews",
+     "source_name": "今日新聞",
+     "published": "2026-12-04T22:00:20+08:00",
+     "description": "明天天氣／日夜溫差大！周日超熱恐飆破高溫紀錄　下周三變天轉涼  NOWnews今日新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
      "title": "女子漾專訪| 搜尋標籤",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQanVHbXJORVAyM19Vd1RxaktLSF8zVHE1Mm9iUzdObE1xUXpSVVh4bFlYQXpOaEtnNzNNdm9zOGg0ZTNfWVdZSl9MQ3ltM0o1MzNVY0hiYkdxVWtuUThzeDJNbW0yZjMzOTktenppb2VhbXc1Wk5pUm1fSmNBQlVyUW1TMA?oc=5",
      "source": "udn",
@@ -492,28 +509,11 @@
       "acquisition": "rss",
       "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
      }
-    },
-    {
-     "title": "【1204 十點不一樣LIVE】黃仁勳參議院遭兩黨砲轟 台積電亞利桑那廠周六開幕",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tODFFN2VkaTFqQ3l3bEdaRGNNa0dUZ3h0SDZHa3dIMkV6U2YyLThJZEN4WXJucGhJUXBqWmpDN2t3T1dmb2d4Q0lXalR2VnM5ZjBCampB?oc=5",
-     "source": "tvbs",
-     "source_name": "TVBS",
-     "published": "2026-12-04T19:18:12+08:00",
-     "description": "【1204 十點不一樣LIVE】黃仁勳參議院遭兩黨砲轟 台積電亞利桑那廠周六開幕  TVBS新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
     }
    ]
   },
   {
-   "id": "b0ce01e62a94",
+   "id": "669e3d4d113d",
    "title": "8席立委補選　國民黨中常委擬提案徵召盧秀燕、韓國瑜參選",
    "outlet_count": 13,
    "outlets": [
@@ -562,12 +562,12 @@
    ],
    "articles": [
     {
-     "title": "羅明才再喊藍「五虎將」立委補選 喊「AI說選得上」",
-     "link": "https://news.ebc.net.tw/news/politics/583932",
+     "title": "鄭麗文補選台中立委？何欣純霸氣喊歡迎：推最強人選對戰",
+     "link": "https://news.ebc.net.tw/news/politics/583951",
      "source": "ebc",
      "source_name": "東森新聞",
      "published": "2026-12-04T20:30:29.015985+08:00",
-     "description": "立委補選被視為2026大選延長賽，國民黨人選布局受關注。羅明才再推盧秀燕、韓國瑜等五虎將，還稱AI分析都有勝算；盧秀燕則認為國會需要注入新血。",
+     "description": "2026九合一大選台中市變天，何欣純以77萬6,310票擊敗基層實力雄厚的立法院副院長江啟臣；隨著何欣純勝選，她所留下的台中市第七選區（太平區加25個大里區里別",
      "category": "politics",
      "metadata": {
       "schema_version": 1,
@@ -581,12 +581,12 @@
      }
     },
     {
-     "title": "鄭麗文補選台中立委？何欣純霸氣喊歡迎：推最強人選對戰",
-     "link": "https://news.ebc.net.tw/news/politics/583951",
+     "title": "羅明才再喊藍「五虎將」立委補選 喊「AI說選得上」",
+     "link": "https://news.ebc.net.tw/news/politics/583932",
      "source": "ebc",
      "source_name": "東森新聞",
      "published": "2026-12-04T20:30:29.015985+08:00",
-     "description": "2026九合一大選台中市變天，何欣純以77萬6,310票擊敗基層實力雄厚的立法院副院長江啟臣；隨著何欣純勝選，她所留下的台中市第七選區（太平區加25個大里區里別",
+     "description": "立委補選被視為2026大選延長賽，國民黨人選布局受關注。羅明才再推盧秀燕、韓國瑜等五虎將，還稱AI分析都有勝算；盧秀燕則認為國會需要注入新血。",
      "category": "politics",
      "metadata": {
       "schema_version": 1,
@@ -742,7 +742,457 @@
    ]
   },
   {
-   "id": "646022359932",
+   "id": "3c21c1f6f542",
+   "title": "普發2萬　卓榮泰：預算是政院編製立院審議角色不能亂",
+   "outlet_count": 12,
+   "outlets": [
+    "chinatimes",
+    "cna",
+    "ebc",
+    "ettoday",
+    "ltn",
+    "mirror",
+    "newtalk",
+    "nownews",
+    "pts",
+    "setn",
+    "tvbs",
+    "udn"
+   ],
+   "article_count": 37,
+   "first_seen": "2026-12-02T16:29:00+08:00",
+   "last_updated": "2026-12-05T05:30:00+08:00",
+   "tags": [
+    "不副署",
+    "普發",
+    "卓榮泰"
+   ],
+   "claims": [
+    {
+     "type": "金額",
+     "agree": true,
+     "outlet_count": 9,
+     "values": [
+      {
+       "value": "2萬元",
+       "outlets": [
+        "ETtoday",
+        "TVBS",
+        "中央社",
+        "中時新聞網",
+        "今日新聞",
+        "公視新聞",
+        "聯合新聞網",
+        "自由時報",
+        "鏡週刊"
+       ]
+      }
+     ]
+    }
+   ],
+   "articles": [
+    {
+     "title": "普發2萬 政院不副署 卓揆：國家預算由政院編製、立院審議",
+     "link": "https://news.ltn.com.tw/news/politics/paper/1781090",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-05T05:30:00+08:00",
+     "description": "〔記者陳政宇、羅國嘉／台北報導〕立法院國民黨團於九合一選前強勢通過普發現金兩萬元的「全民共享經濟成果及穩定民生特別條例」，行政院昨宣布不副署。閣揆卓榮泰在立法院表示，除了捍衛憲法權力分立基本原則，更重要的是維護財政紀律，國家預算由行政院編製、立法院審議，「不能亂了這個角色，或是對換這個角色」。\n\n…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "政院「不副署」普發2萬　陳以信：卓榮泰為何非要和人民過不去？",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YUF95RXF1eENyNXlBMDJwWWF0b0t2OEtpeWE3YUZXVzZZbDVTSFJNbkRLWElWY3NQeHgxS3dCMzBNNHF5V21jWtIBTEFVX3lxTE50N1RST3gxUGNLNFFFemRqZUFKQXhkdnZ3QWxvTE95ZVNKMTNrNGhmeHpKWTlYUjlETnJUVVVqcjhoSXI5M1Itb1pOMUo?oc=5",
+     "source": "setn",
+     "source_name": "三立新聞網",
+     "published": "2026-12-04T18:27:00+08:00",
+     "description": "政院「不副署」普發2萬　陳以信：卓榮泰為何非要和人民過不去？  三立新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "卓揆第11度拒絕副署 藍批：花錢不手軟 還稅於民卻哭窮",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MWjhUeGhvQl9JMDYxNUIzdmhyR2RfUlFhaWM1MHNRS05GOFRRcXBld2ljbGRxZEpGdHNPaVlJaVoxOXJFaFV2R1NFaU10WGg2MEMza0tuaEVkWnlOMjl5VzNwU1RyNDVqR1pnN3Zn?oc=5",
+     "source": "chinatimes",
+     "source_name": "中時新聞網",
+     "published": "2026-12-04T17:29:26+08:00",
+     "description": "卓揆第11度拒絕副署 藍批：花錢不手軟 還稅於民卻哭窮  中時新聞網",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "政院不副署普發2萬特別條例　藍：架空國會強烈譴責",
+     "link": "https://www.cna.com.tw/news/aipl/202612040185.aspx",
+     "source": "cna",
+     "source_name": "中央社",
+     "published": "2026-12-04T16:28:32+08:00",
+     "description": "（中央社記者王承中台北4日電）行政院表示，普發2萬特別條例須舉債且侵害預算權，行政院長卓榮泰已決定不予副署。國民黨立法院黨團書記長許宇甄今天指出，卓榮泰選擇漠視民眾期待，再次以不副署架空國會決議，國民黨團表達強烈譴責。",
+     "author": "王承中",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": "王承中",
+       "source": "description"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/rsscna/politics"
+     }
+    },
+    {
+     "title": "「普發2萬」沒望了？ 卓揆批藍破壞財政宣布「不副署」",
+     "link": "https://news.ebc.net.tw/news/politics/583891",
+     "source": "ebc",
+     "source_name": "東森新聞",
+     "published": "2026-12-04T16:27:00.307196+08:00",
+     "description": "行政院長卓榮泰宣布不副署普發2萬元法案，引發國民黨立委批評，民進黨則呼籲加速審議明年度總預算，讓民眾春節前領到1萬元。",
+     "category": "politics",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "scraper",
+      "category": "politics",
+      "feed_url": "https://news.ebc.net.tw/realtime"
+     }
+    },
+    {
+     "title": "卓榮泰不副署普發2萬　國民黨團怒喊：架空國會！漠視民眾期待",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsM09XMFdsUjBuZi1uNmxsSU5Ba2FoRHh5YWxmSVpuSEhrbHV4aEVURktEZXF2ZUg1eVJENjB0V0tMNG5EMDNaeNIBTEFVX3lxTE1QOUVPeHpoX2twRlBuekt1Rl9kdHpmbi0yLUFsdDFWUWZLc2cyV005NU1LZDN4UlhtajFlZlU4MEZUdXFzdHJfek5tbTU?oc=5",
+     "source": "setn",
+     "source_name": "三立新聞網",
+     "published": "2026-12-04T16:26:00+08:00",
+     "description": "卓榮泰不副署普發2萬　國民黨團怒喊：架空國會！漠視民眾期待  三立新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "卓揆拍板不副署普發2萬　白委「拍手鼓掌」解釋了：反對菜市場喊價",
+     "link": "https://www.mirrormedia.mg/story/20261204edi035",
+     "source": "mirror",
+     "source_name": "鏡週刊",
+     "published": "2026-12-04T15:19:00+08:00",
+     "description": "",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
+     }
+    },
+    {
+     "title": "立院普發2萬條例 卓揆任內第11度不副署",
+     "link": "https://news.pts.org.tw/article/838599",
+     "source": "pts",
+     "source_name": "公視新聞",
+     "published": "2026-12-04T14:55:05+08:00",
+     "description": "立法院日前三讀通過特別條例，要求行政院普發現金2萬元，行政院長今（4）日以侵害政院預算編製權等三大理由，決議不予副署，這也是行政院長卓榮泰任內第11度不副署法案。至於行政院規劃的明（2027）年普發現金一萬元，目前還有待立院完成明年總預算三讀。",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.pts.org.tw/xml/newsfeed.xml"
+     }
+    },
+    {
+     "title": "普發2萬確定掰了！行政院不副署「3原因」曝光",
+     "link": "https://news.ebc.net.tw/news/politics/583861",
+     "source": "ebc",
+     "source_name": "東森新聞",
+     "published": "2026-12-04T14:34:19.060346+08:00",
+     "description": "行政院長卓榮泰以預算編製權遭侵害、舉債違反代際正義及立法程序倉促為由，決定不副署普發2萬元特別條例，為政院第11度不副署。",
+     "category": "politics",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "scraper",
+      "category": "politics",
+      "feed_url": "https://news.ebc.net.tw/realtime"
+     }
+    },
+    {
+     "title": "簽名3字國家就要舉債普發2萬  卓榮泰：角色不能亂",
+     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5662974",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-04T14:15:34+08:00",
+     "description": "立法院日前三讀通過攸關普發2萬元的「全民共享經濟成果及穩定民生特別條例」，行政院長卓榮泰今（4日）宣布不副署，這也將是卓揆任內第11度不副署。黨政人士指出，假使行政院沒有堅持憲...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a488696b0c37",
+   "title": "日美財長會談後　日圓盤中一度貶至161.1",
+   "outlet_count": 12,
+   "outlets": [
+    "chinatimes",
+    "cna",
+    "ebc",
+    "ettoday",
+    "ltn",
+    "newtalk",
+    "nownews",
+    "pts",
+    "setn",
+    "storm",
+    "tvbs",
+    "udn"
+   ],
+   "article_count": 67,
+   "first_seen": "2026-12-02T09:08:52+08:00",
+   "last_updated": "2026-12-05T04:31:50+08:00",
+   "tags": [
+    "台股"
+   ],
+   "claims": [
+    {
+     "type": "金額",
+     "agree": false,
+     "outlet_count": 5,
+     "values": [
+      {
+       "value": "4萬元",
+       "outlets": [
+        "今日新聞",
+        "公視新聞",
+        "自由時報",
+        "風傳媒"
+       ]
+      },
+      {
+       "value": "7500億元",
+       "outlets": [
+        "三立新聞網"
+       ]
+      }
+     ]
+    }
+   ],
+   "articles": [
+    {
+     "title": "美日財長通話日圓仍貶破161大關- 國際",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GQm5wYUJWRkFncXBCTHl6aFBUb2ZHc0t2SHA1NmlzS19pN29UZjhfY2xDaWpZZ1BUTWVNSmNWYjB6WV9BOWdrbHpmNF9SSHloeGtvb05mcEhYX29xdXZBWFpUZ3BJLVVUR1E?oc=5",
+     "source": "chinatimes",
+     "source_name": "中時新聞網",
+     "published": "2026-12-05T04:31:50+08:00",
+     "description": "美日財長通話日圓仍貶破161大關- 國際  旺得富理財網",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "OpenAI財務拉警報？年化營收落後目標兩成　7500億算力支出成重擔",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBLY3dVNmxudk9haXBub21fNlJWaDM4TUxJM1B3Q3pFa2F0V0xVREVFeTE5eXhPTXdFaWRwaHVLYWd6dmFzOWMzONIBTEFVX3lxTFBBRVJpT21oS1pXdlVqRGV5VWp3TENySWE3Vk9vdEU5aEV4T2l4ZG5qYlVNVk44cHZuTW5IUTdjQ1FjdTN5d01tcUUtY3I?oc=5",
+     "source": "setn",
+     "source_name": "三立新聞網",
+     "published": "2026-12-05T03:10:00+08:00",
+     "description": "OpenAI財務拉警報？年化營收落後目標兩成　7500億算力支出成重擔  三立新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "特斯拉股東年會... 馬斯克談AI願景避談合併案| 全球財經| 全球",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OaUx6R1FmTUljSDJoMXU4cUhUcUFVWThMaGRCc1JOTTREM2dGY2VOcHlVMVd3dHBHcVQwY0NzaXliNWd6OXhVbm5iVmtTcnMx?oc=5",
+     "source": "udn",
+     "source_name": "聯合新聞網",
+     "published": "2026-12-05T02:23:07+08:00",
+     "description": "特斯拉股東年會... 馬斯克談AI願景避談合併案| 全球財經| 全球  UDN",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "OpenAI營收成長停滯獲利疑慮引爆市場新賣壓| 全球財經| 全球",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xal9weUpVZDJZZ3pmeDBDT0JWckVaRWpjWVJpNW9rU1Q5aXFkMHlLbDVVdlMzMGtPMEJtWm5ZY2MwSFI3czdYWTA3Y2E0ampT?oc=5",
+     "source": "udn",
+     "source_name": "聯合新聞網",
+     "published": "2026-12-05T01:19:24+08:00",
+     "description": "OpenAI營收成長停滯獲利疑慮引爆市場新賣壓| 全球財經| 全球  UDN",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "AI類股全倒！輝達延後提交財報文件早盤重摔9％  台積電ADR跌5％",
+     "link": "https://ec.ltn.com.tw/article/breakingnews/5663535",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-05T00:12:49+08:00",
+     "description": "在網路媒體《Semafor》披露，輝達預料將延後提交其季度財報文件（10-Q）後，人工智慧（AI）類股承壓，費城半導體4日早盤暴跌6.8%、輝達重挫逾9%，台積電ADR跌近5%...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "OpenAI營收爆雷、輝達傳延交季報！AI股血洗　美股費半重挫逾6％",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDOWNvREo2c3pnQ0pCX1d6NGozVF9lSDFpMWVuYktTekZXbW4xVFVkQmNfNTRYR1BTc0NSYy1oVmg1OWdLMlMweHF1STXSAVJBVV95cUxPWEprb3JiN0ZWaWZsOHJUQVIzSk1leE5rTEVFTW1iQzJPSHMtUVU3SWgwSTJKMTZFanhUdFZuM285WjE5TVFqNHgxWEU5ZmpWeXhn?oc=5",
+     "source": "nownews",
+     "source_name": "今日新聞",
+     "published": "2026-12-04T23:14:31+08:00",
+     "description": "OpenAI營收爆雷、輝達傳延交季報！AI股血洗　美股費半重挫逾6％  NOWnews今日新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "OpenAI第四季營收未達標！美股開盤　輝達、AMD重跌",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9tMk9laGljN1EyUElhVzYtZ1pJQTRwVkswVF8yZzdpV3JoS011b0JENlhTakZUUlFfdUZOOWxQekxDNTdwcDJ1T9IBTEFVX3lxTE96eV9zdzQwSlo2eU4yMUl5ZFp2by1rN2lzQm5yeHRxdjJSbENrUkFmR2JYcE92U1VNVVFsUU9odDU4OXp0bVk2bGZXZDY?oc=5",
+     "source": "setn",
+     "source_name": "三立新聞網",
+     "published": "2026-12-04T22:38:00+08:00",
+     "description": "OpenAI第四季營收未達標！美股開盤　輝達、AMD重跌  三立新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "OpenAI未達內部營收目標！美科技股盤前大跌 台積電ADR重挫3.3％",
+     "link": "https://ec.ltn.com.tw/article/breakingnews/5663475",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-04T21:57:59+08:00",
+     "description": "美股４日開盤不妙！由於《華爾街日報》報導，AI新創公司OpenAI年度第4季未能達到內部營收目標，受此消息影響，4日美股盤前電子交易，新型雲端公司和晶片股紛紛重挫。\n\n\n...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "OpenAI 營收踩剎車 那斯達克疲弱 台指期夜盤逆勢翻紅",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53SWp1b0c4NlhIaF9HZ1NoZndwMm5QX19yaXl2RGtVbkZBOUl2RklDY3Q4SmFQN0xtTzNWZVlPc3Z1bl9weFVRRGVpZ1FTS2NKNjVMQ3JDVEpQcXfSAWBBVV95cUxQUjJHUGxvakNZNU9EZTYtakFxdWp0azFxMmVmOUtVV240cWlsLWJndVlxRXZzeWZpSDVSQVNEcXl3WFJhSTE2X0NvaGlUTEs2VURuY3pPMFJZQVB3ZW1lSm8?oc=5",
+     "source": "udn",
+     "source_name": "聯合新聞網",
+     "published": "2026-12-04T21:04:09+08:00",
+     "description": "OpenAI 營收踩剎車 那斯達克疲弱 台指期夜盤逆勢翻紅  經濟日報",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "黃仁勳聽證會危機未解 台股狂瀉1079點失守41K",
+     "link": "https://news.ebc.net.tw/news/world/583936",
+     "source": "ebc",
+     "source_name": "東森新聞",
+     "published": "2026-12-04T20:30:29.015985+08:00",
+     "description": "台股今（4）日開高走低，終場重挫1079點，失守41K，台積電同步下跌。分析師看好年底作帳行情，點名ABF、被動元件、塑化及金融族群，並預估明年5月挑戰6萬點。",
+     "category": "world",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "scraper",
+      "category": "world",
+      "feed_url": "https://news.ebc.net.tw/realtime"
+     }
+    }
+   ]
+  },
+  {
+   "id": "41e48de0cf01",
    "title": "鄭麗文為選戰失利鞠躬道歉　展開請益之旅通盤檢討",
    "outlet_count": 12,
    "outlets": [
@@ -765,7 +1215,7 @@
    "tags": [
     "鄭麗文",
     "鞠躬",
-    "補選"
+    "立委"
    ],
    "articles": [
     {
@@ -1163,13 +1613,13 @@
     "tvbs",
     "udn"
    ],
-   "article_count": 34,
+   "article_count": 39,
    "first_seen": "2026-12-02T10:26:00+08:00",
    "last_updated": "2026-12-04T20:30:29.015985+08:00",
    "tags": [
     "黃仁勳",
-    "與黃樂",
-    "美議員"
+    "黃樂",
+    "議員"
    ],
    "articles": [
     {
@@ -1189,6 +1639,23 @@
       "acquisition": "scraper",
       "category": "world",
       "feed_url": "https://news.ebc.net.tw/realtime"
+     }
+    },
+    {
+     "title": "黃仁勳認曾與輝達高階主管發生關係因違反公司規定主動請辭| 國際",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9yczhUTl9uYzQwUkUtM2dvVVdnQVE4UWxuNGplcnZDVVV1eDlxLUpNQ20zZHJTaFo0LUloNUo2MW5PWXBXZXd5ZA?oc=5",
+     "source": "setn",
+     "source_name": "三立新聞網",
+     "published": "2026-12-04T20:23:00+08:00",
+     "description": "黃仁勳認曾與輝達高階主管發生關係因違反公司規定主動請辭| 國際  三立新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
     },
     {
@@ -1260,6 +1727,42 @@
      }
     },
     {
+     "title": "黃仁勳全認了！不只和黃樂多次上床 還和輝達主管「發生關係」",
+     "link": "https://ec.ltn.com.tw/article/breakingnews/5662590",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-04T10:27:00+08:00",
+     "description": "〔財經頻道／綜合報導〕輝達執行長黃仁勳在美國國會聽證會上，坦承曾與新加坡Megaspeed公司前高層黃樂發生性關係，並透露這段關係維持一年多。此外，他也承認曾與一名輝達高階主管發生婚外性關係。\n...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "不只和黃樂翻雲覆雨！黃仁勳坦言和輝達高管發生關係",
+     "link": "https://news.ebc.net.tw/news/business/583782",
+     "source": "ebc",
+     "source_name": "東森新聞",
+     "published": "2026-12-04T09:12:56.181219+08:00",
+     "description": "輝達執行長黃仁勳4日出席美國國會聽證會，坦承曾與疑涉中國間諜活動的黃樂及輝達高階主管發生婚外情，引發國安疑慮。",
+     "category": "business",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "scraper",
+      "category": "business",
+      "feed_url": "https://news.ebc.net.tw/realtime"
+     }
+    },
+    {
      "title": "黃仁勳認與黃樂婚外情持續年餘 否認提供敏感資訊",
      "link": "https://news.pts.org.tw/article/838570",
      "source": "pts",
@@ -1291,57 +1794,6 @@
       },
       "acquisition": "rss",
       "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
-     }
-    },
-    {
-     "title": "婚外情細節曝光！黃仁勳認與黃樂戀情維持約一年 稱律師建議勿向美方揭露",
-     "link": "https://news.ltn.com.tw/news/world/breakingnews/5662452",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-04T02:21:23+08:00",
-     "description": "輝達（Nvidia）執行長黃仁勳在美國聯邦參議院聽證會作證時，揭露導致他一度遭這家晶片大廠撤職長達11天的婚外情新細節，坦承他與新加坡Megaspeed公司前高層黃樂（Ali...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "何時開始與黃樂進行性關係？黃仁勳聽證會老實招來",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYWHRHRmhvXy1Mem9ic2pfVkN5NkhSZDllUE1IYnR5OUdOS09ueUFEclRkTmNYeUt5Qm9ablRCc2s3dGo2Ulh5NDJHQk7SAVJBVV95cUxPRnJUM3d3WGJEYVlseWFQbFlMUURBU3l6VHpQSFBvTjZzLWs0bm41VmZKbjdhOHdKRE1mcHNadnlXUVNDYnZQX2dGbnJTMi1GU2F3?oc=5",
-     "source": "nownews",
-     "source_name": "今日新聞",
-     "published": "2026-12-04T00:36:41+08:00",
-     "description": "何時開始與黃樂進行性關係？黃仁勳聽證會老實招來  NOWnews今日新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "被問與黃樂上床幾次？　黃仁勳當眾說了！",
-     "link": "https://www.ettoday.net/news/20261203/3283066.htm",
-     "source": "ettoday",
-     "source_name": "ETtoday",
-     "published": "2026-12-03T18:48:00+08:00",
-     "description": "輝達（NVIDIA）執行長黃仁勳捲入婚外情及先進AI晶片疑似違規流入中國風波，1日赴美國國會接受長達約11小時的閉門詢問。《金融時報》披露，黃仁勳遭議員追問與涉嫌為中國情報機構線人的黃樂（Alice Huang）發生性關係的次數，他坦言有「3或4次」。黃仁勳預定於美東時間3日再赴參議院公開作證，預備講稿顯示，他將承諾徹查晶片流向，並強化輝達的國家安全及出口管制機制。\n 《詳全文...》",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
      }
     }
    ]
@@ -1545,233 +1997,6 @@
       },
       "acquisition": "rss",
       "feed_url": "https://feeds.feedburner.com/rsscna/intworld"
-     }
-    }
-   ]
-  },
-  {
-   "id": "3c21c1f6f542",
-   "title": "普發2萬　卓榮泰：預算是政院編製立院審議角色不能亂",
-   "outlet_count": 12,
-   "outlets": [
-    "chinatimes",
-    "cna",
-    "ebc",
-    "ettoday",
-    "ltn",
-    "mirror",
-    "newtalk",
-    "nownews",
-    "pts",
-    "setn",
-    "tvbs",
-    "udn"
-   ],
-   "article_count": 36,
-   "first_seen": "2026-12-02T16:29:00+08:00",
-   "last_updated": "2026-12-04T18:27:00+08:00",
-   "tags": [
-    "不副署",
-    "普發",
-    "卓榮泰"
-   ],
-   "claims": [
-    {
-     "type": "金額",
-     "agree": true,
-     "outlet_count": 9,
-     "values": [
-      {
-       "value": "2萬元",
-       "outlets": [
-        "ETtoday",
-        "TVBS",
-        "中央社",
-        "中時新聞網",
-        "今日新聞",
-        "公視新聞",
-        "聯合新聞網",
-        "自由時報",
-        "鏡週刊"
-       ]
-      }
-     ]
-    }
-   ],
-   "articles": [
-    {
-     "title": "政院「不副署」普發2萬　陳以信：卓榮泰為何非要和人民過不去？",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YUF95RXF1eENyNXlBMDJwWWF0b0t2OEtpeWE3YUZXVzZZbDVTSFJNbkRLWElWY3NQeHgxS3dCMzBNNHF5V21jWtIBTEFVX3lxTE50N1RST3gxUGNLNFFFemRqZUFKQXhkdnZ3QWxvTE95ZVNKMTNrNGhmeHpKWTlYUjlETnJUVVVqcjhoSXI5M1Itb1pOMUo?oc=5",
-     "source": "setn",
-     "source_name": "三立新聞網",
-     "published": "2026-12-04T18:27:00+08:00",
-     "description": "政院「不副署」普發2萬　陳以信：卓榮泰為何非要和人民過不去？  三立新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "卓揆第11度拒絕副署 藍批：花錢不手軟 還稅於民卻哭窮",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MWjhUeGhvQl9JMDYxNUIzdmhyR2RfUlFhaWM1MHNRS05GOFRRcXBld2ljbGRxZEpGdHNPaVlJaVoxOXJFaFV2R1NFaU10WGg2MEMza0tuaEVkWnlOMjl5VzNwU1RyNDVqR1pnN3Zn?oc=5",
-     "source": "chinatimes",
-     "source_name": "中時新聞網",
-     "published": "2026-12-04T17:29:26+08:00",
-     "description": "卓揆第11度拒絕副署 藍批：花錢不手軟 還稅於民卻哭窮  中時新聞網",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "政院不副署普發2萬特別條例　藍：架空國會強烈譴責",
-     "link": "https://www.cna.com.tw/news/aipl/202612040185.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-04T16:28:32+08:00",
-     "description": "（中央社記者王承中台北4日電）行政院表示，普發2萬特別條例須舉債且侵害預算權，行政院長卓榮泰已決定不予副署。國民黨立法院黨團書記長許宇甄今天指出，卓榮泰選擇漠視民眾期待，再次以不副署架空國會決議，國民黨團表達強烈譴責。",
-     "author": "王承中",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": "王承中",
-       "source": "description"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/politics"
-     }
-    },
-    {
-     "title": "「普發2萬」沒望了？ 卓揆批藍破壞財政宣布「不副署」",
-     "link": "https://news.ebc.net.tw/news/politics/583891",
-     "source": "ebc",
-     "source_name": "東森新聞",
-     "published": "2026-12-04T16:27:00.307196+08:00",
-     "description": "行政院長卓榮泰宣布不副署普發2萬元法案，引發國民黨立委批評，民進黨則呼籲加速審議明年度總預算，讓民眾春節前領到1萬元。",
-     "category": "politics",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "scraper",
-      "category": "politics",
-      "feed_url": "https://news.ebc.net.tw/realtime"
-     }
-    },
-    {
-     "title": "卓榮泰不副署普發2萬　國民黨團怒喊：架空國會！漠視民眾期待",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsM09XMFdsUjBuZi1uNmxsSU5Ba2FoRHh5YWxmSVpuSEhrbHV4aEVURktEZXF2ZUg1eVJENjB0V0tMNG5EMDNaeNIBTEFVX3lxTE1QOUVPeHpoX2twRlBuekt1Rl9kdHpmbi0yLUFsdDFWUWZLc2cyV005NU1LZDN4UlhtajFlZlU4MEZUdXFzdHJfek5tbTU?oc=5",
-     "source": "setn",
-     "source_name": "三立新聞網",
-     "published": "2026-12-04T16:26:00+08:00",
-     "description": "卓榮泰不副署普發2萬　國民黨團怒喊：架空國會！漠視民眾期待  三立新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "卓揆拍板不副署普發2萬　白委「拍手鼓掌」解釋了：反對菜市場喊價",
-     "link": "https://www.mirrormedia.mg/story/20261204edi035",
-     "source": "mirror",
-     "source_name": "鏡週刊",
-     "published": "2026-12-04T15:19:00+08:00",
-     "description": "",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
-     }
-    },
-    {
-     "title": "立院普發2萬條例 卓揆任內第11度不副署",
-     "link": "https://news.pts.org.tw/article/838599",
-     "source": "pts",
-     "source_name": "公視新聞",
-     "published": "2026-12-04T14:55:05+08:00",
-     "description": "立法院日前三讀通過特別條例，要求行政院普發現金2萬元，行政院長今（4）日以侵害政院預算編製權等三大理由，決議不予副署，這也是行政院長卓榮泰任內第11度不副署法案。至於行政院規劃的明（2027）年普發現金一萬元，目前還有待立院完成明年總預算三讀。",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.pts.org.tw/xml/newsfeed.xml"
-     }
-    },
-    {
-     "title": "普發2萬確定掰了！行政院不副署「3原因」曝光",
-     "link": "https://news.ebc.net.tw/news/politics/583861",
-     "source": "ebc",
-     "source_name": "東森新聞",
-     "published": "2026-12-04T14:34:19.060346+08:00",
-     "description": "行政院長卓榮泰以預算編製權遭侵害、舉債違反代際正義及立法程序倉促為由，決定不副署普發2萬元特別條例，為政院第11度不副署。",
-     "category": "politics",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "scraper",
-      "category": "politics",
-      "feed_url": "https://news.ebc.net.tw/realtime"
-     }
-    },
-    {
-     "title": "簽名3字國家就要舉債普發2萬  卓榮泰：角色不能亂",
-     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5662974",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-04T14:15:34+08:00",
-     "description": "立法院日前三讀通過攸關普發2萬元的「全民共享經濟成果及穩定民生特別條例」，行政院長卓榮泰今（4日）宣布不副署，這也將是卓揆任內第11度不副署。黨政人士指出，假使行政院沒有堅持憲...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "不副署普發2萬！白委嗆「要覆議」：別把不副署變成政治鬥爭工具",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1DaDVGY3JNbTUzbnd6d3BoSDFmaVVLdi1YMlJmbGk2QlpMdjhlTFZ0bElYNzlFNnRGQzVqZWZjeG44cXYtX291aNIBTEFVX3lxTE9xRXR2SGtYVHJoX0lvbjQ3QnBqd1U4QkJoYmpzR1ZvbDhiUFZBWENia3hVekxCbmNMV1dtdjhLVmpBSkxCanc3RVA4VGs?oc=5",
-     "source": "setn",
-     "source_name": "三立新聞網",
-     "published": "2026-12-04T13:29:00+08:00",
-     "description": "不副署普發2萬！白委嗆「要覆議」：別把不副署變成政治鬥爭工具  三立新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
     }
    ]
@@ -3072,6 +3297,226 @@
    ]
   },
   {
+   "id": "39261d5b9326",
+   "title": "花蓮縣長選舉4日驗票　張峻委任8名律師參與",
+   "outlet_count": 9,
+   "outlets": [
+    "cna",
+    "ebc",
+    "ettoday",
+    "ltn",
+    "mirror",
+    "nownews",
+    "pts",
+    "setn",
+    "udn"
+   ],
+   "article_count": 21,
+   "first_seen": "2026-12-03T14:18:20+08:00",
+   "last_updated": "2026-12-05T05:30:00+08:00",
+   "tags": [
+    "花蓮縣長選",
+    "驗票",
+    "張峻"
+   ],
+   "claims": [
+    {
+     "type": "金額",
+     "agree": false,
+     "outlet_count": 2,
+     "values": [
+      {
+       "value": "17萬元",
+       "outlets": [
+        "鏡週刊"
+       ]
+      },
+      {
+       "value": "6萬元",
+       "outlets": [
+        "ETtoday"
+       ]
+      }
+     ]
+    }
+   ],
+   "articles": [
+    {
+     "title": "花蓮驗票首日 新城2投開票所「投票比領票多1張」",
+     "link": "https://news.ltn.com.tw/news/politics/paper/1781105",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-05T05:30:00+08:00",
+     "description": "法院證實確有選票袋封緘不完整、領投票數不一致等情形\n〔記者花孟璟／花蓮報導〕花蓮縣長選舉因國民黨游淑貞與無黨籍張峻只差三五七票，花蓮地方法院昨啟動重新計票程序，第一天共驗完五十二個票箱，雙方選票都有增減，也發現至少兩個投開票所的「投票數比選舉人名冊上已領票數多一張」，選務瑕疵愈來愈多，法院初估最快…",
+     "author": "花孟璟",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": "花孟璟",
+       "source": "description"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "花蓮縣長驗票爆重大瑕疵！新城鄉2票所「投票數竟比領票多」",
+     "link": "https://news.ebc.net.tw/news/politics/583968",
+     "source": "ebc",
+     "source_name": "東森新聞",
+     "published": "2026-12-05T00:25:16.676250+08:00",
+     "description": "花蓮縣長選舉重新計票今（4）日啟動，首日完成52個票箱核對；張峻委任律師魏辰州傍晚揭露，新城鄉至少有2個投開票所出現「投票數比領票數多1張」等重大選務異常。",
+     "category": "politics",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "scraper",
+      "category": "politics",
+      "feed_url": "https://news.ebc.net.tw/realtime"
+     }
+    },
+    {
+     "title": "張峻陣營指2票所投票比領票多　選委會：以法院說法為主",
+     "link": "https://www.cna.com.tw/news/asoc/202612040306.aspx",
+     "source": "cna",
+     "source_name": "中央社",
+     "published": "2026-12-04T21:58:57+08:00",
+     "description": "（中央社記者張祈花蓮縣4日電）台灣花蓮地方法院今天進行花蓮縣長選舉重新計票程序，無黨籍花蓮縣長候選人張峻陣營表示，2處投開票所投票比領票多1票，原因不清楚；花蓮選舉委員會說，以法院公開說法為主。",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/rsscna/social"
+     }
+    },
+    {
+     "title": "花蓮縣長驗票首日完成52處！法院不公布票數　下周五揭曉",
+     "link": "https://www.ettoday.net/news/20261204/3283683.htm",
+     "source": "ettoday",
+     "source_name": "ETtoday",
+     "published": "2026-12-04T21:47:00+08:00",
+     "description": "2026年九合一選舉花蓮縣長選戰由國民黨游淑貞以6萬3013票勝出，僅以357票之差險勝無黨籍候選人張峻。張峻聲請重新計票後，花蓮地方法院4日上午8時30分正式展開驗票，針對全縣344個投開票所、近17萬張選票重新清點。首日共完成52個投開票所，法院表示，相關數據仍在彙整核對，考量數據必須再三確認，不會每天對外公布票數，預計6個工作天完成全部驗票程序。 《詳全文...》",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
+     }
+    },
+    {
+     "title": "花蓮縣長驗票　張峻陣營揭「2投開票所」有異：投票數竟比領票數還多",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85ZXplc3JtV2E3NlVMVWZYTWMxOERLWGkxR240aHVrVGFsWEFheEJSX2VJdkYtT2JxZmxWWHRMcjZtZ1NMNlAtOdIBTEFVX3lxTE85WGNPOWhORUgtWEZJUXNuQVRFbnFPbVF3RHFXMUxJdDdNZThOcTdCM25jX1UtNHducjhuNXNFT0ZxQm9WVTlCNWRRNHI?oc=5",
+     "source": "setn",
+     "source_name": "三立新聞網",
+     "published": "2026-12-04T21:15:00+08:00",
+     "description": "花蓮縣長驗票　張峻陣營揭「2投開票所」有異：投票數竟比領票數還多  三立新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "花蓮縣長選舉重新計票啟動 張峻、游淑貞首日皆未現身",
+     "link": "https://news.pts.org.tw/article/838708",
+     "source": "pts",
+     "source_name": "公視新聞",
+     "published": "2026-12-04T19:46:37+08:00",
+     "description": "花蓮縣長選舉重新計票今（4）日正式啟動，要把近17萬張選票逐張認定，不過無黨籍張峻和國民黨游淑貞都沒到場，只派律師參與。雲林縣長選舉驗票則將在12月7日進行，針對遺失的用餘票和選舉名冊，今日再尋獲2本選舉名冊，但還有1包用餘票沒找到。",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.pts.org.tw/xml/newsfeed.xml"
+     }
+    },
+    {
+     "title": "花蓮縣長選舉差357票！重新驗票首日　張峻增6票、游淑貞增2票",
+     "link": "https://www.mirrormedia.mg/story/20261204edi056",
+     "source": "mirror",
+     "source_name": "鏡週刊",
+     "published": "2026-12-04T16:46:00+08:00",
+     "description": "",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
+     }
+    },
+    {
+     "title": "花蓮縣長能翻盤？張峻多6票、游淑貞增2票　驗票首日就爆變數",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iVTB6S0lwMlBLSlR3OVpiYVg4T3lpNm5fZ2RtMVlqY1A0MVM1RWFyam5MMWxsNFN0N3hVNGthOE5UOWRaSUpGNGExMnLSAVJBVV95cUxOMkF5bFprenRzaEl1cGlkVEVRc1BreU9ZWU9lc3l3QTNoTmdaeVJPd0d3a1dvRzFJU0YxSFRPWGZDajk5a2UyZTJuLUtnamJTS0Jn?oc=5",
+     "source": "nownews",
+     "source_name": "今日新聞",
+     "published": "2026-12-04T15:46:26+08:00",
+     "description": "花蓮縣長能翻盤？張峻多6票、游淑貞增2票　驗票首日就爆變數  NOWnews今日新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "花蓮啟動重新驗票！縣長得票最新數據曝光　張峻+6、游淑貞+2",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxd2d5d2FNbUVFdmhENE03V1RJb0dvQlpLQl9NRld4eTdrQXFOR0JDc0NEdkd4SWxmRWloSVdWYmhiZ0toUVNINtIBTEFVX3lxTE56WlBEUE9qWlJKOFc3NUo4R09wQmN4R2xhU2ZtLXNVUDM3dHpKNnR5Vko0ckhaeVlYTGdlTnE0ZmtFMnNYdkNoWTg0R0w?oc=5",
+     "source": "setn",
+     "source_name": "三立新聞網",
+     "published": "2026-12-04T15:29:00+08:00",
+     "description": "花蓮啟動重新驗票！縣長得票最新數據曝光　張峻+6、游淑貞+2  三立新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "花蓮縣長選舉驗票　截至中午張峻、游淑貞都有增加票數",
+     "link": "https://www.cna.com.tw/news/asoc/202612040145.aspx",
+     "source": "cna",
+     "source_name": "中央社",
+     "published": "2026-12-04T14:57:07+08:00",
+     "description": "（中央社記者張祈花蓮縣4日電）花蓮地方法院今天進行縣長選舉重新計票程序，截至中午已完成22個票匭。根據各陣營回報，無黨籍張峻增加6票、國民黨籍游淑貞增加2票，實際票數仍以法院公告為主。",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/rsscna/social"
+     }
+    }
+   ]
+  },
+  {
    "id": "373aebf4d852",
    "title": "東映農路拓寬圖利案　台東縣長當選人吳秀華列被告到案偵訊",
    "outlet_count": 9,
@@ -3263,225 +3708,6 @@
       },
       "acquisition": "gnews",
       "feed_url": "https://news.google.com/rss/search?q=site:newtalk.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    }
-   ]
-  },
-  {
-   "id": "39261d5b9326",
-   "title": "花蓮縣長選舉4日驗票　張峻委任8名律師參與",
-   "outlet_count": 9,
-   "outlets": [
-    "cna",
-    "ebc",
-    "ettoday",
-    "ltn",
-    "mirror",
-    "nownews",
-    "pts",
-    "setn",
-    "udn"
-   ],
-   "article_count": 20,
-   "first_seen": "2026-12-03T14:18:20+08:00",
-   "last_updated": "2026-12-05T00:25:16.676250+08:00",
-   "tags": [
-    "花蓮縣長選",
-    "驗票",
-    "張峻"
-   ],
-   "claims": [
-    {
-     "type": "金額",
-     "agree": false,
-     "outlet_count": 2,
-     "values": [
-      {
-       "value": "17萬元",
-       "outlets": [
-        "鏡週刊"
-       ]
-      },
-      {
-       "value": "6萬元",
-       "outlets": [
-        "ETtoday"
-       ]
-      }
-     ]
-    }
-   ],
-   "articles": [
-    {
-     "title": "花蓮縣長驗票爆重大瑕疵！新城鄉2票所「投票數竟比領票多」",
-     "link": "https://news.ebc.net.tw/news/politics/583968",
-     "source": "ebc",
-     "source_name": "東森新聞",
-     "published": "2026-12-05T00:25:16.676250+08:00",
-     "description": "花蓮縣長選舉重新計票今（4）日啟動，首日完成52個票箱核對；張峻委任律師魏辰州傍晚揭露，新城鄉至少有2個投開票所出現「投票數比領票數多1張」等重大選務異常。",
-     "category": "politics",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "scraper",
-      "category": "politics",
-      "feed_url": "https://news.ebc.net.tw/realtime"
-     }
-    },
-    {
-     "title": "張峻陣營指2票所投票比領票多　選委會：以法院說法為主",
-     "link": "https://www.cna.com.tw/news/asoc/202612040306.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-04T21:58:57+08:00",
-     "description": "（中央社記者張祈花蓮縣4日電）台灣花蓮地方法院今天進行花蓮縣長選舉重新計票程序，無黨籍花蓮縣長候選人張峻陣營表示，2處投開票所投票比領票多1票，原因不清楚；花蓮選舉委員會說，以法院公開說法為主。",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/social"
-     }
-    },
-    {
-     "title": "花蓮縣長驗票首日完成52處！法院不公布票數　下周五揭曉",
-     "link": "https://www.ettoday.net/news/20261204/3283683.htm",
-     "source": "ettoday",
-     "source_name": "ETtoday",
-     "published": "2026-12-04T21:47:00+08:00",
-     "description": "2026年九合一選舉花蓮縣長選戰由國民黨游淑貞以6萬3013票勝出，僅以357票之差險勝無黨籍候選人張峻。張峻聲請重新計票後，花蓮地方法院4日上午8時30分正式展開驗票，針對全縣344個投開票所、近17萬張選票重新清點。首日共完成52個投開票所，法院表示，相關數據仍在彙整核對，考量數據必須再三確認，不會每天對外公布票數，預計6個工作天完成全部驗票程序。 《詳全文...》",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
-     }
-    },
-    {
-     "title": "花蓮縣長驗票　張峻陣營揭「2投開票所」有異：投票數竟比領票數還多",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85ZXplc3JtV2E3NlVMVWZYTWMxOERLWGkxR240aHVrVGFsWEFheEJSX2VJdkYtT2JxZmxWWHRMcjZtZ1NMNlAtOdIBTEFVX3lxTE85WGNPOWhORUgtWEZJUXNuQVRFbnFPbVF3RHFXMUxJdDdNZThOcTdCM25jX1UtNHducjhuNXNFT0ZxQm9WVTlCNWRRNHI?oc=5",
-     "source": "setn",
-     "source_name": "三立新聞網",
-     "published": "2026-12-04T21:15:00+08:00",
-     "description": "花蓮縣長驗票　張峻陣營揭「2投開票所」有異：投票數竟比領票數還多  三立新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "花蓮縣長選舉重新計票啟動 張峻、游淑貞首日皆未現身",
-     "link": "https://news.pts.org.tw/article/838708",
-     "source": "pts",
-     "source_name": "公視新聞",
-     "published": "2026-12-04T19:46:37+08:00",
-     "description": "花蓮縣長選舉重新計票今（4）日正式啟動，要把近17萬張選票逐張認定，不過無黨籍張峻和國民黨游淑貞都沒到場，只派律師參與。雲林縣長選舉驗票則將在12月7日進行，針對遺失的用餘票和選舉名冊，今日再尋獲2本選舉名冊，但還有1包用餘票沒找到。",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.pts.org.tw/xml/newsfeed.xml"
-     }
-    },
-    {
-     "title": "花蓮縣長選舉差357票！重新驗票首日　張峻增6票、游淑貞增2票",
-     "link": "https://www.mirrormedia.mg/story/20261204edi056",
-     "source": "mirror",
-     "source_name": "鏡週刊",
-     "published": "2026-12-04T16:46:00+08:00",
-     "description": "",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
-     }
-    },
-    {
-     "title": "花蓮縣長能翻盤？張峻多6票、游淑貞增2票　驗票首日就爆變數",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iVTB6S0lwMlBLSlR3OVpiYVg4T3lpNm5fZ2RtMVlqY1A0MVM1RWFyam5MMWxsNFN0N3hVNGthOE5UOWRaSUpGNGExMnLSAVJBVV95cUxOMkF5bFprenRzaEl1cGlkVEVRc1BreU9ZWU9lc3l3QTNoTmdaeVJPd0d3a1dvRzFJU0YxSFRPWGZDajk5a2UyZTJuLUtnamJTS0Jn?oc=5",
-     "source": "nownews",
-     "source_name": "今日新聞",
-     "published": "2026-12-04T15:46:26+08:00",
-     "description": "花蓮縣長能翻盤？張峻多6票、游淑貞增2票　驗票首日就爆變數  NOWnews今日新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "花蓮啟動重新驗票！縣長得票最新數據曝光　張峻+6、游淑貞+2",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxd2d5d2FNbUVFdmhENE03V1RJb0dvQlpLQl9NRld4eTdrQXFOR0JDc0NEdkd4SWxmRWloSVdWYmhiZ0toUVNINtIBTEFVX3lxTE56WlBEUE9qWlJKOFc3NUo4R09wQmN4R2xhU2ZtLXNVUDM3dHpKNnR5Vko0ckhaeVlYTGdlTnE0ZmtFMnNYdkNoWTg0R0w?oc=5",
-     "source": "setn",
-     "source_name": "三立新聞網",
-     "published": "2026-12-04T15:29:00+08:00",
-     "description": "花蓮啟動重新驗票！縣長得票最新數據曝光　張峻+6、游淑貞+2  三立新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "花蓮縣長選舉驗票　截至中午張峻、游淑貞都有增加票數",
-     "link": "https://www.cna.com.tw/news/asoc/202612040145.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-04T14:57:07+08:00",
-     "description": "（中央社記者張祈花蓮縣4日電）花蓮地方法院今天進行縣長選舉重新計票程序，截至中午已完成22個票匭。根據各陣營回報，無黨籍張峻增加6票、國民黨籍游淑貞增加2票，實際票數仍以法院公告為主。",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/social"
-     }
-    },
-    {
-     "title": "啟動驗票花蓮地院公布畫面  張峻律師：傍晚將說明今驗票情形",
-     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5662948",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-04T14:14:44+08:00",
-     "description": "花蓮縣長選舉開票後，因無黨籍候選人張峻與國民黨候選人游淑貞選票只差357票、不到千分之3，法院接獲張峻聲請後今天啟動驗票，但因驗票時準用法院司法證據勘驗程序，因此比照法庭規定不...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
      }
     }
    ]
@@ -3706,8 +3932,8 @@
    "last_updated": "2026-12-03T14:49:00+08:00",
    "tags": [
     "水道工程挖破",
-    "永和",
-    "氣爆"
+    "氣爆",
+    "永和"
    ],
    "claims": [
     {
@@ -3902,6 +4128,204 @@
    ]
   },
   {
+   "id": "a8d8ce8e4975",
+   "title": "川普將首訪台積電鳳凰城廠　黃仁勳是否同台受矚",
+   "outlet_count": 8,
+   "outlets": [
+    "cna",
+    "ebc",
+    "ettoday",
+    "ltn",
+    "mirror",
+    "setn",
+    "tvbs",
+    "udn"
+   ],
+   "article_count": 18,
+   "first_seen": "2026-12-02T08:55:47.039560+08:00",
+   "last_updated": "2026-12-05T05:54:04+08:00",
+   "tags": [
+    "台積電",
+    "黃仁勳",
+    "川普"
+   ],
+   "articles": [
+    {
+     "title": "川普出席台積電擴廠典禮 魏哲家承諾在美打造最先進生態系",
+     "link": "https://ec.ltn.com.tw/article/breakingnews/5663555",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-05T05:54:04+08:00",
+     "description": "美國總統川普今天前往亞利桑那州鳳凰城，出席台積電擴廠動土典禮。董事長魏哲家承諾在美打造「最先進的生態系」，對於川普宣稱，台積電在美總投資額將達「3650億美元」，台積電隨後表示，對美投...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "川普出席台積電亞利桑那州擴廠動土　美晶片製造回流關鍵計畫",
+     "link": "https://ec.ltn.com.tw/article/breakingnews/5663551",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-05T04:12:04+08:00",
+     "description": "美國總統川普今天出席台積電亞利桑那州廠第5期工程動土典禮，這是承諾投資額達2650億美元計畫的一環。這項投資已經成為華府推動先進晶片製造回流美國的試金石。\n \n路透社報導，台積電董事長暨總裁...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "川普出席台積電亞利桑那州擴廠動土　美晶片製造回流關鍵計畫",
+     "link": "https://www.cna.com.tw/news/aopl/202612050006.aspx",
+     "source": "cna",
+     "source_name": "中央社",
+     "published": "2026-12-05T04:04:56+08:00",
+     "description": "（中央社鳳凰城4日綜合外電報導）美國總統川普今天出席台積電亞利桑那州廠第5期工程動土典禮，這是承諾投資額達2650億美元計畫的一環。這項投資已經成為華府推動先進晶片製造回流美國的試金石。",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/rsscna/intworld"
+     }
+    },
+    {
+     "title": "台積電亞利桑那擴廠動土典禮 美國總統川普出席致詞",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UcnJJbWh6RFIzUXZjdzd3bEswcFYzTi1OMW5GMEI4VGlsT0ZneWdRcDM0bHhJck4tajhjdE0xYlgyLWFTN3BwendVY3JpcjF60gFWQVVfeXFMTzBvYWo1RkJpWjJYOGgtRzkwUG5hcGRLV294T2ZaMkp3OGlKcW5IRm02a2ZHQTZibVdTX2RDcGEycXlGaHp5anR6Yk1fWEJpMWFaUlIyN0E?oc=5",
+     "source": "udn",
+     "source_name": "聯合新聞網",
+     "published": "2026-12-05T01:57:49+08:00",
+     "description": "台積電亞利桑那擴廠動土典禮 美國總統川普出席致詞  UDN",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "川普曝台積電可能赴德州設廠！　再挺黃仁勳：沒看到違法跡象",
+     "link": "https://www.ettoday.net/news/20261205/3283711.htm",
+     "source": "ettoday",
+     "source_name": "ETtoday",
+     "published": "2026-12-05T01:00:00+08:00",
+     "description": "美國總統川普（Donald Trump）4日啟程前往亞利桑那州鳳凰城，參加台積電擴廠動土典禮，並將與台積電董事長暨總裁魏哲家會面。他也再度力挺輝達創辦人黃仁勳（Jensen Huang），直言未發現其有違法跡象，希望國會聽證會早日落幕，讓黃仁勳回到工作崗位。\n\n 《詳全文...》",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
+     }
+    },
+    {
+     "title": "川普力挺黃仁勳 搬出魏哲家撐腰「他也會說黃最聰明」",
+     "link": "https://news.ebc.net.tw/news/world/583967",
+     "source": "ebc",
+     "source_name": "東森新聞",
+     "published": "2026-12-05T00:25:16.676250+08:00",
+     "description": "川普4日赴亞利桑那出席台積電第5期擴廠動土並會面魏哲家，出發前再挺黃仁勳是「晶片界貝比魯斯」，並預告魏哲家也會認同黃仁勳是最聰明的人。",
+     "category": "world",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "scraper",
+      "category": "world",
+      "feed_url": "https://news.ebc.net.tw/realtime"
+     }
+    },
+    {
+     "title": "川普將赴台積電亞利桑那廠會魏哲家　稱沒看到黃仁勳違法跡象",
+     "link": "https://www.cna.com.tw/news/aopl/202612040321.aspx",
+     "source": "cna",
+     "source_name": "中央社",
+     "published": "2026-12-04T23:16:32+08:00",
+     "description": "（中央社記者侯姿瑩華盛頓4日專電）美國總統川普今天將前往亞利桑那州鳳凰城，出席台積電擴廠動土典禮。他在出發前表示，將會晤台積電董事長暨總裁魏哲家，魏哲家被視為製造晶片的最頂尖人物；川普也說，沒看到輝達執行長黃仁勳的違法跡象，盼國會聽證會早點結束，讓黃重返工作。",
+     "author": "侯姿瑩",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": "侯姿瑩",
+       "source": "description"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/rsscna/intworld"
+     }
+    },
+    {
+     "title": "川普赴台積電亞利桑那廠動土「證實見魏哲家」　白宮：黃仁勳不同行",
+     "link": "https://www.mirrormedia.mg/story/20261204edi080",
+     "source": "mirror",
+     "source_name": "鏡週刊",
+     "published": "2026-12-04T23:10:00+08:00",
+     "description": "",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
+     }
+    },
+    {
+     "title": "川普將會魏哲家！稱「他也會告訴你黃仁勳是最聰明的人」",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ncWlJM1NyWE1tYmVfa3BUSUFCS1I5VGpFLWttSmZBSmE3ZmVqcnhxN0IxVkNJendMOG5iRFhPRnFWMThST00yd0xEWHNNUFk?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-04T22:03:00+08:00",
+     "description": "川普將會魏哲家！稱「他也會告訴你黃仁勳是最聰明的人」  TVBS新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "川普參與台積電亞利桑那新廠動土典禮  傳黃仁勳將缺席",
+     "link": "https://ec.ltn.com.tw/article/breakingnews/5663465",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-04T21:42:04+08:00",
+     "description": "路透報導，美國總統川普將在4日為台積電鳳凰城廠區第5期工程舉行動土典禮，這項高達2650億美元的投資，已成為檢驗華府能否將先進晶片製造帶回美國本土的試金石。\n\n\n報導說，...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    }
+   ]
+  },
+  {
    "id": "a1bb4c6b201b",
    "title": "獨家》2028恐一屍六命！藍桃園議員痛罵萬美玲拖累選情 當場呼籲鄭麗文「明年不得提名她」 | 戴祺修 | 新聞",
    "outlet_count": 8,
@@ -3921,7 +4345,7 @@
    "tags": [
     "美玲",
     "牛煦庭",
-    "反對"
+    "連任"
    ],
    "articles": [
     {
@@ -3944,12 +4368,12 @@
      }
     },
     {
-     "title": "兒子選議員慘敗牽動媽媽？傳藍營反對萬美玲連任　于北辰曝2028機率",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94SFpacWZJX3Z3aXppMklUX3dGb1ZobXVyY05rcFFtZm1ORE1tbEZuamNBRUxndG0tcHhSSHNFSTBBSlBPYXRGbNIBTEFVX3lxTE1ibV96akExNFRXSE83YmJqX0VkRndnd2RLd3ZqN09CUHZLZ0xfRFMzOUU2TXFRNkZSMDdueHl5Sjc0Y3ZIVW5MbjRFWm8?oc=5",
+     "title": "兒子選議員慘敗牽動媽媽？傳藍營反對萬美玲連任 于北辰曝2028機率",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94SFpacWZJX3Z3aXppMklUX3dGb1ZobXVyY05rcFFtZm1ORE1tbEZuamNBRUxndG0tcHhSSHNFSTBBSlBPYXRGbA?oc=5",
      "source": "setn",
      "source_name": "三立新聞網",
      "published": "2026-12-04T17:10:00+08:00",
-     "description": "兒子選議員慘敗牽動媽媽？傳藍營反對萬美玲連任　于北辰曝2028機率  三立新聞",
+     "description": "兒子選議員慘敗牽動媽媽？傳藍營反對萬美玲連任 于北辰曝2028機率  三立新聞",
      "metadata": {
       "schema_version": 1,
       "author": {
@@ -3961,12 +4385,12 @@
      }
     },
     {
-     "title": "兒子選議員慘敗牽動媽媽？傳藍營反對萬美玲連任 于北辰曝2028機率",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94SFpacWZJX3Z3aXppMklUX3dGb1ZobXVyY05rcFFtZm1ORE1tbEZuamNBRUxndG0tcHhSSHNFSTBBSlBPYXRGbA?oc=5",
+     "title": "兒子選議員慘敗牽動媽媽？傳藍營反對萬美玲連任　于北辰曝2028機率",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94SFpacWZJX3Z3aXppMklUX3dGb1ZobXVyY05rcFFtZm1ORE1tbEZuamNBRUxndG0tcHhSSHNFSTBBSlBPYXRGbNIBTEFVX3lxTE1ibV96akExNFRXSE83YmJqX0VkRndnd2RLd3ZqN09CUHZLZ0xfRFMzOUU2TXFRNkZSMDdueHl5Sjc0Y3ZIVW5MbjRFWm8?oc=5",
      "source": "setn",
      "source_name": "三立新聞網",
      "published": "2026-12-04T17:10:00+08:00",
-     "description": "兒子選議員慘敗牽動媽媽？傳藍營反對萬美玲連任 于北辰曝2028機率  三立新聞",
+     "description": "兒子選議員慘敗牽動媽媽？傳藍營反對萬美玲連任　于北辰曝2028機率  三立新聞",
      "metadata": {
       "schema_version": 1,
       "author": {
@@ -4521,15 +4945,49 @@
     "storm",
     "udn"
    ],
-   "article_count": 19,
+   "article_count": 22,
    "first_seen": "2026-12-02T07:57:00+08:00",
-   "last_updated": "2026-12-05T00:40:19+08:00",
+   "last_updated": "2026-12-05T01:44:02+08:00",
    "tags": [
-    "中國留學生",
     "女大生",
-    "落軌"
+    "留學生",
+    "中國"
    ],
    "articles": [
+    {
+     "title": "張峻陣營相關報導",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9TYjRwX1U2VWFUdmV5aW1PMkotU1U4bHZVZ29EdUROOW5YMWg5YmowcVNGQ1M4dTNxalFsSUtUTTNOMzBYem90Vg?oc=5",
+     "source": "setn",
+     "source_name": "三立新聞網",
+     "published": "2026-12-05T01:44:02+08:00",
+     "description": "張峻陣營相關報導  三立新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "京悅軒相關報導",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8tRlJwWXBmdlhuWm5mWEFXVXlTV05SRUd0dnlsYTQ2aXJMaUluMlBYc29Wa2tSTy16OXNqZHR1OGJEUlh6NThhTw?oc=5",
+     "source": "setn",
+     "source_name": "三立新聞網",
+     "published": "2026-12-05T01:37:10+08:00",
+     "description": "京悅軒相關報導  三立新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
     {
      "title": "擴廠典禮相關報導",
      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45Z3N0UDcxV0xvR0kzcWVwZGRXMUVmaE1vbDhCX1d1ODYzMzdNYlhCV0dfa05nbVd6YjJlM0pWcDBwb2xQMl9hUw?oc=5",
@@ -4599,6 +5057,23 @@
      }
     },
     {
+     "title": "憲法十講相關報導",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8tcS1oWHI3dUNkQXZ5YndQaHpNTEJEZDdadU9ROXFRZXFnai1ZUGY2WUptQ3gzelFzZXJnQ1pta2xQMm5USGVPdw?oc=5",
+     "source": "setn",
+     "source_name": "三立新聞網",
+     "published": "2026-12-04T22:21:12+08:00",
+     "description": "憲法十講相關報導  三立新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
      "title": "東京女大生遭推落軌亡　小池百合子：「那個國家」整天播放抗日電影",
      "link": "https://www.mirrormedia.mg/story/20261204edi061",
      "source": "mirror",
@@ -4649,48 +5124,51 @@
       "acquisition": "gnews",
       "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
-    },
+    }
+   ]
+  },
+  {
+   "id": "a3ae0eac6630",
+   "title": "2026我的貼圖回顧| 搜尋標籤",
+   "outlet_count": 7,
+   "outlets": [
+    "chinatimes",
+    "ebc",
+    "ettoday",
+    "nownews",
+    "setn",
+    "tvbs",
+    "udn"
+   ],
+   "article_count": 16,
+   "first_seen": "2026-12-02T09:42:34+08:00",
+   "last_updated": "2026-12-04T23:07:46+08:00",
+   "tags": [],
+   "articles": [
     {
-     "title": "日本女大生遭推落軌亡   小池百合子諷「那個國家」都在放抗日電影",
-     "link": "https://news.ltn.com.tw/news/world/breakingnews/5663402",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-04T20:17:41+08:00",
-     "description": "東京中央區馬喰町車站月台，發生日本女大學生遭推落身亡、中國籍嫌犯被捕的事件，東京都知事小池百合子今天表示，「那個國家從早到晚都在放抗日電影」。\n\n小池知事在4日的記者會上，針...…",
+     "title": "2026 Wrapped 關鍵字",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95TzNJbzBCeXY5YzlZS0ZnMGpsSmNTRjAxTmlGSGlrN1Vhald0Y1RQbWJTRFUza09kWHRjcFdRNFdPOVZzeDV0ZmM0V3FBUW1ZdzJSTg?oc=5",
+     "source": "nownews",
+     "source_name": "今日新聞",
+     "published": "2026-12-04T23:07:46+08:00",
+     "description": "2026 Wrapped 關鍵字  NOWnews今日新聞",
      "metadata": {
       "schema_version": 1,
       "author": {
        "name": null,
        "source": "unknown"
       },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
     },
     {
-     "title": "陸生「想見媽」推女大生落軌慘死　日本補習班員工目睹中國養育亂象",
-     "link": "https://www.mirrormedia.mg/story/20261204web001",
-     "source": "mirror",
-     "source_name": "鏡週刊",
-     "published": "2026-12-04T13:19:00+08:00",
-     "description": "",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
-     }
-    },
-    {
-     "title": "中國留學生推日女落軌！驚見煽情文「為了見媽媽、他能去殺人」中網轟爆",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52a3dmZHl0V2tReEUwM016NGZwMzdXWFl0SmVKR3ZGcGNKbmdBeWhCY2FOU242MUZQVklFb1dHOWUtZkJzTDlyT9IBTEFVX3lxTE1TVG5wNFlPN3VQckVXdWpiZXpuanBTd0NFaWtGcHN1b3YtM2lEQjM4OG5KbmVMRWRPMEJ2RzB4SFA1QjB4NjFjZ05iRms?oc=5",
+     "title": "2026 AAA亞洲明星盛典",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBKTFVaZXpOdGlWSmFFZlQyaHd5aUlhWnNEc0hxQjlPODhJVlpkcEVmdFIwMHY3elFmQ1EySmh5WU03Vl85cVJBRXRR?oc=5",
      "source": "setn",
      "source_name": "三立新聞網",
-     "published": "2026-12-03T22:18:00+08:00",
-     "description": "中國留學生推日女落軌！驚見煽情文「為了見媽媽、他能去殺人」中網轟爆  三立新聞",
+     "published": "2026-12-04T17:05:04+08:00",
+     "description": "2026 AAA亞洲明星盛典  三立新聞",
      "metadata": {
       "schema_version": 1,
       "author": {
@@ -4699,6 +5177,144 @@
       },
       "acquisition": "gnews",
       "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "AAA頒獎典禮倒數！ 韓星大軍塞爆小港機場 粉絲徹夜卡位追星",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xZUIyNmw4WWYtWFJBZWxoa1VnX0ZfRGpnaHI0M01mZzlBSHpUM1BHXzlwVFNZWl96NVBqVFJPNTV3Ry0yN016VS03UkVoVzNPYmRmSjBiRnVQUQ?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-04T14:45:00+08:00",
+     "description": "影音／AAA頒獎典禮倒數！ 韓星大軍塞爆小港機場 粉絲徹夜卡位追星  TVBS新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "AAA頒獎典禮大咖齊聚 池昌旭、金裕貞、金宣虎等接力抵台｜LIVE",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yWGV0WkVmWmJUQjhBa1BsMy13WEFOWnZTdmhBNVNtUTNWVHNpOGVDdnlpM1k4WVFELWMzOWVXSEh5Zi1kWUJ5Vmc2ZkszZW50N0ZfX0p3?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-04T13:19:53+08:00",
+     "description": "AAA頒獎典禮大咖齊聚 池昌旭、金裕貞、金宣虎等接力抵台｜LIVE  TVBS新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "2026城鎮韌性（防空）演習 苗栗縣榮獲全國特優！",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tSXhBQWJOcmZ3LXpRSmJYbTNUclprbjFqU1lTUGZrUVdUbXhoVGg1VzBwQnlsNVBYc2NKVFVYMWpMOGRpT3BReHhDc3hjNVhE?oc=5",
+     "source": "udn",
+     "source_name": "聯合新聞網",
+     "published": "2026-12-04T11:47:34+08:00",
+     "description": "2026城鎮韌性（防空）演習 苗栗縣榮獲全國特優！  UDN",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "AAA頒獎典禮高雄登場　高市警這時段實施交管",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE51b0NGWVpxSDh5TWpOQ2pYM0pzTFhTV3FiUzNsMkxfbWJrWjZSUElXZXRXM0Rra0FJRVUyczBwZDZPMzhrcDFuUzlmNkvSAVJBVV95cUxQeUxudUdBT0xLd1ByRVlhYmtxUGJ3U2lBa3QtYWdnY2luNWpPdEVZdjJuQjJmYW9SSW9zZWJiSm9DVWhvaWNYc0dnQURHTUdKV3hR?oc=5",
+     "source": "nownews",
+     "source_name": "今日新聞",
+     "published": "2026-12-04T10:19:00+08:00",
+     "description": "AAA頒獎典禮高雄登場　高市警這時段實施交管  NOWnews今日新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "「2026螃蟹肥了」12／6淡水登場　現蒸肥蟹限量特賣",
+     "link": "https://www.ettoday.net/news/20261203/3283101.htm",
+     "source": "ettoday",
+     "source_name": "ETtoday",
+     "published": "2026-12-03T20:58:00+08:00",
+     "description": "秋冬正是品嚐萬里蟹的最佳時節！淡水區漁會將於12月6日（星期日）下午3時，在淡水漁人碼頭淡水魚市舉辦「2026螃蟹肥了」活動，現場除了推出現蒸萬里蟹優惠特賣，還規劃海鮮市集、漁產品試吃、海鮮估價王、海鮮競標及創意手作等豐富活動，並結合淡水河文蛤放流及沙崙石滬淨灘，邀請民眾一邊品嚐當季海味。 《詳全文...》",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
+     }
+    },
+    {
+     "title": "2026 AI創新獎頒獎！國科會攜手企業促智慧醫療落地",
+     "link": "https://news.ebc.net.tw/news/living/583722",
+     "source": "ebc",
+     "source_name": "東森新聞",
+     "published": "2026-12-03T16:36:13.109023+08:00",
+     "description": "國家科學及技術委員會今（3）日於台灣醫療科技展「InnoZone創新技術展區」頒發「2026 AI創新獎」。",
+     "category": "living",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "scraper",
+      "category": "living",
+      "feed_url": "https://news.ebc.net.tw/realtime"
+     }
+    },
+    {
+     "title": "2026屏東南島文化節12 ∕ 5「拿麼潮」登場",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YMGRPUXpfWnBYNjU4Mmg0dG5Ld0xtUk55T2hVWWptbzFTRFpmN3BXMndrRzBUbi1IUmgwNWdlTnVHRTlwM2E2MFpPUm5taXJxRlZSY3NEbWlOWHJBOXF1aVA4dWdLWUNpSTl6Zw?oc=5",
+     "source": "chinatimes",
+     "source_name": "中時新聞網",
+     "published": "2026-12-03T15:00:30+08:00",
+     "description": "2026屏東南島文化節12 ∕ 5「拿麼潮」登場  觸mii",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "2026立委補選 | 焦點",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CdExuMENCY1JJcjJ1Q2NVM1lDUTRpbmZCbVVzYlRRN2RRTHhyRGhCaE1FbzYyYVYxSEotODROU2lRSHRoZDlhcFY3MGVfdEZYaE11TEx6M2pHY28?oc=5",
+     "source": "nownews",
+     "source_name": "今日新聞",
+     "published": "2026-12-03T13:16:02+08:00",
+     "description": "2026立委補選 | 焦點  NOWnews今日新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
     }
    ]
@@ -5105,6 +5721,168 @@
    ]
   },
   {
+   "id": "4520ffca5267",
+   "title": "學者：九合一藍綠勢均力敵　人口大縣成2028選戰關鍵",
+   "outlet_count": 7,
+   "outlets": [
+    "chinatimes",
+    "cna",
+    "ebc",
+    "ltn",
+    "newtalk",
+    "setn",
+    "tvbs"
+   ],
+   "article_count": 8,
+   "first_seen": "2026-12-02T07:35:02+08:00",
+   "last_updated": "2026-12-04T19:43:26+08:00",
+   "tags": [
+    "賴清德",
+    "點名"
+   ],
+   "articles": [
+    {
+     "title": "蔣萬安拚總統？「國師」周映君鐵口直斷：2028、2032都沒機會！",
+     "link": "https://ent.ltn.com.tw/news/breakingnews/5663383",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-04T19:43:26+08:00",
+     "description": "〔娛樂頻道／綜合報導〕蔣萬安成功連任台北市長後，下一步是否挑戰2028總統大位備受矚目。因精準預言柯文哲66歲走入「空亡」而一戰成名的周映君，最近更因在2026九合一選戰寫下「6都命中5都」的預...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "學者：九合一藍綠勢均力敵　人口大縣成2028選戰關鍵",
+     "link": "https://www.cna.com.tw/news/aipl/202612040120.aspx",
+     "source": "cna",
+     "source_name": "中央社",
+     "published": "2026-12-04T13:50:12+08:00",
+     "description": "（中央社記者謝怡璇台北4日電）九合一選舉落幕，藍綠版圖呈現五五波。政大選研中心主任蕭怡靖分析，人口大縣為2028總統選舉關鍵，藍綠執政縣市分別涵蓋約47%與51%選舉人口，顯示兩黨勢均力敵；至於外界關注的洋流效應，從催票率觀察，並未催出額外綠營支持者。",
+     "author": "謝怡璇",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": "謝怡璇",
+       "source": "description"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/rsscna/politics"
+     }
+    },
+    {
+     "title": "點名3人挑戰賴清德！黃暐瀚看好他 斷言這人「優勢全丟」已出局",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9URkNtWUQwSDl3N2RHV1pxWVE0Y3pNZXFJTm9NTmFLSzM2VllCZXBKMjdzNDk0bDNQZ1AxLVg5eUJkWFloMGJ4RGRrV0RaVVpzQVVF?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-04T09:40:00+08:00",
+     "description": "點名3人挑戰賴清德！黃暐瀚看好他 斷言這人「優勢全丟」已出局  TVBS新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "2028誰戰賴清德？黃暐瀚「點名這3人」：鄭麗文沒優勢了",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBlZTZTV3ROcURndV8wSUxEd3ZZdHVrOG9xbWF5WEo2SGJmRXpoVnVINFF4Z3JHaFNaczZaWW5XRTRPVDJhekR4T9IBTEFVX3lxTFB6VTRCVFUwUGFpMjZNLVdvUHI3OS1kcE1jQ2d6eFRXT1ZoVTBOS0x1c3hXdlQwT1ZhbU15cG5ERktBb2dYWVRPRWc2cVA?oc=5",
+     "source": "setn",
+     "source_name": "三立新聞網",
+     "published": "2026-12-03T17:58:00+08:00",
+     "description": "2028誰戰賴清德？黃暐瀚「點名這3人」：鄭麗文沒優勢了  三立新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "陳揮文：「洋流」成2028關鍵 預言賴清德將連任",
+     "link": "https://news.ebc.net.tw/news/politics/583645",
+     "source": "ebc",
+     "source_name": "東森新聞",
+     "published": "2026-12-03T10:38:01.048133+08:00",
+     "description": "2026九合一選舉民進黨收復6縣市，資深媒體人陳揮文分析，若現在舉行總統及立委改選，賴清德可能過半連任，綠委席次更有機會突破57席，再度完全執政。",
+     "category": "politics",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "scraper",
+      "category": "politics",
+      "feed_url": "https://news.ebc.net.tw/realtime"
+     }
+    },
+    {
+     "title": "陳其邁被點名接閣揆 柯志恩：賴清德會給潛在對手更大麥克風？",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0eUpxQ1hCcmxUN3AtOGpaZXpzSmpyaXdzdzNlbXpqUjlQY0RlY0lnTDM0OFJLenVtYlBNMVpmbXdTbldzQ3FCOEJWa3BZSzNRNE9HZHBwbFZLeFU?oc=5",
+     "source": "newtalk",
+     "source_name": "新頭殼",
+     "published": "2026-12-03T09:41:59+08:00",
+     "description": "陳其邁被點名接閣揆 柯志恩：賴清德會給潛在對手更大麥克風？  Newtalk新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:newtalk.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "誰替賴清德操盤2028？陳其邁等3人被點名　吳子嘉看好「他」接閣揆",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sOVE1M3ZXenlPWVloUGNUc0djMnF6T20tMGZiM2ZsdFNZS3JaN0hjNFBMLW1xRTJ0b2JIczFtUGZpcnRLeG1JctIBTEFVX3lxTFA0b3E0RkJmOE9Ec2lEOEZFVC0wS2xzTzZIWUFJcmEyZW5tdG9jYWQydFdZMmRZVnhHYmFTVHltblQ4bnhvNnVfR0FIVGU?oc=5",
+     "source": "setn",
+     "source_name": "三立新聞網",
+     "published": "2026-12-02T14:42:00+08:00",
+     "description": "誰替賴清德操盤2028？陳其邁等3人被點名　吳子嘉看好「他」接閣揆  三立新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "不是陳其邁？吳子嘉鐵口直斷新閣揆人選 揭賴清德2028布局",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qaXhpVEY2djdyR0FJSFpVR1lwbE5ucVQ2VlBfR3pxUURkS2tCTjdXVkM3M1ZxTHNBeU1EWDg3N0R4TXJOUHBtQXZLd1VsRkRGSTFGRDdsWWJyc2tkY0Q2VjVFX2MxSC1YdC1nZ3pn?oc=5",
+     "source": "chinatimes",
+     "source_name": "中時新聞網",
+     "published": "2026-12-02T07:35:02+08:00",
+     "description": "不是陳其邁？吳子嘉鐵口直斷新閣揆人選 揭賴清德2028布局  中時新聞網",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    }
+   ]
+  },
+  {
    "id": "6f8cabdd3bba",
    "title": "李四川籌組新北市小內閣  強調有益人才都會考慮",
    "outlet_count": 7,
@@ -5303,199 +6081,7 @@
    ]
   },
   {
-   "id": "a3ae0eac6630",
-   "title": "2026我的貼圖回顧| 搜尋標籤",
-   "outlet_count": 7,
-   "outlets": [
-    "chinatimes",
-    "ebc",
-    "ettoday",
-    "nownews",
-    "setn",
-    "tvbs",
-    "udn"
-   ],
-   "article_count": 17,
-   "first_seen": "2026-12-02T09:42:34+08:00",
-   "last_updated": "2026-12-04T17:05:04+08:00",
-   "tags": [],
-   "articles": [
-    {
-     "title": "2026 AAA亞洲明星盛典",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBKTFVaZXpOdGlWSmFFZlQyaHd5aUlhWnNEc0hxQjlPODhJVlpkcEVmdFIwMHY3elFmQ1EySmh5WU03Vl85cVJBRXRR?oc=5",
-     "source": "setn",
-     "source_name": "三立新聞網",
-     "published": "2026-12-04T17:05:04+08:00",
-     "description": "2026 AAA亞洲明星盛典  三立新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "AAA頒獎典禮倒數！ 韓星大軍塞爆小港機場 粉絲徹夜卡位追星",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xZUIyNmw4WWYtWFJBZWxoa1VnX0ZfRGpnaHI0M01mZzlBSHpUM1BHXzlwVFNZWl96NVBqVFJPNTV3Ry0yN016VS03UkVoVzNPYmRmSjBiRnVQUQ?oc=5",
-     "source": "tvbs",
-     "source_name": "TVBS",
-     "published": "2026-12-04T14:45:00+08:00",
-     "description": "影音／AAA頒獎典禮倒數！ 韓星大軍塞爆小港機場 粉絲徹夜卡位追星  TVBS新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "AAA頒獎典禮大咖齊聚 池昌旭、金裕貞、金宣虎等接力抵台｜LIVE",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yWGV0WkVmWmJUQjhBa1BsMy13WEFOWnZTdmhBNVNtUTNWVHNpOGVDdnlpM1k4WVFELWMzOWVXSEh5Zi1kWUJ5Vmc2ZkszZW50N0ZfX0p3?oc=5",
-     "source": "tvbs",
-     "source_name": "TVBS",
-     "published": "2026-12-04T13:19:53+08:00",
-     "description": "AAA頒獎典禮大咖齊聚 池昌旭、金裕貞、金宣虎等接力抵台｜LIVE  TVBS新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "2026城鎮韌性（防空）演習 苗栗縣榮獲全國特優！",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tSXhBQWJOcmZ3LXpRSmJYbTNUclprbjFqU1lTUGZrUVdUbXhoVGg1VzBwQnlsNVBYc2NKVFVYMWpMOGRpT3BReHhDc3hjNVhE?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-04T11:47:34+08:00",
-     "description": "2026城鎮韌性（防空）演習 苗栗縣榮獲全國特優！  UDN",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "AAA頒獎典禮高雄登場　高市警這時段實施交管",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE51b0NGWVpxSDh5TWpOQ2pYM0pzTFhTV3FiUzNsMkxfbWJrWjZSUElXZXRXM0Rra0FJRVUyczBwZDZPMzhrcDFuUzlmNkvSAVJBVV95cUxQeUxudUdBT0xLd1ByRVlhYmtxUGJ3U2lBa3QtYWdnY2luNWpPdEVZdjJuQjJmYW9SSW9zZWJiSm9DVWhvaWNYc0dnQURHTUdKV3hR?oc=5",
-     "source": "nownews",
-     "source_name": "今日新聞",
-     "published": "2026-12-04T10:19:00+08:00",
-     "description": "AAA頒獎典禮高雄登場　高市警這時段實施交管  NOWnews今日新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "「2026螃蟹肥了」12／6淡水登場　現蒸肥蟹限量特賣",
-     "link": "https://www.ettoday.net/news/20261203/3283101.htm",
-     "source": "ettoday",
-     "source_name": "ETtoday",
-     "published": "2026-12-03T20:58:00+08:00",
-     "description": "秋冬正是品嚐萬里蟹的最佳時節！淡水區漁會將於12月6日（星期日）下午3時，在淡水漁人碼頭淡水魚市舉辦「2026螃蟹肥了」活動，現場除了推出現蒸萬里蟹優惠特賣，還規劃海鮮市集、漁產品試吃、海鮮估價王、海鮮競標及創意手作等豐富活動，並結合淡水河文蛤放流及沙崙石滬淨灘，邀請民眾一邊品嚐當季海味。 《詳全文...》",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
-     }
-    },
-    {
-     "title": "2026 AI創新獎頒獎！國科會攜手企業促智慧醫療落地",
-     "link": "https://news.ebc.net.tw/news/living/583722",
-     "source": "ebc",
-     "source_name": "東森新聞",
-     "published": "2026-12-03T16:36:13.109023+08:00",
-     "description": "國家科學及技術委員會今（3）日於台灣醫療科技展「InnoZone創新技術展區」頒發「2026 AI創新獎」。",
-     "category": "living",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "scraper",
-      "category": "living",
-      "feed_url": "https://news.ebc.net.tw/realtime"
-     }
-    },
-    {
-     "title": "2026屏東南島文化節12 ∕ 5「拿麼潮」登場",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YMGRPUXpfWnBYNjU4Mmg0dG5Ld0xtUk55T2hVWWptbzFTRFpmN3BXMndrRzBUbi1IUmgwNWdlTnVHRTlwM2E2MFpPUm5taXJxRlZSY3NEbWlOWHJBOXF1aVA4dWdLWUNpSTl6Zw?oc=5",
-     "source": "chinatimes",
-     "source_name": "中時新聞網",
-     "published": "2026-12-03T15:00:30+08:00",
-     "description": "2026屏東南島文化節12 ∕ 5「拿麼潮」登場  觸mii",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "2026立委補選 | 焦點",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CdExuMENCY1JJcjJ1Q2NVM1lDUTRpbmZCbVVzYlRRN2RRTHhyRGhCaE1FbzYyYVYxSEotODROU2lRSHRoZDlhcFY3MGVfdEZYaE11TEx6M2pHY28?oc=5",
-     "source": "nownews",
-     "source_name": "今日新聞",
-     "published": "2026-12-03T13:16:02+08:00",
-     "description": "2026立委補選 | 焦點  NOWnews今日新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "春節返鄉| 搜尋標籤",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tYl9GQTFFajJTbmdJeWVSa2FFRHpvUGtVUFlFWFZjalhrWGVqdEN5LXJNemNDZGpNOE5XTzRSTzRMdHJQVWxIdlV3UWNTYzM1TnZYMk5ya0FyVlROcmhEN0daanZSaE5UUDNGRDdPcXJPWDRJaDhJ?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-03T12:24:02+08:00",
-     "description": "春節返鄉| 搜尋標籤  udn 女子漾",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    }
-   ]
-  },
-  {
-   "id": "ef731076558d",
+   "id": "df7b42976e74",
    "title": "特斯拉SpaceX傳拚耶誕前宣布合併　董事長揭進度",
    "outlet_count": 7,
    "outlets": [
@@ -5507,12 +6093,12 @@
     "setn",
     "udn"
    ],
-   "article_count": 10,
-   "first_seen": "2026-12-02T05:00:00+08:00",
+   "article_count": 9,
+   "first_seen": "2026-12-02T10:46:00+08:00",
    "last_updated": "2026-12-04T12:24:30.332757+08:00",
    "tags": [
-    "輝達",
     "黃仁勳",
+    "輝達",
     "太空"
    ],
    "articles": [
@@ -5671,23 +6257,6 @@
       },
       "acquisition": "gnews",
       "feed_url": "https://news.google.com/rss/search?q=site:newtalk.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "輝達與 SpaceX 合作推出 Kyber Galaxy 大摩看好台光電、嘉澤與鴻海",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TUVRhcFFWUGpUSko0VFNzRHlZVzRQTXRwYWZGbzhGMEJPMDFxcDN3dHRhTm42WU1kcjJaR1BDWW9UTng5aUJ2VE1Uc0QtX3RacXZJdmZXaEEtUdIBX0FVX3lxTFB4YjIxdXhyZGNLUHhyODlSUjhaeFBxZTNOY2o2dTJaQVhkYXhmUkh1aDAtQWg4TzVuU2p1TlVSTXN6RGNGcENFUEVheGRycDZTNksxOXhJMV80ZFYta3Qw?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-02T05:00:00+08:00",
-     "description": "輝達與 SpaceX 合作推出 Kyber Galaxy 大摩看好台光電、嘉澤與鴻海  經濟日報",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
     }
    ]
@@ -6190,11 +6759,11 @@
     },
     {
      "title": "賈永婕「邊跑邊哭」劉寶傑評像北韓 沈伯洋嗆：應多讀歷史",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wcDRXUXZPVy1ybHZSUjc3NlhKdkxsbnBNUG9BdnJ3SFowWVNGbVhrc0ZJYXBjSDBCUjlDd2VFVWs1OGY5eDRtaU01UGdQTGFmcDlj0gFYQVVfeXFMT21xd01aM1BESnlBMGFEZEFWc0J0R1VyVEhnODB4TFpvNzlPQVEyNkN5Y29SNkJqZThVdDBVUENfR3ZsZUNPTDNpc1N2N3BlZ1hKMUU1TmtiQg?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZT3o2M2hvV2xVb3VVaVptMEZzOFRwNm5OMF8yY2ttU01yUzFPQy05S2xSWFBqZ05VUXF0WnVxVDlaOWJpcFRVZDNEQWh2VDBpc3Z30gFYQVVfeXFMUHl0MXVFSWk3U05lTWs0ZlAya2VLOThhdGUwSi1HRXY5MVZIYkJtWmJ6NjlNZnFacW4zZ2Z3ZHdWamRDUTdGSExfcDdLQ3Yyb21tcTNmM29fUQ?oc=5",
      "source": "udn",
      "source_name": "聯合新聞網",
      "published": "2026-12-03T11:00:42+08:00",
-     "description": "賈永婕「邊跑邊哭」劉寶傑評像北韓 沈伯洋嗆：應多讀歷史  UDN",
+     "description": "賈永婕「邊跑邊哭」劉寶傑評像北韓 沈伯洋嗆：應多讀歷史  udn",
      "metadata": {
       "schema_version": 1,
       "author": {
@@ -6207,11 +6776,11 @@
     },
     {
      "title": "賈永婕「邊跑邊哭」劉寶傑評像北韓 沈伯洋嗆：應多讀歷史",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZT3o2M2hvV2xVb3VVaVptMEZzOFRwNm5OMF8yY2ttU01yUzFPQy05S2xSWFBqZ05VUXF0WnVxVDlaOWJpcFRVZDNEQWh2VDBpc3Z30gFYQVVfeXFMUHl0MXVFSWk3U05lTWs0ZlAya2VLOThhdGUwSi1HRXY5MVZIYkJtWmJ6NjlNZnFacW4zZ2Z3ZHdWamRDUTdGSExfcDdLQ3Yyb21tcTNmM29fUQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wcDRXUXZPVy1ybHZSUjc3NlhKdkxsbnBNUG9BdnJ3SFowWVNGbVhrc0ZJYXBjSDBCUjlDd2VFVWs1OGY5eDRtaU01UGdQTGFmcDlj0gFYQVVfeXFMT21xd01aM1BESnlBMGFEZEFWc0J0R1VyVEhnODB4TFpvNzlPQVEyNkN5Y29SNkJqZThVdDBVUENfR3ZsZUNPTDNpc1N2N3BlZ1hKMUU1TmtiQg?oc=5",
      "source": "udn",
      "source_name": "聯合新聞網",
      "published": "2026-12-03T11:00:42+08:00",
-     "description": "賈永婕「邊跑邊哭」劉寶傑評像北韓 沈伯洋嗆：應多讀歷史  udn",
+     "description": "賈永婕「邊跑邊哭」劉寶傑評像北韓 沈伯洋嗆：應多讀歷史  UDN",
      "metadata": {
       "schema_version": 1,
       "author": {
@@ -6402,9 +6971,9 @@
    "first_seen": "2026-12-02T19:14:01+08:00",
    "last_updated": "2026-12-03T13:52:13+08:00",
    "tags": [
-    "駭客",
+    "勒索",
     "鴻海",
-    "勒索"
+    "駭客"
    ],
    "claims": [
     {
@@ -7313,151 +7882,6 @@
    ]
   },
   {
-   "id": "4520ffca5267",
-   "title": "學者：九合一藍綠勢均力敵　人口大縣成2028選戰關鍵",
-   "outlet_count": 6,
-   "outlets": [
-    "chinatimes",
-    "cna",
-    "ebc",
-    "ltn",
-    "newtalk",
-    "setn"
-   ],
-   "article_count": 7,
-   "first_seen": "2026-12-02T07:35:02+08:00",
-   "last_updated": "2026-12-04T19:43:26+08:00",
-   "tags": [
-    "賴清德",
-    "陳其邁",
-    "閣揆"
-   ],
-   "articles": [
-    {
-     "title": "蔣萬安拚總統？「國師」周映君鐵口直斷：2028、2032都沒機會！",
-     "link": "https://ent.ltn.com.tw/news/breakingnews/5663383",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-04T19:43:26+08:00",
-     "description": "〔娛樂頻道／綜合報導〕蔣萬安成功連任台北市長後，下一步是否挑戰2028總統大位備受矚目。因精準預言柯文哲66歲走入「空亡」而一戰成名的周映君，最近更因在2026九合一選戰寫下「6都命中5都」的預...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "學者：九合一藍綠勢均力敵　人口大縣成2028選戰關鍵",
-     "link": "https://www.cna.com.tw/news/aipl/202612040120.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-04T13:50:12+08:00",
-     "description": "（中央社記者謝怡璇台北4日電）九合一選舉落幕，藍綠版圖呈現五五波。政大選研中心主任蕭怡靖分析，人口大縣為2028總統選舉關鍵，藍綠執政縣市分別涵蓋約47%與51%選舉人口，顯示兩黨勢均力敵；至於外界關注的洋流效應，從催票率觀察，並未催出額外綠營支持者。",
-     "author": "謝怡璇",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": "謝怡璇",
-       "source": "description"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/politics"
-     }
-    },
-    {
-     "title": "2028誰戰賴清德？黃暐瀚「點名這3人」：鄭麗文沒優勢了",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBlZTZTV3ROcURndV8wSUxEd3ZZdHVrOG9xbWF5WEo2SGJmRXpoVnVINFF4Z3JHaFNaczZaWW5XRTRPVDJhekR4T9IBTEFVX3lxTFB6VTRCVFUwUGFpMjZNLVdvUHI3OS1kcE1jQ2d6eFRXT1ZoVTBOS0x1c3hXdlQwT1ZhbU15cG5ERktBb2dYWVRPRWc2cVA?oc=5",
-     "source": "setn",
-     "source_name": "三立新聞網",
-     "published": "2026-12-03T17:58:00+08:00",
-     "description": "2028誰戰賴清德？黃暐瀚「點名這3人」：鄭麗文沒優勢了  三立新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "陳揮文：「洋流」成2028關鍵 預言賴清德將連任",
-     "link": "https://news.ebc.net.tw/news/politics/583645",
-     "source": "ebc",
-     "source_name": "東森新聞",
-     "published": "2026-12-03T10:38:01.048133+08:00",
-     "description": "2026九合一選舉民進黨收復6縣市，資深媒體人陳揮文分析，若現在舉行總統及立委改選，賴清德可能過半連任，綠委席次更有機會突破57席，再度完全執政。",
-     "category": "politics",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "scraper",
-      "category": "politics",
-      "feed_url": "https://news.ebc.net.tw/realtime"
-     }
-    },
-    {
-     "title": "陳其邁被點名接閣揆 柯志恩：賴清德會給潛在對手更大麥克風？",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0eUpxQ1hCcmxUN3AtOGpaZXpzSmpyaXdzdzNlbXpqUjlQY0RlY0lnTDM0OFJLenVtYlBNMVpmbXdTbldzQ3FCOEJWa3BZSzNRNE9HZHBwbFZLeFU?oc=5",
-     "source": "newtalk",
-     "source_name": "新頭殼",
-     "published": "2026-12-03T09:41:59+08:00",
-     "description": "陳其邁被點名接閣揆 柯志恩：賴清德會給潛在對手更大麥克風？  Newtalk新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:newtalk.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "誰替賴清德操盤2028？陳其邁等3人被點名　吳子嘉看好「他」接閣揆",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sOVE1M3ZXenlPWVloUGNUc0djMnF6T20tMGZiM2ZsdFNZS3JaN0hjNFBMLW1xRTJ0b2JIczFtUGZpcnRLeG1JctIBTEFVX3lxTFA0b3E0RkJmOE9Ec2lEOEZFVC0wS2xzTzZIWUFJcmEyZW5tdG9jYWQydFdZMmRZVnhHYmFTVHltblQ4bnhvNnVfR0FIVGU?oc=5",
-     "source": "setn",
-     "source_name": "三立新聞網",
-     "published": "2026-12-02T14:42:00+08:00",
-     "description": "誰替賴清德操盤2028？陳其邁等3人被點名　吳子嘉看好「他」接閣揆  三立新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "不是陳其邁？吳子嘉鐵口直斷新閣揆人選 揭賴清德2028布局",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qaXhpVEY2djdyR0FJSFpVR1lwbE5ucVQ2VlBfR3pxUURkS2tCTjdXVkM3M1ZxTHNBeU1EWDg3N0R4TXJOUHBtQXZLd1VsRkRGSTFGRDdsWWJyc2tkY0Q2VjVFX2MxSC1YdC1nZ3pn?oc=5",
-     "source": "chinatimes",
-     "source_name": "中時新聞網",
-     "published": "2026-12-02T07:35:02+08:00",
-     "description": "不是陳其邁？吳子嘉鐵口直斷新閣揆人選 揭賴清德2028布局  中時新聞網",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    }
-   ]
-  },
-  {
    "id": "e01e75900506",
    "title": "台中地檢署外女子遭砍傷　涉案丈夫犯後逃逸落網",
    "outlet_count": 6,
@@ -7669,7 +8093,7 @@
    "tags": [
     "大衛像",
     "義大利",
-    "電影"
+    "重罰"
    ],
    "claims": [
     {
@@ -7993,8 +8417,8 @@
    "last_updated": "2026-12-04T10:06:00+08:00",
    "tags": [
     "長照壓力",
-    "台中",
-    "餓死"
+    "餓死",
+    "台中"
    ],
    "articles": [
     {
@@ -8431,7 +8855,7 @@
    ]
   },
   {
-   "id": "4aa306849161",
+   "id": "21273004f702",
    "title": "中國新增部分釋迦輸入  農業部：無助台灣農產外銷",
    "outlet_count": 6,
    "outlets": [
@@ -8556,7 +8980,7 @@
     },
     {
      "title": "中國新增台灣釋迦果園名單　農業部批：不符國際規範、無科學根據",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB0YlM5N0lJcm9SalRQd0JiNkNXRzhjZEVzeFJ3cm0wUy1mbzRqeTZrZHUxdWtDXzVvT254VUlVNjNoS1Z2Ylp3alByTHjSAVJBVV95cUxNd2ZnWWlvZmpjQVkxa3pMMnJfSU5iZ0tYQ2gyeU05UjhfbmIzOGxUVjY0ZlJ1MGoxQmxzaFZxeFBRYW14eFk0MTRJMHgtVVBBR0RB?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13ZmdZaW9mamNBWTFrekwycl9JTmJnS1hDaDJ5TTlSOF9uYjM4bFRWNjRmUnUwajFCbHNoVnF4UFFhbXh4WTQxNEkweC1VUEFHREHSAVJBVV95cUxNd2ZnWWlvZmpjQVkxa3pMMnJfSU5iZ0tYQ2gyeU05UjhfbmIzOGxUVjY0ZlJ1MGoxQmxzaFZxeFBRYW14eFk0MTRJMHgtVVBBR0RB?oc=5",
      "source": "nownews",
      "source_name": "今日新聞",
      "published": "2026-12-02T14:31:29+08:00",
@@ -8573,7 +8997,7 @@
     },
     {
      "title": "中國新增台灣釋迦果園名單　農業部批：不符國際規範、無科學根據",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13ZmdZaW9mamNBWTFrekwycl9JTmJnS1hDaDJ5TTlSOF9uYjM4bFRWNjRmUnUwajFCbHNoVnF4UFFhbXh4WTQxNEkweC1VUEFHREHSAVJBVV95cUxNd2ZnWWlvZmpjQVkxa3pMMnJfSU5iZ0tYQ2gyeU05UjhfbmIzOGxUVjY0ZlJ1MGoxQmxzaFZxeFBRYW14eFk0MTRJMHgtVVBBR0RB?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB0YlM5N0lJcm9SalRQd0JiNkNXRzhjZEVzeFJ3cm0wUy1mbzRqeTZrZHUxdWtDXzVvT254VUlVNjNoS1Z2Ylp3alByTHjSAVJBVV95cUxNd2ZnWWlvZmpjQVkxa3pMMnJfSU5iZ0tYQ2gyeU05UjhfbmIzOGxUVjY0ZlJ1MGoxQmxzaFZxeFBRYW14eFk0MTRJMHgtVVBBR0RB?oc=5",
      "source": "nownews",
      "source_name": "今日新聞",
      "published": "2026-12-02T14:31:29+08:00",
@@ -8601,14 +9025,31 @@
     "setn",
     "udn"
    ],
-   "article_count": 26,
+   "article_count": 28,
    "first_seen": "2026-12-03T16:00:00+08:00",
-   "last_updated": "2026-12-05T00:34:02+08:00",
+   "last_updated": "2026-12-05T02:19:00+08:00",
    "tags": [
     "營收",
     "創新高"
    ],
    "articles": [
+    {
+     "title": "股王信驊11月營收突破21億、連13個月創新高 明年出貨看增",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JRHJjTmpNVEk5Q3NQVUdOdHROTGljeUhrZlRxRWt2UC1SQ0ZkMURPby0wcnNwUzAxTzZ2eENBb0tkWDRYM3IyclRwWTBuSXF1ZkpBcVlTcnZod9IBX0FVX3lxTFBQZWdrRDBKUHVRM1NSZTVYTmdLeUhpWGlwTUJqdVMwUGlob0R3TGpQQzhGR0RrNHJMbHZmMUJuckhxS3FxeGNlbDBWU0pES0t5ZG5vck5UU0Y2WVVaWFRj?oc=5",
+     "source": "udn",
+     "source_name": "聯合新聞網",
+     "published": "2026-12-05T02:19:00+08:00",
+     "description": "股王信驊11月營收突破21億、連13個月創新高 明年出貨看增  經濟日報",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
     {
      "title": "AES 11月營收月成長4% 出貨強強滾",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oWGJLcVhoMkdnU3BFd1laZjItZVo4Yk9ESUpSWllqNmt5WEFhdXloZU51OV9VakpJd1AyQkFnbDRybXdQaEczUVlUWTJHU3RM0gFWQVVfeXFMTVJtWXA4ZFM4eHRqLVprMUVXT3MwQTlPakVIakhYUjk2SG90V3JoOVA3ZTdqeWI4Vk5PX3p4cExkR2xCMGxuOExHLXhDRTc4N0UxdjkwN2c?oc=5",
@@ -8760,23 +9201,6 @@
       },
       "acquisition": "rss",
       "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "雙鴻營收／11月41.8億元、年增逾七成 單月首破40億元大關創新高",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBudzZxZFVPd2dtMlMxV3lEZTdrUnByRlh4SHRjamdJVS1rQVVnX19TbkFiOEZxSGluVlZfdnJRWDdKaDlYMUhjQXhoekNadTJoc1hlSXF2Y1VrSFnSAWBBVV95cUxQVkVzUkZyajUyTmFQSl9Wb1I0eXNFWDFuNkpSTmJ6M0VDQ1l4WFBkVl94QTZ6RzRrMkxNT1MwTUtWaVJPYVJEVG4tQ2Z3VnlfVUhNZ1FoYjVRRkp6Q1ZvZy0?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-04T18:41:58+08:00",
-     "description": "雙鴻營收／11月41.8億元、年增逾七成 單月首破40億元大關創新高  經濟日報",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
     }
    ]
@@ -9142,131 +9566,6 @@
    ]
   },
   {
-   "id": "cc9849c0454f",
-   "title": "美國會約談輝達法務長泰德　聚焦高階晶片管控",
-   "outlet_count": 5,
-   "outlets": [
-    "cna",
-    "ettoday",
-    "ltn",
-    "setn",
-    "udn"
-   ],
-   "article_count": 6,
-   "first_seen": "2026-12-02T05:54:00+08:00",
-   "last_updated": "2026-12-04T11:53:00+08:00",
-   "tags": [
-    "輝達法務長",
-    "高階晶片管控",
-    "美國會約談輝"
-   ],
-   "articles": [
-    {
-     "title": "輝達法務長認了！中企曾提晶片管制修改意見　他親自轉達美政府",
-     "link": "https://www.ettoday.net/news/20261204/3283281.htm",
-     "source": "ettoday",
-     "source_name": "ETtoday",
-     "published": "2026-12-04T11:53:00+08:00",
-     "description": "美國眾議院外交委員會表示，輝達（Nvidia）法務長泰特（Tim Teter）2日接受4名眾議員閉門約談，承認中國科技巨頭阿里巴巴、字節跳動今年稍早曾就美國政府擬對輝達AI晶片銷往中國所設定的管制條件提出修改意見，且由泰特親自在電話會議上向美國政府機關轉達。 《詳全文...》",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
-     }
-    },
-    {
-     "title": "美對銷中晶片設限　輝達法務長稱中企曾提意見",
-     "link": "https://www.cna.com.tw/news/aopl/202612040033.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-04T09:21:01+08:00",
-     "description": "（中央社華盛頓3日綜合外電報導）美國聯邦眾議院外交事務委員會表示，中國科技巨擘阿里巴巴和字節跳動今年曾參與提供意見，內容涉及美國總統川普政府計劃對輝達人工智慧（AI）晶片銷往中國所設下的條件。",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/intworld"
-     }
-    },
-    {
-     "title": "美國會約談輝達法務長 聚焦高階晶片管控",
-     "link": "https://ec.ltn.com.tw/article/breakingnews/5661262",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-02T22:57:56+08:00",
-     "description": "輝達法務長泰德繼執行長黃仁勳之後，今天也出席美國國會閉門約談。輝達內部晶片輸出管控及與政府主管部門溝通等，預料是議員關注焦點。\n\n\n輝達（NVIDIA）執行長黃仁勳昨天出席聯邦眾議院外...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "繼黃仁勳之後…美國會約談輝達法務長泰德 聚焦高階晶片管控",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTandyeU93QWh3clBKV2RrUkZIdDJ5TTNmaTdZWGozTTRWMmUxeXk2SUxoNnRBR2NmRDZsNFdpVmtsY0g3TkZDRjdYYlZBSmdteW40?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-02T22:30:16+08:00",
-     "description": "繼黃仁勳之後…美國會約談輝達法務長泰德 聚焦高階晶片管控  udn",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "美國會約談輝達法務長泰德　聚焦高階晶片管控",
-     "link": "https://www.cna.com.tw/news/aopl/202612020334.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-02T22:13:34+08:00",
-     "description": "（中央社記者廖漢原華盛頓2日專電）輝達法務長泰德繼執行長黃仁勳之後，今天也出席美國國會閉門約談。輝達內部晶片輸出管控及與政府主管部門溝通等，預料是議員關注焦點。",
-     "author": "廖漢原",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": "廖漢原",
-       "source": "description"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/intworld"
-     }
-    },
-    {
-     "title": "黃仁勳赴國會約談！輝達財務長丟定心丸：公司成長不受出口管制影響",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1oNURVQ25MYTJLZ0x6QmUzOUxLdS1vZXB3azJQSVNvNWFlWVdHUDM1am15M2JQdS1SdUtUclRKTHgzUmJ4VHZPVtIBTEFVX3lxTE1qb3oxYmFBMHRRQXh5cHlqb0F2OF9WYm5ieXZ0T1FSNDlqOXRUVzcteFdyWG9rMUExQXJwVnpjNnZmRm9UM1RTdmtoZE4?oc=5",
-     "source": "setn",
-     "source_name": "三立新聞網",
-     "published": "2026-12-02T05:54:00+08:00",
-     "description": "黃仁勳赴國會約談！輝達財務長丟定心丸：公司成長不受出口管制影響  三立新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    }
-   ]
-  },
-  {
    "id": "fbbe95b8fb4e",
    "title": "孫淑媚姊姊腦溢血昏迷！她無助發文：該怎麼辦　邱議瑩已出手處理",
    "outlet_count": 5,
@@ -9282,8 +9581,8 @@
    "last_updated": "2026-12-04T11:27:06+08:00",
    "tags": [
     "腦溢血昏迷",
-    "邱議瑩",
-    "孫淑媚"
+    "孫淑媚",
+    "邱議瑩"
    ],
    "articles": [
     {
@@ -9387,201 +9686,6 @@
       },
       "acquisition": "gnews",
       "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    }
-   ]
-  },
-  {
-   "id": "91bda4ed431c",
-   "title": "金正恩訪北京會習近平  首爾促兩人為朝鮮半島和平作貢獻",
-   "outlet_count": 5,
-   "outlets": [
-    "cna",
-    "ebc",
-    "ettoday",
-    "pts",
-    "udn"
-   ],
-   "article_count": 10,
-   "first_seen": "2026-12-02T04:30:47.215180+08:00",
-   "last_updated": "2026-12-04T10:29:23+08:00",
-   "tags": [
-    "北京會習近平",
-    "金正恩訪",
-    "國際焦點"
-   ],
-   "articles": [
-    {
-     "title": "金正恩結束訪中返國北韓稱此行凸顯雙邊關係深化| 國際焦點| 全球",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLeE44RzZFQ0I1V0Ffb0JXZmJuRXFYdzJCUUpnVVhTZ3k3SGJReF84Nm5HWGlMMWRWZHVPdTgyZlU1amhTY09od3VTT2VYczBL?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-04T10:29:23+08:00",
-     "description": "金正恩結束訪中返國北韓稱此行凸顯雙邊關係深化| 國際焦點| 全球  UDN",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "金正恩訪北京會習近平北韓官媒：共同維護主權安全| 國際焦點| 全球",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NaTR0LTJySk52UTZnTm1Md2lpNThqZVFsQU5uS09tbFZFTUZVNkdvYXBwbFgyUzBBWTNpdVRLdm9PeDZydFpaT3BuUExuVGxY?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-02T19:04:50+08:00",
-     "description": "金正恩訪北京會習近平北韓官媒：共同維護主權安全| 國際焦點| 全球  UDN",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "金正恩訪北京會習近平　北韓官媒：共同維護主權安全",
-     "link": "https://www.cna.com.tw/news/aopl/202612020283.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-02T18:41:39+08:00",
-     "description": "（中央社記者楊啟芳首爾2日專電）北韓領導人金正恩昨天與中國國家主席習近平在北京舉行會談，北韓官媒今天報導，雙方在相互信任的氛圍中，就共同維護兩國主權及安全等達成共識。不過，北韓與中國官媒的報導內容存在差異。",
-     "author": "楊啟芳",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": "楊啟芳",
-       "source": "description"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/intworld"
-     }
-    },
-    {
-     "title": "金正恩訪北京會習近平稱發展兩國關係是北韓首要戰略任務| 國際焦點| 全球",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EVlJ3VFVVbVpHMGRZcXdOTnpZTWwzblpmWS1LeFplLWV1Z01CS09hMEozdVRSMllyZFAzMVg5b251di11bFdURXY0VHhPT3BW?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-02T17:57:58+08:00",
-     "description": "金正恩訪北京會習近平稱發展兩國關係是北韓首要戰略任務| 國際焦點| 全球  udn",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "金正恩訪北京會習近平　稱發展兩國關係是北韓首要戰略任務",
-     "link": "https://www.cna.com.tw/news/acn/202612020264.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-02T17:36:57+08:00",
-     "description": "（中央社北京2日綜合外電報導）北韓官媒報導，正在北京進行歷史性國是訪問的北韓領導人金正恩告訴中國國家主席習近平，發展兩國關係是北韓的「首要戰略任務」。",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/intworld"
-     }
-    },
-    {
-     "title": "金正恩訪北京會習近平首爾促兩人為朝鮮半島和平作貢獻| 國際焦點| 全球",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmSnd6OXpXOVNkeGw0cExsR3BLcThLbUxTTHZVVkVWOXJTdFV1QVY5VWRYTG9HUEpnRTdQYktta1Q0YzNzNmU0X0xVeGJFSFlt?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-02T11:32:13+08:00",
-     "description": "金正恩訪北京會習近平首爾促兩人為朝鮮半島和平作貢獻| 國際焦點| 全球  UDN",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "金正恩訪中會習近平！同意聯手維護主權安全　北韓官媒報導有差異",
-     "link": "https://www.ettoday.net/news/20261202/3282011.htm",
-     "source": "ettoday",
-     "source_name": "ETtoday",
-     "published": "2026-12-02T11:32:00+08:00",
-     "description": "北韓（朝鮮）最高領導人金正恩與其妻子李雪主昨（1）日搭乘鐵路專用列車出訪中國進行國是訪問，並於北京時間下午2時抵達北京，由中國共產黨中央書記處書記蔡奇、中國外交部長王毅等人迎接，隨後在人民大會堂舉行歡迎儀式。 《詳全文...》",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
-     }
-    },
-    {
-     "title": "金正恩訪北京會習近平  首爾促兩人為朝鮮半島和平作貢獻",
-     "link": "https://www.cna.com.tw/news/acn/202612020069.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-02T11:05:53+08:00",
-     "description": "（中央社台北2日電）北韓領導人金正恩與中國國家主席習近平在北京舉行會談之際，韓國外長助理鄭義慧昨天與中國駐韓國大使戴兵會面，傳達首爾對於北京平壤交流應為朝鮮半島和平與穩定作出貢獻的立場。",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/intworld"
-     }
-    },
-    {
-     "title": "金正恩訪中與習近平雙邊會談 稱堅定奉行一中原則",
-     "link": "https://news.pts.org.tw/article/838237",
-     "source": "pts",
-     "source_name": "公視新聞",
-     "published": "2026-12-02T09:27:09+08:00",
-     "description": "北韓領導人金正恩昨（1）日在北京，與中國國家主席習近平舉行雙邊會談，這也是繼金日成之後，北韓最高領導人相隔44年再度進行國是訪問。習近平在會中強調，支持北韓社會主義事業的立場不會改變；金正恩則重申堅定奉行一個中國原則。",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.pts.org.tw/xml/newsfeed.xml"
-     }
-    },
-    {
-     "title": "習近平與金正恩會談：以兩國關係確定性應對外部不確定性",
-     "link": "https://news.ebc.net.tw/news/world/583438",
-     "source": "ebc",
-     "source_name": "東森新聞",
-     "published": "2026-12-02T04:30:47.215180+08:00",
-     "description": "中國國家主席習近平與北韓領導人金正恩1日在北京會談，雙方強調深化戰略合作、推動跨境基礎設施建設，金正恩首度以國是訪問規格訪中。",
-     "category": "world",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "scraper",
-      "category": "world",
-      "feed_url": "https://news.ebc.net.tw/realtime"
      }
     }
    ]
@@ -9776,8 +9880,8 @@
    "first_seen": "2026-12-02T16:10:32+08:00",
    "last_updated": "2026-12-04T00:32:42.303901+08:00",
    "tags": [
-    "生遭推落月台",
-    "犯警署疑收炸",
+    "女大生遭推落",
+    "署疑收炸彈威",
     "中國嫌犯"
    ],
    "articles": [
@@ -10334,9 +10438,9 @@
    "first_seen": "2026-12-04T16:17:15+08:00",
    "last_updated": "2026-12-04T20:31:20+08:00",
    "tags": [
-    "闖檳榔攤強盜",
-    "台中跳車報警",
-    "被害人"
+    "被害人台中跳",
+    "檳榔攤強盜押",
+    "跳車報警"
    ],
    "claims": [
     {
