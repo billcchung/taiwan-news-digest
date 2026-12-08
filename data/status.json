@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:26:08.162197+08:00",
+ "generated_at": "2026-12-08T14:33:56.913423+08:00",
  "sources": [
   {
    "id": "cna",
@@ -21,7 +21,7 @@
    "id": "udn",
    "name": "聯合新聞網",
    "ok": true,
-   "count": 99,
+   "count": 98,
    "via_fallback": true,
    "errors": []
   },
@@ -69,7 +69,7 @@
    "id": "ebc",
    "name": "東森新聞",
    "ok": true,
-   "count": 14,
+   "count": 15,
    "via_fallback": false,
    "errors": []
   },
@@ -92,10 +92,12 @@
   {
    "id": "storm",
    "name": "風傳媒",
-   "ok": true,
-   "count": 100,
-   "via_fallback": true,
-   "errors": []
+   "ok": false,
+   "count": 0,
+   "via_fallback": false,
+   "errors": [
+    "fallback: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:storm.mg%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+   ]
   },
   {
    "id": "newtalk",
