@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T16:31:46.977551+08:00",
+ "generated_at": "2026-12-09T18:27:49.641350+08:00",
  "sources": [
   {
    "id": "cna",
    "name": "中央社",
    "ok": true,
-   "count": 74,
+   "count": 80,
    "via_fallback": false,
    "errors": []
   },
@@ -36,12 +36,10 @@
   {
    "id": "chinatimes",
    "name": "中時新聞網",
-   "ok": false,
-   "count": 0,
-   "via_fallback": false,
-   "errors": [
-    "fallback: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-   ]
+   "ok": true,
+   "count": 100,
+   "via_fallback": true,
+   "errors": []
   },
   {
    "id": "ettoday",
@@ -71,7 +69,7 @@
    "id": "ebc",
    "name": "東森新聞",
    "ok": true,
-   "count": 13,
+   "count": 10,
    "via_fallback": false,
    "errors": []
   },
@@ -79,7 +77,7 @@
    "id": "mirror",
    "name": "鏡週刊",
    "ok": true,
-   "count": 136,
+   "count": 145,
    "via_fallback": false,
    "errors": []
   },
@@ -87,7 +85,7 @@
    "id": "twreporter",
    "name": "報導者",
    "ok": true,
-   "count": 1,
+   "count": 3,
    "via_fallback": false,
    "errors": []
   },
@@ -102,12 +100,10 @@
   {
    "id": "newtalk",
    "name": "新頭殼",
-   "ok": false,
-   "count": 0,
-   "via_fallback": false,
-   "errors": [
-    "fallback: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:newtalk.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-   ]
+   "ok": true,
+   "count": 99,
+   "via_fallback": true,
+   "errors": []
   },
   {
    "id": "nownews",
