@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T04:25:59.309179+08:00",
+ "generated_at": "2026-12-11T06:26:04.331468+08:00",
  "sources": [
   {
    "id": "cna",
@@ -52,10 +52,12 @@
   {
    "id": "tvbs",
    "name": "TVBS",
-   "ok": true,
-   "count": 100,
-   "via_fallback": true,
-   "errors": []
+   "ok": false,
+   "count": 0,
+   "via_fallback": false,
+   "errors": [
+    "fallback: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+   ]
   },
   {
    "id": "setn",
