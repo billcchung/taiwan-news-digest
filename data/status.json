@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T16:31:27.806734+08:00",
+ "generated_at": "2026-12-11T18:27:25.104189+08:00",
  "sources": [
   {
    "id": "cna",
    "name": "中央社",
    "ok": true,
-   "count": 78,
+   "count": 79,
    "via_fallback": false,
    "errors": []
   },
@@ -21,7 +21,7 @@
    "id": "udn",
    "name": "聯合新聞網",
    "ok": true,
-   "count": 96,
+   "count": 95,
    "via_fallback": true,
    "errors": []
   },
@@ -52,12 +52,10 @@
   {
    "id": "tvbs",
    "name": "TVBS",
-   "ok": false,
-   "count": 0,
-   "via_fallback": false,
-   "errors": [
-    "fallback: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-   ]
+   "ok": true,
+   "count": 100,
+   "via_fallback": true,
+   "errors": []
   },
   {
    "id": "setn",
@@ -71,7 +69,7 @@
    "id": "ebc",
    "name": "東森新聞",
    "ok": true,
-   "count": 11,
+   "count": 12,
    "via_fallback": false,
    "errors": []
   },
@@ -86,8 +84,8 @@
   {
    "id": "twreporter",
    "name": "報導者",
-   "ok": false,
-   "count": 0,
+   "ok": true,
+   "count": 3,
    "via_fallback": false,
    "errors": []
   },
