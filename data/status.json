@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T20:32:16.086043+08:00",
+ "generated_at": "2026-12-12T22:25:40.894221+08:00",
  "sources": [
   {
    "id": "cna",
@@ -36,12 +36,10 @@
   {
    "id": "chinatimes",
    "name": "中時新聞網",
-   "ok": false,
-   "count": 0,
-   "via_fallback": false,
-   "errors": [
-    "fallback: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-   ]
+   "ok": true,
+   "count": 99,
+   "via_fallback": true,
+   "errors": []
   },
   {
    "id": "ettoday",
@@ -54,12 +52,10 @@
   {
    "id": "tvbs",
    "name": "TVBS",
-   "ok": false,
-   "count": 0,
-   "via_fallback": false,
-   "errors": [
-    "fallback: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-   ]
+   "ok": true,
+   "count": 100,
+   "via_fallback": true,
+   "errors": []
   },
   {
    "id": "setn",
@@ -73,7 +69,7 @@
    "id": "ebc",
    "name": "東森新聞",
    "ok": true,
-   "count": 13,
+   "count": 15,
    "via_fallback": false,
    "errors": []
   },
@@ -81,7 +77,7 @@
    "id": "mirror",
    "name": "鏡週刊",
    "ok": true,
-   "count": 131,
+   "count": 130,
    "via_fallback": false,
    "errors": []
   },
