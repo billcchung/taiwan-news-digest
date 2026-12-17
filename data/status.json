@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T14:31:24.295682+08:00",
+ "generated_at": "2026-12-17T16:25:56.079192+08:00",
  "sources": [
   {
    "id": "cna",
    "name": "中央社",
    "ok": true,
-   "count": 75,
+   "count": 78,
    "via_fallback": false,
    "errors": []
   },
@@ -20,12 +20,10 @@
   {
    "id": "udn",
    "name": "聯合新聞網",
-   "ok": false,
-   "count": 0,
-   "via_fallback": false,
-   "errors": [
-    "fallback: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-   ]
+   "ok": true,
+   "count": 100,
+   "via_fallback": true,
+   "errors": []
   },
   {
    "id": "ltn",
@@ -38,10 +36,12 @@
   {
    "id": "chinatimes",
    "name": "中時新聞網",
-   "ok": true,
-   "count": 100,
-   "via_fallback": true,
-   "errors": []
+   "ok": false,
+   "count": 0,
+   "via_fallback": false,
+   "errors": [
+    "fallback: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+   ]
   },
   {
    "id": "ettoday",
@@ -71,7 +71,7 @@
    "id": "ebc",
    "name": "東森新聞",
    "ok": true,
-   "count": 12,
+   "count": 14,
    "via_fallback": false,
    "errors": []
   },
@@ -79,7 +79,7 @@
    "id": "mirror",
    "name": "鏡週刊",
    "ok": true,
-   "count": 145,
+   "count": 148,
    "via_fallback": false,
    "errors": []
   },
@@ -103,7 +103,7 @@
    "id": "newtalk",
    "name": "新頭殼",
    "ok": true,
-   "count": 99,
+   "count": 98,
    "via_fallback": true,
    "errors": []
   },
