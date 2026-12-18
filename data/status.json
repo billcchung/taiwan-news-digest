@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T10:26:00.222660+08:00",
+ "generated_at": "2026-12-18T12:24:57.663916+08:00",
  "sources": [
   {
    "id": "cna",
@@ -52,18 +52,16 @@
   {
    "id": "tvbs",
    "name": "TVBS",
-   "ok": false,
-   "count": 0,
-   "via_fallback": false,
-   "errors": [
-    "fallback: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-   ]
+   "ok": true,
+   "count": 100,
+   "via_fallback": true,
+   "errors": []
   },
   {
    "id": "setn",
    "name": "三立新聞網",
    "ok": true,
-   "count": 88,
+   "count": 84,
    "via_fallback": true,
    "errors": []
   },
@@ -71,7 +69,7 @@
    "id": "ebc",
    "name": "東森新聞",
    "ok": true,
-   "count": 14,
+   "count": 13,
    "via_fallback": false,
    "errors": []
   },
@@ -110,12 +108,10 @@
   {
    "id": "nownews",
    "name": "今日新聞",
-   "ok": false,
-   "count": 0,
-   "via_fallback": false,
-   "errors": [
-    "fallback: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-   ]
+   "ok": true,
+   "count": 100,
+   "via_fallback": true,
+   "errors": []
   }
  ]
 }
