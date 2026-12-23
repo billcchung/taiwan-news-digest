@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T04:24:19.967221+08:00",
+ "generated_at": "2026-12-24T06:23:24.199588+08:00",
  "sources": [
   {
    "id": "cna",
@@ -21,7 +21,7 @@
    "id": "udn",
    "name": "聯合新聞網",
    "ok": true,
-   "count": 91,
+   "count": 92,
    "via_fallback": true,
    "errors": []
   },
@@ -61,7 +61,7 @@
    "id": "setn",
    "name": "三立新聞網",
    "ok": true,
-   "count": 97,
+   "count": 98,
    "via_fallback": true,
    "errors": []
   },
@@ -69,11 +69,9 @@
    "id": "ebc",
    "name": "東森新聞",
    "ok": true,
-   "count": 100,
-   "via_fallback": true,
-   "errors": [
-    "scraper: HTTPSConnectionPool(host='news.ebc.net.tw', port=443): Read timed out. (read timeout=30)"
-   ]
+   "count": 15,
+   "via_fallback": false,
+   "errors": []
   },
   {
    "id": "mirror",
