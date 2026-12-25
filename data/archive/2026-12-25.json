@@ -1,10 +1,10 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25T06:23:26.603106+08:00",
+ "generated_at": "2026-12-25T08:40:31.243141+08:00",
  "events": [
   {
-   "id": "abec391e2d78",
-   "title": "美國通過出口管制法案　歐盟表示遺憾並促對話",
+   "id": "446013f2b307",
+   "title": "輝達風波後美國會通過晶片出口管制法案　川普擬否決",
    "outlet_count": 13,
    "outlets": [
     "chinatimes",
@@ -21,12 +21,13 @@
     "tvbs",
     "udn"
    ],
-   "article_count": 194,
-   "first_seen": "2026-12-22T06:31:00+08:00",
-   "last_updated": "2026-12-25T06:01:26+08:00",
+   "article_count": 136,
+   "first_seen": "2026-12-22T08:42:00+08:00",
+   "last_updated": "2026-12-25T08:40:31.243141+08:00",
    "tags": [
     "晶片",
-    "管制"
+    "管制",
+    "法案"
    ],
    "claims": [
     {
@@ -43,24 +44,131 @@
        ]
       }
      ]
-    },
-    {
-     "type": "受傷人數",
-     "agree": true,
-     "outlet_count": 3,
-     "values": [
-      {
-       "value": "5",
-       "outlets": [
-        "TVBS",
-        "公視新聞",
-        "風傳媒"
-       ]
-      }
-     ]
     }
    ],
    "articles": [
+    {
+     "title": "川普宣布簽署法案！加強封鎖中國取得美國AI晶片 北京嗆反制",
+     "link": "https://news.ebc.net.tw/news/world/587417",
+     "source": "ebc",
+     "source_name": "東森新聞",
+     "published": "2026-12-25T08:40:31.243141+08:00",
+     "description": "美國總統川普今天表態將簽署法案，以加強限制中國取得美國的先進人工智慧（AI）晶片，引來北京警告將採取反制措施。全球兩大經濟體的貿易緊張情勢恐再度升溫。",
+     "category": "world",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "scraper",
+      "category": "world",
+      "feed_url": "https://news.ebc.net.tw/realtime"
+     }
+    },
+    {
+     "title": "川普稱將簽署晶片出口管制法案　強調美中關係良好",
+     "link": "https://news.ltn.com.tw/news/world/breakingnews/5683318",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-25T08:30:03+08:00",
+     "description": "美國總統川普今天表態將簽署法案，以加強限制中國取得美國的先進人工智慧（AI）晶片，引來北京警告將採取反制措施。不過，川普隨後向媒體表示，「我們跟中國的關係非常好，我想他們了解現在的局勢」。\n...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "美中貿易休戰延長半年　前白宮官員：維持戰略穩定",
+     "link": "https://news.ltn.com.tw/news/world/breakingnews/5683293",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-25T07:36:03+08:00",
+     "description": "儘管美國國會通過晶片出口管制法案及北京可能採取反制措施使美中經貿關係存有變數，美中昨天宣布，貿易休戰延長6個月。前白宮官員分析，這顯示川普、習近平仍致力維護「戰略穩定」，中共21大召開之前，...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "美中貿易休戰延長半年　前白宮官員：維持戰略穩定",
+     "link": "https://www.cna.com.tw/news/aopl/202612250013.aspx",
+     "source": "cna",
+     "source_name": "中央社",
+     "published": "2026-12-25T07:31:00+08:00",
+     "description": "（中央社記者侯姿瑩華盛頓24日專電）儘管美國國會通過晶片出口管制法案及北京可能採取反制措施使美中經貿關係存有變數，美中昨天宣布，貿易休戰延長6個月。前白宮官員分析，這顯示川普、習近平仍致力維護「戰略穩定」，中共21大召開之前，習不需與美國發生摩擦。",
+     "author": "侯姿瑩",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": "侯姿瑩",
+       "source": "description"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/rsscna/intworld"
+     }
+    },
+    {
+     "title": "川普將簽晶片出口管制法案、北京揚言反制　美中貿易恐掀波瀾",
+     "link": "https://www.cna.com.tw/news/aopl/202612250011.aspx",
+     "source": "cna",
+     "source_name": "中央社",
+     "published": "2026-12-25T06:18:53+08:00",
+     "description": "（中央社華盛頓24日綜合外電報導）美國總統川普今天表態將簽署法案，以加強限制中國取得美國的先進人工智慧（AI）晶片，引來北京警告將採取反制措施。全球兩大經濟體的貿易緊張情勢恐再度升溫。",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/rsscna/intworld"
+     }
+    },
+    {
+     "title": "川普將盡快簽署晶片管制法案！市場押注耶誕行情 美股3指數收漲 | 國際要聞 | 全球",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15VUx0Rm5YcFR3QWVMM3J3SXp0cU93eTdZNUpBRkVWWERrc3JlSXhRWTFDNVpVOFRZVmRhZVUyR1pMQk5DT29vQThZSmI?oc=5",
+     "source": "nownews",
+     "source_name": "今日新聞",
+     "published": "2026-12-25T06:10:26+08:00",
+     "description": "川普將盡快簽署晶片管制法案！市場押注耶誕行情 美股3指數收漲 | 國際要聞 | 全球  NOWnews今日新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "川普證實「很快簽署晶片出口管制法案」　中國揚言反制",
+     "link": "https://www.ettoday.net/news/20261225/3294512.htm",
+     "source": "ettoday",
+     "source_name": "ETtoday",
+     "published": "2026-12-25T06:09:00+08:00",
+     "description": "美國總統川普美東時間24日證實，儘管晶片出口管制法案可能引發許多問題，但他不會動用否決權，很快就會簽署法案，進一步限制中國取得美國先進AI晶片及半導體製造設備。對此，北京已揚言採取反制措施。 《詳全文...》",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
+     }
+    },
     {
      "title": "美股收盤》迎耶誕行情！道瓊上漲432點 台積電ADR反跌",
      "link": "https://ec.ltn.com.tw/article/breakingnews/5683280",
@@ -111,125 +219,6 @@
       "acquisition": "rss",
       "feed_url": "https://news.ltn.com.tw/rss/all.xml"
      }
-    },
-    {
-     "title": "川普：很快會簽署晶片出口管制法案",
-     "link": "https://news.ltn.com.tw/news/world/breakingnews/5683266",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-25T02:45:04+08:00",
-     "description": "美國總統川普今天告訴國家廣播公司新聞網（NBC News），他將批准加強管制中國取得美國的敏感晶片技術，並將一項全面改革美國出口管制的法案簽署成法。\n\n這項針對人工智慧（AI）晶片與晶片製造...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "川普：很快會簽署晶片出口管制法案",
-     "link": "https://www.cna.com.tw/news/aopl/202612250004.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-25T02:38:34+08:00",
-     "description": "（中央社華盛頓24日綜合外電報導）美國總統川普今天告訴國家廣播公司新聞網（NBC News），他將批准加強管制中國取得美國的敏感晶片技術，並將一項全面改革美國出口管制的法案簽署成法。",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/intworld"
-     }
-    },
-    {
-     "title": "美中延長貿易休戰啟動「耶誕行情」  美股早盤走高台積電ADR漲0.4％",
-     "link": "https://ec.ltn.com.tw/article/breakingnews/5683242",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-24T23:46:03+08:00",
-     "description": "在川普政府23日晚間宣布，美中達成貿易休戰延長6個月的協議後，美國主要指數24日早盤走高，投資人押注年底的走勢有望上演「耶誕行情」。\n\n道瓊開盤上漲逾380點，標普500與...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "高雄涵洞清淤工安意外 5移工吸有害氣體2人亡｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZOG4xX0NwMkZTNWZCR1ZNYzJQaHA3SjFRZjRtRWRhdXNWbThWTVV3cFZZbHc1R0dfRHZSWXdlQWVCOTVaNXBHd3kxdkRPeGFvNC0zbkF3?oc=5",
-     "source": "tvbs",
-     "source_name": "TVBS",
-     "published": "2026-12-24T23:11:51+08:00",
-     "description": "高雄涵洞清淤工安意外 5移工吸有害氣體2人亡｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網  TVBS新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "涉信大水泥交易弊案 林姿妙聲押 對鏡頭喊冤｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xZFJhN05LQXNUNkZFblVfZkVXS0hhWE81RFJidDZjYzdPbGk1Y2NtcWJfRzM1Ym9UbDY1THBsQ3ZIbzVjOWFHd19sZnR0c2xhSTd6Mzl3?oc=5",
-     "source": "tvbs",
-     "source_name": "TVBS",
-     "published": "2026-12-24T23:07:49+08:00",
-     "description": "涉信大水泥交易弊案 林姿妙聲押 對鏡頭喊冤｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網  TVBS新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "美股平安夜前道瓊開盤站穩五萬！迎聖誕老人行情 今提早收盤 | 國際要聞 | 全球",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE50TVpPV29xekF4MkJ4OGZrdTlpbmZwd25UWFpkbnZ3c094dW50S2VrR0doLURpWXVMOFJyTG95a1RGODUyYUNqcm1Yenc?oc=5",
-     "source": "nownews",
-     "source_name": "今日新聞",
-     "published": "2026-12-24T23:07:43+08:00",
-     "description": "美股平安夜前道瓊開盤站穩五萬！迎聖誕老人行情 今提早收盤 | 國際要聞 | 全球  NOWnews今日新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "美晶片出口管制　分析：中國DUV製造技術仍遠落後",
-     "link": "https://news.ltn.com.tw/news/life/breakingnews/5683229",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-24T23:00:04+08:00",
-     "description": "美國國會通過晶片出口管制法案，外界關注對中國半導體產業的影響。半導體研究機構指出，中國主要的深紫外光曝光機（DUV）製造商因零組件短缺而限制產量，而且核心製造技術仍落後荷蘭艾司摩爾（ASML...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
     }
    ]
   },
@@ -252,9 +241,9 @@
     "tvbs",
     "udn"
    ],
-   "article_count": 38,
+   "article_count": 45,
    "first_seen": "2026-12-22T10:07:27+08:00",
-   "last_updated": "2026-12-25T05:30:00+08:00",
+   "last_updated": "2026-12-25T08:05:55+08:00",
    "tags": [
     "黃國昌",
     "盧秀燕",
@@ -262,12 +251,63 @@
    ],
    "articles": [
     {
+     "title": "美麗島民調：2028賴清德5戰全勝！蔣萬安輸最少、盧秀燕排藍營老三",
+     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5683300",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-25T08:05:55+08:00",
+     "description": "2028年大選話題漸夯，總統賴清德被看好代表民進黨爭取連任，在野由誰能挑戰備受關注。根據「美麗島」最新調查結果，賴清德分別對上國民黨的盧秀燕、韓國瑜、蔣萬安、鄭麗文及侯友宜，5...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "「對台中的愛不卸任」盧秀燕結束8年市長任期　宣布下一步！",
+     "link": "https://www.mirrormedia.mg/story/20261224edi055",
+     "source": "mirror",
+     "source_name": "鏡週刊",
+     "published": "2026-12-25T06:59:50+08:00",
+     "description": "",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
+     }
+    },
+    {
      "title": "目標2028 盧秀燕今成立辦公室",
      "link": "https://news.ltn.com.tw/news/politics/paper/1783531",
      "source": "ltn",
      "source_name": "自由時報",
      "published": "2026-12-25T05:30:00+08:00",
      "description": "王金平讚侯友宜：國民黨的大太陽\n〔記者劉宛琳、翁聿煌／綜合報導〕台中市長盧秀燕與新北市長侯友宜卸任後動向備受關注。國民黨黨內人士表示，盧秀燕參選二〇二八的決定沒有改變，今天也將成立台中辦公室持續前進，只差適當時機宣布；但侯友宜再挑戰的機會不高，不過侯的基層很紮實，二〇二八不會沒有角色。\n王金平：…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "葉青切割愛徒真正原因又有新說法  疑不滿狄鶯赴中發展",
+     "link": "https://ent.ltn.com.tw/news/breakingnews/5683215",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-24T22:51:55+08:00",
+     "description": "〔娛樂頻道／綜合報導〕歌仔戲國寶葉青21日突發聲明，撂重話與昔日愛徒狄鶯劃清界線，更宣告：「從今以後，各自獨立，各自發展，互不代表。」震撼歌仔戲界。先前傳出師徒決裂疑與狄鶯不尊重歌仔戲有關，如今...…",
      "metadata": {
       "schema_version": 1,
       "author": {
@@ -310,6 +350,23 @@
       },
       "acquisition": "rss",
       "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "盧秀燕卸任市長前夕 宣布成立台中辦公室｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kdjd5bGdLTThlTHVnSHpvdWVTTzc2Z3BPdm9ubThxQzlVUWdFbWwwMFNqdExwenQxX1YteElYODhMSTQ1X19tLTcteFFEWWNSX21MTUtn?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-24T20:50:06+08:00",
+     "description": "盧秀燕卸任市長前夕 宣布成立台中辦公室｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網  TVBS新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
     },
     {
@@ -362,75 +419,6 @@
       },
       "acquisition": "gnews",
       "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "黃國昌：北市議長挺藍陳炳甫、副議長投白張志豪",
-     "link": "https://www.cna.com.tw/news/aipl/202612240259.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-24T17:30:20+08:00",
-     "description": "（中央社記者曾以寧台北24日電）針對台北市議會正副議長選舉，台北市長蔣萬安今天拜會民眾黨主席黃國昌。黃國昌表示，雖沒辦法達成所希望的結果，但感謝蔣萬安奔走溝通，民眾黨黨籍台北市議員當選人將支持國民黨台北市議員陳炳甫參選議長，副議長則會投給民眾黨籍市議員張志豪。",
-     "author": "曾以寧",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": "曾以寧",
-       "source": "description"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/politics"
-     }
-    },
-    {
-     "title": "蔣萬安出手「藍白合」 黃國昌：議長投陳炳甫、副議長投張志豪",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vWFF4WkJzSXZlbmNsYndtakotbHdqYktpYjg4UU1wc0FKMGo4dlJPRFhqUDBLYXlBQ2prdG85OVNyTldnMDdWLXBWSXN5Wk1w0gFWQVVfeXFMUGNrWWFoTjA5WFRVNWw1b3lOVmhrem9KYWc1ZlNhZXhfQy1lN3F1dDA5MTNSR204YjRiX3BITnVLcWVkeGVTd0Nuc3VhQ1UxN0V3ekl4UVE?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-24T17:23:04+08:00",
-     "description": "影／蔣萬安出手「藍白合」 黃國昌：議長投陳炳甫、副議長投張志豪  udn",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "蔣萬安親訪黃國昌！藍白合仍談崩 白：唯一支持張志豪任副議長",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfanBzc3FfUGpPTm8yX2hnVEVUeGc5NDFFM3lfd25fNVBWeXhreTVQUFVuNWtlZ1hIVWFValpBeHoxS193b2N6eTdObWFjOWpmOGNN?oc=5",
-     "source": "tvbs",
-     "source_name": "TVBS",
-     "published": "2026-12-24T16:15:00+08:00",
-     "description": "蔣萬安親訪黃國昌！藍白合仍談崩 白：唯一支持張志豪任副議長  TVBS新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "蔣萬安出手「藍白合」半套？黃國昌令議長投藍：副議長投張志豪",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1uQ2REclRaQVJUQ2hrRWprRU1Xb2djWVA1QWRFMVdKeVBsVjlaLUhVVmJkUXVrZV96VHNZbWpIWWtHeU9jdTd3TtIBTEFVX3lxTE1ySXJQbTNjRGNsOXIyU05aYjVsVXg1RFgxWVV2cnhsRUdKaVpNYzNESmRQVmgyLWRNSGFrR2tjR29KRFViRXRhQ1I3YVo?oc=5",
-     "source": "setn",
-     "source_name": "三立新聞網",
-     "published": "2026-12-24T16:04:00+08:00",
-     "description": "蔣萬安出手「藍白合」半套？黃國昌令議長投藍：副議長投張志豪  三立新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
     }
    ]
@@ -654,9 +642,9 @@
     "tvbs",
     "udn"
    ],
-   "article_count": 72,
+   "article_count": 74,
    "first_seen": "2026-12-23T04:13:41+08:00",
-   "last_updated": "2026-12-24T23:44:00+08:00",
+   "last_updated": "2026-12-25T08:40:31.243141+08:00",
    "tags": [
     "男大生",
     "警車",
@@ -683,6 +671,42 @@
     }
    ],
    "articles": [
+    {
+     "title": "男大生撞警車亡！留言遭挖 作家感慨：家屬作何感想",
+     "link": "https://news.ebc.net.tw/news/society/587421",
+     "source": "ebc",
+     "source_name": "東森新聞",
+     "published": "2026-12-25T08:40:31.243141+08:00",
+     "description": "新北市三重區22日深夜發生警車撞死男大生事故，21歲江姓男大生騎車綠燈直行，卻遭鳴笛闖紅燈的巡邏車撞擊身亡。事後有網友翻出疑似江男生前在社群平台留下的言論，包括",
+     "category": "society",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "scraper",
+      "category": "society",
+      "feed_url": "https://news.ebc.net.tw/realtime"
+     }
+    },
+    {
+     "title": "聖誕夜驚魂！疑曳引車左轉未禮讓直行機車相撞 騎士噴飛左腿骨折",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12Um5lZzQ5R2FUMF94VGxFVGxMSEhmenZ1YjNpMndwU1p3NGZ4bFVfMDRsS05XLWVPZFpUWTIxWDBpTnRxZnZmSHhZUGtlbVk?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-25T03:10:00+08:00",
+     "description": "聖誕夜驚魂！疑曳引車左轉未禮讓直行機車相撞 騎士噴飛左腿骨折  TVBS新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
     {
      "title": "警車撞死男大生　三重分局還原當天情況：5分鐘收到5通報案",
      "link": "https://www.ettoday.net/news/20261224/3294489.htm",
@@ -821,44 +845,6 @@
       "acquisition": "rss",
       "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
      }
-    },
-    {
-     "title": "警車鳴笛闖紅燈怎麼開？消防有SOP 基層盼建立規範",
-     "link": "https://news.ebc.net.tw/news/society/587302",
-     "source": "ebc",
-     "source_name": "東森新聞",
-     "published": "2026-12-24T14:33:01.940175+08:00",
-     "description": "東吳男大生遭鳴笛闖紅燈警車撞死，引發警車執勤安全爭議，三重分局稱將強化防禦駕駛觀念，基層則盼建立明確SOP。",
-     "category": "society",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "scraper",
-      "category": "society",
-      "feed_url": "https://news.ebc.net.tw/realtime"
-     }
-    },
-    {
-     "title": "男大生撞警車亡！生前發文網熱議 學長曝私下為人",
-     "link": "https://news.ebc.net.tw/news/society/587307",
-     "source": "ebc",
-     "source_name": "東森新聞",
-     "published": "2026-12-24T14:33:01.940175+08:00",
-     "description": "三重警車事故造成21歲男大生身亡，網友挖出疑似生前爭議留言，學長則分享其暖心事蹟，引發網路討論。",
-     "category": "society",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "scraper",
-      "category": "society",
-      "feed_url": "https://news.ebc.net.tw/realtime"
-     }
     }
    ]
   },
@@ -879,9 +865,9 @@
     "storm",
     "udn"
    ],
-   "article_count": 61,
+   "article_count": 62,
    "first_seen": "2026-12-22T10:10:49+08:00",
-   "last_updated": "2026-12-25T00:36:00+08:00",
+   "last_updated": "2026-12-25T08:29:14+08:00",
    "tags": [],
    "claims": [
     {
@@ -911,6 +897,23 @@
     }
    ],
    "articles": [
+    {
+     "title": "2027事業運轉旺！4生肖告別迷茫前途越走越順- 好運到",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vT2hORWZMSU5jalFpZTBBTXpCWkN6YXE2QUhEX0pTb2pqcnhSa2xCTXpvbGZWWnlwMWZwVXk5UVdPcG44ZWFPVXNIVDRvUThwMVpLQUowRURtcG94blJLNnpEbmhGWEdxMmExVg?oc=5",
+     "source": "chinatimes",
+     "source_name": "中時新聞網",
+     "published": "2026-12-25T08:29:14+08:00",
+     "description": "2027事業運轉旺！4生肖告別迷茫前途越走越順- 好運到  觸mii",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
     {
      "title": "2027元旦接第一波財氣！ 白瑜點名3星座好日子要來了",
      "link": "https://ent.ltn.com.tw/news/breakingnews/5683236",
@@ -1065,220 +1068,6 @@
       "acquisition": "gnews",
       "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
-    },
-    {
-     "title": "無印良品2026熱銷| 搜尋標籤",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1pWR3h4LVFwaFI0LURSZ3NuR2NzZkR6SlRtcTViT1pNYXR2QVNMbUVJRm9yYUhSMTdvejlfaUx1N1FBTzlXVnZTakNoOXI4VlNlbGYtMzBUeGF0dlRHT1g4a2RjeU1Sb1U5QjhIeWRQNnFuSnBKNEV5UWU0Y1RwbFFVZFpKbTBaam5FNEVUWm4zVmIy?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-24T16:47:53+08:00",
-     "description": "無印良品2026熱銷| 搜尋標籤  udn 女子漾",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    }
-   ]
-  },
-  {
-   "id": "8a4aad96935c",
-   "title": "任內最後市政會議　陳其邁笑說：夢到跟市政有關的夢",
-   "outlet_count": 11,
-   "outlets": [
-    "cna",
-    "ebc",
-    "ettoday",
-    "ltn",
-    "mirror",
-    "newtalk",
-    "nownews",
-    "pts",
-    "storm",
-    "tvbs",
-    "udn"
-   ],
-   "article_count": 67,
-   "first_seen": "2026-12-22T07:21:11+08:00",
-   "last_updated": "2026-12-25T00:24:34.303927+08:00",
-   "tags": [],
-   "articles": [
-    {
-     "title": "盧秀燕卸任前最後一場活動 平安夜出席耶誕晚會",
-     "link": "https://news.ebc.net.tw/news/politics/587411",
-     "source": "ebc",
-     "source_name": "東森新聞",
-     "published": "2026-12-25T00:24:34.303927+08:00",
-     "description": "今天是平安夜，台中市長盧秀燕晚上出席耶誕晚會時表示，這是她8年任期最後一天當市長，也是市長任內最後一場活動，能守護市民到最後一秒鐘，覺得真是好福氣。",
-     "category": "politics",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "scraper",
-      "category": "politics",
-      "feed_url": "https://news.ebc.net.tw/realtime"
-     }
-    },
-    {
-     "title": "「不是所有相遇都能走到最後」 曾馨瑩平安夜發文避談郭董｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8ycFItQkZSV1doWG1zNlBTZjFwclR5Ry1kOFFzOUVPOGp0VWtKV3NHWVFQcWRHaUhBUmg5ZHNybTh6dGtxMm1YZGVJLWpOS1JPZWluaExn?oc=5",
-     "source": "tvbs",
-     "source_name": "TVBS",
-     "published": "2026-12-24T23:29:42+08:00",
-     "description": "「不是所有相遇都能走到最後」 曾馨瑩平安夜發文避談郭董｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網  TVBS新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "腦傷後拍片報平安 宣明智盼年後親自拜年｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIcmdid1U3dnpIVENMb2dFTkk0STd4ajVLYmY5eUp4QlB0SkozN3NZSHhrVlFSTU9PWVpXWVJCeE5weTJUSkxNZi1rYjBBdkhkMEZtVTJR?oc=5",
-     "source": "tvbs",
-     "source_name": "TVBS",
-     "published": "2026-12-24T21:43:42+08:00",
-     "description": "腦傷後拍片報平安 宣明智盼年後親自拜年｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網  TVBS新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "盧秀燕卸任前最後一場活動　平安夜出席耶誕晚會",
-     "link": "https://news.ltn.com.tw/news/society/breakingnews/5683177",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-24T21:21:04+08:00",
-     "description": "今天是平安夜，台中市長盧秀燕晚上出席耶誕晚會時表示，這是她8年任期最後一天當市長，也是市長任內最後一場活動，能守護市民到最後一秒鐘，覺得真是好福氣。\n\n台中市政府民政局攜手台中市教會發展策略...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "盧秀燕卸任前最後一場活動　平安夜出席耶誕晚會",
-     "link": "https://www.cna.com.tw/news/aloc/202612240350.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-24T21:09:36+08:00",
-     "description": "（中央社記者郝雪卿台中24日電）今天是平安夜，台中市長盧秀燕晚上出席耶誕晚會時表示，這是她8年任期最後一天當市長，也是市長任內最後一場活動，能守護市民到最後一秒鐘，覺得真是好福氣。",
-     "author": "郝雪卿",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": "郝雪卿",
-       "source": "description"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/local"
-     }
-    },
-    {
-     "title": "盧秀燕卸任市長前夕 宣布成立台中辦公室｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kdjd5bGdLTThlTHVnSHpvdWVTTzc2Z3BPdm9ubThxQzlVUWdFbWwwMFNqdExwenQxX1YteElYODhMSTQ1X19tLTcteFFEWWNSX21MTUtn?oc=5",
-     "source": "tvbs",
-     "source_name": "TVBS",
-     "published": "2026-12-24T20:50:06+08:00",
-     "description": "盧秀燕卸任市長前夕 宣布成立台中辦公室｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網  TVBS新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "天氣/耶誕寒流到全台凍3天週六探6度追雪衝這裡｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jWjhXaU9QUkRjQlN0SFdJRVR5MWF6VEhYcXNjMXZwUFgxWmFQZ1QtVER2UzRpcWxfdk1HNDJiQ0tSWk9kN1pMbDRWdnlXYzkwMzhTWDJ3?oc=5",
-     "source": "tvbs",
-     "source_name": "TVBS",
-     "published": "2026-12-24T20:15:32+08:00",
-     "description": "天氣/耶誕寒流到全台凍3天週六探6度追雪衝這裡｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網  TVBS新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "2026.12.24 - 白桕花園",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QbWxMYTlOYkRjbEswQS13czJqdC1ncVRNeFNwdUtDd3FDRXdiU21jTzBkV1dUU18wUExBeFhCTzVRUnJPbGpYSWdpYXAxNWRm?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-24T19:39:43+08:00",
-     "description": "2026.12.24 - 白桕花園  udn部落格",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "天氣/今晚報佳音偏暖舒適 明晨北宜開始降溫｜氣象主播 吳軒彤｜TVBS氣象站｜TVBS新聞20261224 @TVBSNEWS01",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qMGZCb1NacHF1ZlZqMGFqRFhYYUNmTUFYSVdvZnpFc0VXcjBFQjJQa2U3cFhwa2VYR0F6ZmhPYnRjQU5wVUdsaUM0bG9ndXNtM2ZqejJB?oc=5",
-     "source": "tvbs",
-     "source_name": "TVBS",
-     "published": "2026-12-24T17:56:55+08:00",
-     "description": "天氣/今晚報佳音偏暖舒適 明晨北宜開始降溫｜氣象主播 吳軒彤｜TVBS氣象站｜TVBS新聞20261224 @TVBSNEWS01  TVBS新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "2026臺北文創記憶中心《旅：Recover→Discover》　12/24盛大開展",
-     "link": "https://www.ettoday.net/news/20261224/3294379.htm",
-     "source": "ettoday",
-     "source_name": "ETtoday",
-     "published": "2026-12-24T17:43:00+08:00",
-     "description": "一首老歌，帶旅人走進西門町的夜晚；一縷香火，牽引旅人走過艋舺的街巷；跟著狗狗的腳步，重新發現山林裡的細節；搭上東海岸列車，在繪本上描繪車窗外的山海風景；走到坪林溪畔，在流水與茶香之間，找回久違的從容。2026臺北文創記憶中心《旅：Recover → Discover》今（24）日開展，將用五段旅程，帶大家找回被日常慣性節奏掩蓋的感受力，也開啟五段重新感受生活的過程。 《詳全文...》",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
-     }
     }
    ]
   },
@@ -1299,7 +1088,7 @@
     "tvbs",
     "udn"
    ],
-   "article_count": 22,
+   "article_count": 23,
    "first_seen": "2026-12-22T21:09:00+08:00",
    "last_updated": "2026-12-24T20:28:22.765910+08:00",
    "tags": [
@@ -1377,12 +1166,12 @@
      }
     },
     {
-     "title": "台股2027怎麼布局？ 專家揭「核心＋衛星」策略：3族群有機會",
-     "link": "https://news.ebc.net.tw/news/business/587343",
+     "title": "AI漲價紅利退燒？ 2027台股換劇本 沈萬鈞點名「6大新主流」",
+     "link": "https://news.ebc.net.tw/news/business/587342",
      "source": "ebc",
      "source_name": "東森新聞",
      "published": "2026-12-24T16:27:22.008920+08:00",
-     "description": "2026年台股歷經多次千點震盪，展望2027年，投資人該如何調整資產配置？CMoney理財寶人氣財經作者、籌碼分析講師蔡斯指出，儘管市場波動加劇，但AI需求及台",
+     "description": "2027年台股AI主軸不變，但選股邏輯變了！CMoney人氣財經作者沈萬鈞指出，研究重心將從缺貨漲價轉向應用落地與獲利兌現，並點名資安、網通、工業電腦、低軌衛星",
      "category": "business",
      "metadata": {
       "schema_version": 1,
@@ -1396,12 +1185,12 @@
      }
     },
     {
-     "title": "AI漲價紅利退燒？ 2027台股換劇本 沈萬鈞點名「6大新主流」",
-     "link": "https://news.ebc.net.tw/news/business/587342",
+     "title": "台股2027怎麼布局？ 專家揭「核心＋衛星」策略：3族群有機會",
+     "link": "https://news.ebc.net.tw/news/business/587343",
      "source": "ebc",
      "source_name": "東森新聞",
      "published": "2026-12-24T16:27:22.008920+08:00",
-     "description": "2027年台股AI主軸不變，但選股邏輯變了！CMoney人氣財經作者沈萬鈞指出，研究重心將從缺貨漲價轉向應用落地與獲利兌現，並點名資安、網通、工業電腦、低軌衛星",
+     "description": "2026年台股歷經多次千點震盪，展望2027年，投資人該如何調整資產配置？CMoney理財寶人氣財經作者、籌碼分析講師蔡斯指出，儘管市場波動加劇，但AI需求及台",
      "category": "business",
      "metadata": {
       "schema_version": 1,
@@ -1529,24 +1318,6 @@
    ],
    "articles": [
     {
-     "title": "殺警案改判無期若確定 未來可出獄 無期刑不得假釋 政院研議擴大範圍",
-     "link": "https://news.ltn.com.tw/news/society/paper/1783520",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-25T05:30:00+08:00",
-     "description": "〔記者鍾麗華／台北報導〕台南雙警命案二審改判被告林信吾無期徒刑，若依此確定，林男將來仍可假釋出獄，立法院預定卅日審議「刑法修正草案」。行政院昨天表示，政院已將相關修正案送交立法院審議，聚焦重大犯罪不得假釋，行政院長卓榮泰並指示，研議擴大不得假釋的適用範圍。\n\n\n行政院發言人李慧芝表示，行政院已…",
-     "author": "鍾麗華",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": "鍾麗華",
-       "source": "description"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
      "title": "殺警免死 劉世芳挺求處死刑",
      "link": "https://news.ltn.com.tw/news/society/paper/1783569",
      "source": "ltn",
@@ -1558,6 +1329,24 @@
       "schema_version": 1,
       "author": {
        "name": "王冠仁",
+       "source": "description"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "殺警案改判無期若確定 未來可出獄 無期刑不得假釋 政院研議擴大範圍",
+     "link": "https://news.ltn.com.tw/news/society/paper/1783520",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-25T05:30:00+08:00",
+     "description": "〔記者鍾麗華／台北報導〕台南雙警命案二審改判被告林信吾無期徒刑，若依此確定，林男將來仍可假釋出獄，立法院預定卅日審議「刑法修正草案」。行政院昨天表示，政院已將相關修正案送交立法院審議，聚焦重大犯罪不得假釋，行政院長卓榮泰並指示，研議擴大不得假釋的適用範圍。\n\n\n行政院發言人李慧芝表示，行政院已…",
+     "author": "鍾麗華",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": "鍾麗華",
        "source": "description"
       },
       "acquisition": "rss",
@@ -1924,8 +1713,8 @@
    "last_updated": "2026-12-22T20:28:41.950761+08:00",
    "tags": [
     "中央尖山失溫",
-    "副局長趙坤郁",
-    "遺體"
+    "前國健局副局",
+    "趙坤郁"
    ],
    "articles": [
     {
@@ -2105,6 +1894,220 @@
    ]
   },
   {
+   "id": "1193ff56d269",
+   "title": "任內最後市政會議　陳其邁笑說：夢到跟市政有關的夢",
+   "outlet_count": 9,
+   "outlets": [
+    "cna",
+    "ebc",
+    "ettoday",
+    "ltn",
+    "mirror",
+    "nownews",
+    "pts",
+    "storm",
+    "tvbs"
+   ],
+   "article_count": 104,
+   "first_seen": "2026-12-22T10:20:19+08:00",
+   "last_updated": "2026-12-25T08:26:11+08:00",
+   "tags": [
+    "新聞網"
+   ],
+   "claims": [
+    {
+     "type": "受傷人數",
+     "agree": true,
+     "outlet_count": 3,
+     "values": [
+      {
+       "value": "5",
+       "outlets": [
+        "TVBS",
+        "公視新聞",
+        "風傳媒"
+       ]
+      }
+     ]
+    }
+   ],
+   "articles": [
+    {
+     "title": "「秒讀秒回」成關鍵！58歲男3天未讀訊息 妹報警破門搶回一命",
+     "link": "https://news.ltn.com.tw/news/society/breakingnews/5683304",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-25T08:26:11+08:00",
+     "description": "平時習慣「訊息秒讀秒回」的台中市58歲李姓男子，突然連續3天音訊全無，讓妹妹驚覺異常急忙報案，警方陪同前往租屋處查看，竟聽見屋內傳出微弱求救聲，緊急破門後發現李男疑似中風倒臥浴...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "天氣/ 入冬首波寒流來了! 最低溫急凍6度太平山.合歡山等降雪率高｜氣象主播張蕙纖｜早安氣象｜TVBS新聞 20261225 @TVBSNEWS01 │ TVBS新聞網",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CRmh1WkhHUjNMbVM1eGVBSmFTT1ZCNEZBNWw1YTg5NVpfbkNvY2RVQmJXYnpoQkRaS201aExGTWNEUDk2Q05tSGlhUkdRSy1vWEZzcTR3?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-25T08:16:13+08:00",
+     "description": "天氣/ 入冬首波寒流來了! 最低溫急凍6度太平山.合歡山等降雪率高｜氣象主播張蕙纖｜早安氣象｜TVBS新聞 20261225 @TVBSNEWS01 │ TVBS新聞網  TVBS新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "耶誕連假寒流來襲！最低溫下探9度　一張圖秒懂天氣變化",
+     "link": "https://www.mirrormedia.mg/story/20261225edi001",
+     "source": "mirror",
+     "source_name": "鏡週刊",
+     "published": "2026-12-25T07:36:00+08:00",
+     "description": "",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
+     }
+    },
+    {
+     "title": "盧秀燕卸任前最後一場活動 平安夜出席耶誕晚會",
+     "link": "https://news.ebc.net.tw/news/politics/587411",
+     "source": "ebc",
+     "source_name": "東森新聞",
+     "published": "2026-12-25T00:24:34.303927+08:00",
+     "description": "今天是平安夜，台中市長盧秀燕晚上出席耶誕晚會時表示，這是她8年任期最後一天當市長，也是市長任內最後一場活動，能守護市民到最後一秒鐘，覺得真是好福氣。",
+     "category": "politics",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "scraper",
+      "category": "politics",
+      "feed_url": "https://news.ebc.net.tw/realtime"
+     }
+    },
+    {
+     "title": "「不是所有相遇都能走到最後」 曾馨瑩平安夜發文避談郭董｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8ycFItQkZSV1doWG1zNlBTZjFwclR5Ry1kOFFzOUVPOGp0VWtKV3NHWVFQcWRHaUhBUmg5ZHNybTh6dGtxMm1YZGVJLWpOS1JPZWluaExn?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-24T23:29:42+08:00",
+     "description": "「不是所有相遇都能走到最後」 曾馨瑩平安夜發文避談郭董｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網  TVBS新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "高雄涵洞清淤工安意外 5移工吸有害氣體2人亡｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZOG4xX0NwMkZTNWZCR1ZNYzJQaHA3SjFRZjRtRWRhdXNWbThWTVV3cFZZbHc1R0dfRHZSWXdlQWVCOTVaNXBHd3kxdkRPeGFvNC0zbkF3?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-24T23:11:51+08:00",
+     "description": "高雄涵洞清淤工安意外 5移工吸有害氣體2人亡｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網  TVBS新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "涉信大水泥交易弊案 林姿妙聲押 對鏡頭喊冤｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xZFJhN05LQXNUNkZFblVfZkVXS0hhWE81RFJidDZjYzdPbGk1Y2NtcWJfRzM1Ym9UbDY1THBsQ3ZIbzVjOWFHd19sZnR0c2xhSTd6Mzl3?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-24T23:07:49+08:00",
+     "description": "涉信大水泥交易弊案 林姿妙聲押 對鏡頭喊冤｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網  TVBS新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "腦傷後拍片報平安 宣明智盼年後親自拜年｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIcmdid1U3dnpIVENMb2dFTkk0STd4ajVLYmY5eUp4QlB0SkozN3NZSHhrVlFSTU9PWVpXWVJCeE5weTJUSkxNZi1rYjBBdkhkMEZtVTJR?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-24T21:43:42+08:00",
+     "description": "腦傷後拍片報平安 宣明智盼年後親自拜年｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網  TVBS新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "盧秀燕卸任前最後一場活動　平安夜出席耶誕晚會",
+     "link": "https://news.ltn.com.tw/news/society/breakingnews/5683177",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-24T21:21:04+08:00",
+     "description": "今天是平安夜，台中市長盧秀燕晚上出席耶誕晚會時表示，這是她8年任期最後一天當市長，也是市長任內最後一場活動，能守護市民到最後一秒鐘，覺得真是好福氣。\n\n台中市政府民政局攜手台中市教會發展策略...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "盧秀燕卸任前最後一場活動　平安夜出席耶誕晚會",
+     "link": "https://www.cna.com.tw/news/aloc/202612240350.aspx",
+     "source": "cna",
+     "source_name": "中央社",
+     "published": "2026-12-24T21:09:36+08:00",
+     "description": "（中央社記者郝雪卿台中24日電）今天是平安夜，台中市長盧秀燕晚上出席耶誕晚會時表示，這是她8年任期最後一天當市長，也是市長任內最後一場活動，能守護市民到最後一秒鐘，覺得真是好福氣。",
+     "author": "郝雪卿",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": "郝雪卿",
+       "source": "description"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/rsscna/local"
+     }
+    }
+   ]
+  },
+  {
    "id": "a0ed0ba30891",
    "title": "林姿妙長子涉信大案交保　新科議員就職前免羈押",
    "outlet_count": 9,
@@ -2119,15 +2122,49 @@
     "storm",
     "tvbs"
    ],
-   "article_count": 23,
+   "article_count": 25,
    "first_seen": "2026-12-23T10:38:00+08:00",
-   "last_updated": "2026-12-25T05:30:00+08:00",
+   "last_updated": "2026-12-25T07:47:37+08:00",
    "tags": [
     "林姿妙",
     "信大水泥",
     "遭聲押"
    ],
    "articles": [
+    {
+     "title": "嘉義縣準議員涉賄 何秀英80萬交保、丈夫收押",
+     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5683294",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-25T07:47:37+08:00",
+     "description": "嘉義縣第21屆議員今上午宣誓就職，無黨籍議員當選人何秀英與林姓丈夫被查出涉嫌蒐集可賄選選民名冊、委託在押的丁姓樁腳買票，嘉義地檢署檢察官複訊後，依涉違反選罷法，犯罪嫌疑重大，有...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "嘉義新科議員涉賄選今晨80萬交保　配偶羈押禁見2個月",
+     "link": "https://www.ettoday.net/news/20261225/3294526.htm",
+     "source": "ettoday",
+     "source_name": "ETtoday",
+     "published": "2026-12-25T06:46:00+08:00",
+     "description": "嘉義縣新科議員何秀英涉嫌賄選，與其配偶林男於今晨分別裁定80萬元交保、羈押禁見2個月。 《詳全文...》",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
+     }
+    },
     {
      "title": "信大水泥弊案兒子才交保 林姿妙聲押",
      "link": "https://news.ltn.com.tw/news/politics/paper/1783523",
@@ -2267,41 +2304,6 @@
       "category": "politics",
       "feed_url": "https://news.ebc.net.tw/realtime"
      }
-    },
-    {
-     "title": "林姿妙新科議員兒交保畫面曝！3人涉收賄洗錢...檢方不排除抗告",
-     "link": "https://www.ettoday.net/news/20261224/3293934.htm",
-     "source": "ettoday",
-     "source_name": "ETtoday",
-     "published": "2026-12-24T09:28:00+08:00",
-     "description": "宜蘭地檢署偵辦信大水泥弊案持續擴大，檢方22日發動第4波搜索後，向法院聲押宜蘭縣長林姿妙長子林宜弘、次子林佑澤及前立委楊吉雄等3人。宜蘭地方法院23日晚間裁定3人均交保免押，檢方表示不排除於法定10日內提出抗告；至於應訊時身體不適的林姿妙，檢方將視其健康狀況擇期約談。\n 《詳全文...》",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
-     }
-    },
-    {
-     "title": "林姿妙2名兒子涉信大水泥弊案 分別以100萬、50萬交保",
-     "link": "https://news.pts.org.tw/article/841378",
-     "source": "pts",
-     "source_name": "公視新聞",
-     "published": "2026-12-24T08:55:13+08:00",
-     "description": "停職中的宜蘭縣長林姿妙，昨（23）日再遭到檢方約談，要釐清信大水泥弊案。她剛選上議員的兒子林宜弘，還有次子林佑澤、前立委楊吉雄等13人，也都在應訊之列。訊後3人遭到檢方依貪污洗錢罪嫌聲押。不過地院晚間裁定，3人以50萬到100萬元交保。林宜弘則可望在明日，如期宣誓就任議員。",
-     "author": "林敬倫、蘇聖文、彭耀祖",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": "林敬倫、蘇聖文、彭耀祖",
-       "source": "rss"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.pts.org.tw/xml/newsfeed.xml"
-     }
     }
    ]
   },
@@ -2320,7 +2322,7 @@
     "storm",
     "udn"
    ],
-   "article_count": 23,
+   "article_count": 24,
    "first_seen": "2026-12-22T12:40:09+08:00",
    "last_updated": "2026-12-25T04:30:56+08:00",
    "tags": [
@@ -2329,8 +2331,8 @@
    "claims": [
     {
      "type": "金額（美元）",
-     "agree": true,
-     "outlet_count": 4,
+     "agree": false,
+     "outlet_count": 5,
      "values": [
       {
        "value": "2500億美元",
@@ -2339,6 +2341,12 @@
         "中央社",
         "今日新聞",
         "自由時報"
+       ]
+      },
+      {
+       "value": "500億美元",
+       "outlets": [
+        "聯合新聞網"
        ]
       }
      ]
@@ -2360,6 +2368,23 @@
       },
       "acquisition": "gnews",
       "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "川普又替台積加碼 喊斥資4,500億美元在德州設廠",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93N0ZMWDlYa1hzVVF6TXloNmJuQUFVcFRhaFJ2T0VhWWVQZzExaWdhNkxPdWV1NW9vdUgzbkdZd2JCeHRhQVFkODcwSGh1M29TUGVUNEM3TVQzUdIBX0FVX3lxTFBLT2lHQnBvc3ZYaFJiQnR2N1IzRU5XUjRQUWVhNnREZnBkcEphcUwxWW9JYlNGZnV3WmJPTGhDV0UxX1ZKNy1uVWVWVEpaRGctdjJndGhoaWdhd0FzNFpz?oc=5",
+     "source": "udn",
+     "source_name": "聯合新聞網",
+     "published": "2026-12-25T04:11:58+08:00",
+     "description": "川普又替台積加碼 喊斥資4,500億美元在德州設廠  經濟日報",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
     },
     {
@@ -2496,23 +2521,6 @@
       },
       "acquisition": "rss",
       "feed_url": "https://feeds.feedburner.com/rsscna/intworld"
-     }
-    },
-    {
-     "title": "SpaceX雙喜臨門！傳砸8兆買輝達晶片　股價上調一度漲6%",
-     "link": "https://www.ettoday.net/news/20261224/3293884.htm",
-     "source": "ettoday",
-     "source_name": "ETtoday",
-     "published": "2026-12-24T05:46:00+08:00",
-     "description": "馬斯克（Elon Musk）旗下SpaceX於23日迎來兩大利多，市場傳出該公司2027年將向輝達（NVIDIA）採購高達2500億美元（約新台幣8兆元）晶片，加上投行Stifel調升目標價，帶動股價一度飆漲逾6%，最終收漲4.56美元或3.03％、收154.91美元。 《詳全文...》",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
      }
     }
    ]
@@ -2685,7 +2693,7 @@
      "source": "udn",
      "source_name": "聯合新聞網",
      "published": "2026-12-23T20:35:18+08:00",
-     "description": "陳世軒表態拚新北副議長 國民黨：蔣根煌、陳鴻源爭取連任方向尚未變  UDN",
+     "description": "陳世軒表態拚新北副議長 國民黨：蔣根煌、陳鴻源爭取連任方向尚未變  udn",
      "metadata": {
       "schema_version": 1,
       "author": {
@@ -3052,7 +3060,7 @@
      "source": "tvbs",
      "source_name": "TVBS",
      "published": "2026-12-24T17:20:00+08:00",
-     "description": "環保科技公司狂燒2.5小時！ 近百警消出動 3員工顏面燒燙傷  TVBS新聞",
+     "description": "影音／環保科技公司狂燒2.5小時！ 近百警消出動 3員工顏面燒燙傷  TVBS新聞",
      "metadata": {
       "schema_version": 1,
       "author": {
@@ -3188,7 +3196,7 @@
    ]
   },
   {
-   "id": "9937c131ff5f",
+   "id": "1e7cc18af468",
    "title": "傳將任張善政副手  饒慶鈴：請大家再給我一點時間",
    "outlet_count": 9,
    "outlets": [
@@ -3202,13 +3210,13 @@
     "nownews",
     "setn"
    ],
-   "article_count": 11,
-   "first_seen": "2026-12-22T07:54:32+08:00",
+   "article_count": 10,
+   "first_seen": "2026-12-22T11:01:48+08:00",
    "last_updated": "2026-12-24T18:46:00+08:00",
    "tags": [
     "饒慶鈴",
     "副市長",
-    "張善政"
+    "還在努力"
    ],
    "articles": [
     {
@@ -3381,6 +3389,398 @@
       },
       "acquisition": "gnews",
       "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    }
+   ]
+  },
+  {
+   "id": "6a1519a16934",
+   "title": "林信吾殺警二審逃死　民代及警員家屬台南高分院默哀",
+   "outlet_count": 8,
+   "outlets": [
+    "chinatimes",
+    "cna",
+    "ebc",
+    "ettoday",
+    "ltn",
+    "mirror",
+    "tvbs",
+    "udn"
+   ],
+   "article_count": 14,
+   "first_seen": "2026-12-22T20:28:41.950761+08:00",
+   "last_updated": "2026-12-25T07:57:00+08:00",
+   "tags": [
+    "台南高分院",
+    "逃死",
+    "殺警"
+   ],
+   "articles": [
+    {
+     "title": "賈永婕101點燈挺警！陳沂酸「拔草測風向」：下次記得早點出來",
+     "link": "https://www.ettoday.net/news/20261225/3294544.htm",
+     "source": "ettoday",
+     "source_name": "ETtoday",
+     "published": "2026-12-25T07:57:00+08:00",
+     "description": "台南殺警案凶嫌林信吾二審逃死，改判無期徒刑，引發社會譁然。台北101董事長賈永婕24日平安夜為警察點燈致敬，不過，網紅陳沂卻開酸，過了這麼多天才出來，究竟是在拔草測風向，還是忙著「上奏請示朝廷」？更直接追問賈永婕「妳支持廢死嗎？」 《詳全文...》",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
+     }
+    },
+    {
+     "title": "殺警案掀關注！賈永婕101點燈祈福 陳沂反問：妳支持廢死嗎？",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwNXY2SFZ0R1VDVlZjNzd6M0lzdEh1N2lVbXU0SWdFYnFHdzd5aXRPdmNNYXdyN2plZmQ1TDNJNlFROWMwUVl6cXRKNUJSc0d5TlFpV0N3ZmdxQW9FLTBFSDMyM0FBMmFkNHBPbTFR?oc=5",
+     "source": "chinatimes",
+     "source_name": "中時新聞網",
+     "published": "2026-12-24T22:50:33+08:00",
+     "description": "殺警案掀關注！賈永婕101點燈祈福 陳沂反問：妳支持廢死嗎？  中時新聞網",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "賈永婕收到了！台北101平安夜亮燈致敬員警3句話溫暖夜空- 娛樂",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqcDBjZVBnOHA3OXZmaW1vTDE1ZUZGSllxQldBVGtIeVZMNTdFSmxhV1o5Z2ZKc1NCMUY1NjR5cVNBSWh2ZF9qajJZTzhJb25yeWVfVEJMUWh3ckt5d3NvZE0wdG5MMURsb2lfdVNB?oc=5",
+     "source": "chinatimes",
+     "source_name": "中時新聞網",
+     "published": "2026-12-24T22:27:46+08:00",
+     "description": "賈永婕收到了！台北101平安夜亮燈致敬員警3句話溫暖夜空- 娛樂  中時新聞網",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "台北101平安夜點燈「3句話」暖哭警　賈永婕：有些敬意用行動表達",
+     "link": "https://finance.ettoday.net/news/3294454",
+     "source": "ettoday",
+     "source_name": "ETtoday",
+     "published": "2026-12-24T21:05:00+08:00",
+     "description": "今（24）日是平安夜，台北101晚間點亮大樓外牆燈光，打出「致敬勇敢的警察」、「謝謝警察的守護」、「願你們平安回家」等字句，向全台警察致敬。台北101董事長賈永婕也感性表示，有些敬意須用行動表達，「辛苦了！謝謝你們一直站在最前線」，願每一次出勤，都能平安回家。\n\n 《詳全文...》",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
+     }
+    },
+    {
+     "title": "殺警案逃死引眾怒！賈永婕宣布「101為警察點燈」：平安回家",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DazhjejFmMXFRUG1NTks4RS1WRFRsMlhpSTdoc2NBc3hjQ1BsTFFfODBqMUZMQVVQZUNLb24wX3l1ckc4alRFQkJ0MVZyZw?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-24T17:16:00+08:00",
+     "description": "殺警案逃死引眾怒！賈永婕宣布「101為警察點燈」：平安回家  TVBS新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "林信吾殺警二審逃死　民代及警員家屬台南高分院默哀",
+     "link": "https://news.ltn.com.tw/news/society/breakingnews/5682796",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-24T15:54:04+08:00",
+     "description": "明德外役監逃犯林信吾殺警奪槍，2名警員殉職，一審判處死刑，二審改判無期徒刑；國民黨台南市議員及殉職警員家屬今天在台南高分院前默哀55秒，並獻上白玫瑰祈福。\n\n台南市議會國民黨團及聲援民眾昨天...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "林信吾殺警二審逃死　民代及警員家屬台南高分院默哀",
+     "link": "https://www.cna.com.tw/news/asoc/202612240202.aspx",
+     "source": "cna",
+     "source_name": "中央社",
+     "published": "2026-12-24T15:43:17+08:00",
+     "description": "（中央社記者張榮祥台南24日電）明德外役監逃犯林信吾殺警奪槍，2名警員殉職，一審判處死刑，二審改判無期徒刑；國民黨台南市議員及殉職警員家屬今天在台南高分院前默哀55秒，並獻上白玫瑰祈福。",
+     "author": "張榮祥",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": "張榮祥",
+       "source": "description"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/rsscna/social"
+     }
+    },
+    {
+     "title": "殺警兇手逃死引眾怒　「正義守夜」司法院前喊殺警判死",
+     "link": "https://www.mirrormedia.mg/story/20261223-162inv-224104",
+     "source": "mirror",
+     "source_name": "鏡週刊",
+     "published": "2026-12-23T22:49:00+08:00",
+     "description": "",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
+     }
+    },
+    {
+     "title": "逾千人「路過」台南高分院！警攔宣傳車引爆怒火群眾喊「衝進去」法院急關大門| 林信吾殺警逃死| 社會",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10ZmJUYWZsc1VhTS1fOGljeVR0WkpPdTdkNEw1WHoxOHpSN3N3RExMallFZmpGTXVYVGZ4UmljZlRvcVBSeS1Nclk3X1ZxZlV1OXBV?oc=5",
+     "source": "udn",
+     "source_name": "聯合新聞網",
+     "published": "2026-12-23T20:29:47+08:00",
+     "description": "影／逾千人「路過」台南高分院！警攔宣傳車引爆怒火群眾喊「衝進去」法院急關大門| 林信吾殺警逃死| 社會  UDN",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "逾千人「路過」台南高分院！警攔宣傳車引爆怒火 群眾喊「衝進去」法院急關大門",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10ZmJUYWZsc1VhTS1fOGljeVR0WkpPdTdkNEw1WHoxOHpSN3N3RExMallFZmpGTXVYVGZ4UmljZlRvcVBSeS1Nclk3X1ZxZlV1OXBV0gFYQVVfeXFMTXE1X3RWdTZ4dU0xUWYwNTBBSUduTVdYaDRQS3FaeEZiajJlZ3E1Vk9TNDJocjExUWJmTlpLZTVqRmpfc3VhV2ZvZ1daNFQ4cHZUcDl0NmRHNg?oc=5",
+     "source": "udn",
+     "source_name": "聯合新聞網",
+     "published": "2026-12-23T20:29:47+08:00",
+     "description": "影／逾千人「路過」台南高分院！警攔宣傳車引爆怒火 群眾喊「衝進去」法院急關大門  UDN",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    }
+   ]
+  },
+  {
+   "id": "c0b164ea8180",
+   "title": "奧美總監高姿態「公審台電測量員」！前同事曝為人：遲早被自傲反噬",
+   "outlet_count": 8,
+   "outlets": [
+    "chinatimes",
+    "ebc",
+    "ettoday",
+    "ltn",
+    "mirror",
+    "nownews",
+    "storm",
+    "tvbs"
+   ],
+   "article_count": 18,
+   "first_seen": "2026-12-22T09:48:00+08:00",
+   "last_updated": "2026-12-25T06:42:00+08:00",
+   "tags": [
+    "奧美總監",
+    "獵巫台電"
+   ],
+   "articles": [
+    {
+     "title": "奧美總監公審台電外包翻車　于美人曝業界大白話",
+     "link": "https://www.ettoday.net/news/20261225/3294520.htm",
+     "source": "ettoday",
+     "source_name": "ETtoday",
+     "published": "2026-12-25T06:42:00+08:00",
+     "description": "針對奧美創意總監網路公審台電包商測量人員一事，媒體人于美人24日表示，奧美是台灣頂尖的廣告公司，但如今市場已經改變，其實很多公司都要仰賴「非專業」的標案存活，她言盡於此；至於網路公審現象，她認為社會應該持續發聲才能遏止這種風氣。 《詳全文...》",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
+     }
+    },
+    {
+     "title": "民進黨團批奧美總監獵巫涉誹謗 談廢死爭議籲「藍白勿政治鬥爭」 | 黃信維 | 新聞",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBIVDVOTUVDZ0hPOVBEYXpLMHBMNE5YQ3lZU0Y4eEhkMWczWXhjRkJrOUJSUkIydXpPNDVSZmtSQWZZRnF2cW1mRmV1VzRGUQ?oc=5",
+     "source": "storm",
+     "source_name": "風傳媒",
+     "published": "2026-12-23T15:19:00+08:00",
+     "description": "民進黨團批奧美總監獵巫涉誹謗 談廢死爭議籲「藍白勿政治鬥爭」 | 黃信維 | 新聞  風傳媒",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:storm.mg%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "奧美主管獵巫台電包商　綠黨團：提高警覺是好事但不該無端指控，奧美應進一步說明",
+     "link": "https://www.mirrormedia.mg/story/20261223edi039",
+     "source": "mirror",
+     "source_name": "鏡週刊",
+     "published": "2026-12-23T13:06:00+08:00",
+     "description": "",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
+     }
+    },
+    {
+     "title": "家屬不接受奧美總監道歉 綠黨團：光歉意不足以平息當事人精神創傷",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TRC1Iam1Qbzd1TGhyOEpNQUZyVWtzVHN0UUYxNGprSm5Oa19rWHpDcVowbF9VaDQ2dFlzR1BURUlRYXFtUkxBTUduc3NzRlpqNlMyZkd5SHFUaG1ybDgtVDdlME9uanU3b2ktQkdB?oc=5",
+     "source": "chinatimes",
+     "source_name": "中時新聞網",
+     "published": "2026-12-23T13:02:04+08:00",
+     "description": "家屬不接受奧美總監道歉 綠黨團：光歉意不足以平息當事人精神創傷  中時新聞網",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "奧美總監獵巫台電基層 莊瑞雄：光道歉恐難平創傷",
+     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5681292",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-23T12:10:06+08:00",
+     "description": "台電測量員近日在國防部附近進行衛星定位地下管線工程時，遭奧美廣告創意總監林昭吟拍照上傳公審，指控有「匪諜」。民進黨團幹事長莊瑞雄今受訪時呼籲，奧美身為大型廣告公司，高階管理階層...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "獵巫台電員工惹議！民進黨團批奧美主管輕率、亂貼標籤 | 政治快訊 | 要聞",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnekZUYWxSMG05eFZFd2swbGp2VWVTZnhydzV0SHJRcGZJc0VEX1o1MWpmcEJjWEl4b0tPck4wZzUyaVFZUGYxNW44cUg?oc=5",
+     "source": "nownews",
+     "source_name": "今日新聞",
+     "published": "2026-12-23T12:07:44+08:00",
+     "description": "獵巫台電員工惹議！民進黨團批奧美主管輕率、亂貼標籤 | 政治快訊 | 要聞  NOWnews今日新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "奧美總監獵巫台電外包惹議　綠黨團：光道歉不足以平息當事人創傷",
+     "link": "https://www.ettoday.net/news/20261223/3293490.htm",
+     "source": "ettoday",
+     "source_name": "ETtoday",
+     "published": "2026-12-23T11:53:00+08:00",
+     "description": "台灣奧美創意總監日前將台電包商人員拍照公審，道歉聲明卻引發更大爭議。對此，民進黨團幹事長莊瑞雄今（23日）直言，提高國安警覺是好事，但毫無證據亂貼標籤已涉及誹謗，自己的言責自己要去負責；他也呼籲奧美應進一步對外說明，光表達歉意恐不足以平息當事人精神創傷。 《詳全文...》",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
+     }
+    },
+    {
+     "title": "奧美總監大翻車公審測量員前發文護沈伯洋1事網傻：雙標到沒下限- 生活",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WMms4bkpzSEQ3M01QdTVzd1RSOFJhSXkyMEJzbllyX3o4QzJNTEJzUWZfTC1abEUtOWowS1FzOHdTU3Q2Q19GeW5tMk1RaDBqbE54UVltaXNuU3pSdi1yak9NWmtNcF9PVWJ2TVdR?oc=5",
+     "source": "chinatimes",
+     "source_name": "中時新聞網",
+     "published": "2026-12-22T23:47:53+08:00",
+     "description": "奧美總監大翻車公審測量員前發文護沈伯洋1事網傻：雙標到沒下限- 生活  中時新聞網",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "奧美總監道歉沒用！台電包商哥陷恐慌 妹怒喊告",
+     "link": "https://news.ebc.net.tw/news/society/586983",
+     "source": "ebc",
+     "source_name": "東森新聞",
+     "published": "2026-12-22T16:26:38.921264+08:00",
+     "description": "台灣奧美一名創意總監日前將台電包商測量人員PO網公審，事後雖發布道歉聲明，但家屬顯然不買單。當事人的妹妹今（22）日再度發聲。",
+     "category": "society",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "scraper",
+      "category": "society",
+      "feed_url": "https://news.ebc.net.tw/realtime"
+     }
+    },
+    {
+     "title": "奧美廣告總監「撤回」獵巫言論家屬難接受！ 妹妹揭哥哥恐慌心聲：我上班錯了嗎？",
+     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5680505",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-22T16:13:09+08:00",
+     "description": "台電測量員近日在國防部附近進行衛星定位地下管線工程時，遭1名女網友拍照上傳公審，質疑是「匪諜」，翻車後遭網肉搜出是任職於奧美廣告創意總監，台灣奧美集團緊急發表聲明，同時轉貼女總監...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
      }
     }
    ]
@@ -3608,202 +4008,6 @@
    ]
   },
   {
-   "id": "6a1519a16934",
-   "title": "林信吾殺警二審逃死　民代及警員家屬台南高分院默哀",
-   "outlet_count": 8,
-   "outlets": [
-    "chinatimes",
-    "cna",
-    "ebc",
-    "ettoday",
-    "ltn",
-    "mirror",
-    "tvbs",
-    "udn"
-   ],
-   "article_count": 13,
-   "first_seen": "2026-12-22T20:28:41.950761+08:00",
-   "last_updated": "2026-12-24T22:50:33+08:00",
-   "tags": [
-    "台南高分院",
-    "逃死",
-    "殺警"
-   ],
-   "articles": [
-    {
-     "title": "殺警案掀關注！賈永婕101點燈祈福 陳沂反問：妳支持廢死嗎？",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwNXY2SFZ0R1VDVlZjNzd6M0lzdEh1N2lVbXU0SWdFYnFHdzd5aXRPdmNNYXdyN2plZmQ1TDNJNlFROWMwUVl6cXRKNUJSc0d5TlFpV0N3ZmdxQW9FLTBFSDMyM0FBMmFkNHBPbTFR?oc=5",
-     "source": "chinatimes",
-     "source_name": "中時新聞網",
-     "published": "2026-12-24T22:50:33+08:00",
-     "description": "殺警案掀關注！賈永婕101點燈祈福 陳沂反問：妳支持廢死嗎？  中時新聞網",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "賈永婕收到了！台北101平安夜亮燈致敬員警3句話溫暖夜空- 娛樂",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqcDBjZVBnOHA3OXZmaW1vTDE1ZUZGSllxQldBVGtIeVZMNTdFSmxhV1o5Z2ZKc1NCMUY1NjR5cVNBSWh2ZF9qajJZTzhJb25yeWVfVEJMUWh3ckt5d3NvZE0wdG5MMURsb2lfdVNB?oc=5",
-     "source": "chinatimes",
-     "source_name": "中時新聞網",
-     "published": "2026-12-24T22:27:46+08:00",
-     "description": "賈永婕收到了！台北101平安夜亮燈致敬員警3句話溫暖夜空- 娛樂  中時新聞網",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "台北101平安夜點燈「3句話」暖哭警　賈永婕：有些敬意用行動表達",
-     "link": "https://finance.ettoday.net/news/3294454",
-     "source": "ettoday",
-     "source_name": "ETtoday",
-     "published": "2026-12-24T21:05:00+08:00",
-     "description": "今（24）日是平安夜，台北101晚間點亮大樓外牆燈光，打出「致敬勇敢的警察」、「謝謝警察的守護」、「願你們平安回家」等字句，向全台警察致敬。台北101董事長賈永婕也感性表示，有些敬意須用行動表達，「辛苦了！謝謝你們一直站在最前線」，願每一次出勤，都能平安回家。\n\n 《詳全文...》",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
-     }
-    },
-    {
-     "title": "殺警案逃死引眾怒！賈永婕宣布「101為警察點燈」：平安回家",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DazhjejFmMXFRUG1NTks4RS1WRFRsMlhpSTdoc2NBc3hjQ1BsTFFfODBqMUZMQVVQZUNLb24wX3l1ckc4alRFQkJ0MVZyZw?oc=5",
-     "source": "tvbs",
-     "source_name": "TVBS",
-     "published": "2026-12-24T17:16:00+08:00",
-     "description": "殺警案逃死引眾怒！賈永婕宣布「101為警察點燈」：平安回家  TVBS新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "林信吾殺警二審逃死　民代及警員家屬台南高分院默哀",
-     "link": "https://news.ltn.com.tw/news/society/breakingnews/5682796",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-24T15:54:04+08:00",
-     "description": "明德外役監逃犯林信吾殺警奪槍，2名警員殉職，一審判處死刑，二審改判無期徒刑；國民黨台南市議員及殉職警員家屬今天在台南高分院前默哀55秒，並獻上白玫瑰祈福。\n\n台南市議會國民黨團及聲援民眾昨天...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "林信吾殺警二審逃死　民代及警員家屬台南高分院默哀",
-     "link": "https://www.cna.com.tw/news/asoc/202612240202.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-24T15:43:17+08:00",
-     "description": "（中央社記者張榮祥台南24日電）明德外役監逃犯林信吾殺警奪槍，2名警員殉職，一審判處死刑，二審改判無期徒刑；國民黨台南市議員及殉職警員家屬今天在台南高分院前默哀55秒，並獻上白玫瑰祈福。",
-     "author": "張榮祥",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": "張榮祥",
-       "source": "description"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/social"
-     }
-    },
-    {
-     "title": "殺警兇手逃死引眾怒　「正義守夜」司法院前喊殺警判死",
-     "link": "https://www.mirrormedia.mg/story/20261223-162inv-224104",
-     "source": "mirror",
-     "source_name": "鏡週刊",
-     "published": "2026-12-23T22:49:00+08:00",
-     "description": "",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
-     }
-    },
-    {
-     "title": "逾千人「路過」台南高分院！警攔宣傳車引爆怒火 群眾喊「衝進去」法院急關大門",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10ZmJUYWZsc1VhTS1fOGljeVR0WkpPdTdkNEw1WHoxOHpSN3N3RExMallFZmpGTXVYVGZ4UmljZlRvcVBSeS1Nclk3X1ZxZlV1OXBV0gFYQVVfeXFMTXE1X3RWdTZ4dU0xUWYwNTBBSUduTVdYaDRQS3FaeEZiajJlZ3E1Vk9TNDJocjExUWJmTlpLZTVqRmpfc3VhV2ZvZ1daNFQ4cHZUcDl0NmRHNg?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-23T20:29:47+08:00",
-     "description": "影／逾千人「路過」台南高分院！警攔宣傳車引爆怒火 群眾喊「衝進去」法院急關大門  UDN",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "逾千人「路過」台南高分院！警攔宣傳車引爆怒火群眾喊「衝進去」法院急關大門| 林信吾殺警逃死| 社會",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10ZmJUYWZsc1VhTS1fOGljeVR0WkpPdTdkNEw1WHoxOHpSN3N3RExMallFZmpGTXVYVGZ4UmljZlRvcVBSeS1Nclk3X1ZxZlV1OXBV?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-23T20:29:47+08:00",
-     "description": "影／逾千人「路過」台南高分院！警攔宣傳車引爆怒火群眾喊「衝進去」法院急關大門| 林信吾殺警逃死| 社會  UDN",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "路過高分院抗議逃死！凃明誠爸爸罵恐龍法官",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ydmdDMHFydjY0a29QN2JCd01pTHJWMVBJTFpad1d4RXlsTTN3Vlgtc1dMb3B0cWdLX29pYmFJeHUtT3NWTnNSNFZJRHFYb1FTekdHamZ3?oc=5",
-     "source": "ebc",
-     "source_name": "東森新聞",
-     "published": "2026-12-23T19:24:00+08:00",
-     "description": "路過高分院抗議逃死！凃明誠爸爸罵恐龍法官  東森新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:news.ebc.net.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    }
-   ]
-  },
-  {
    "id": "a41ce017d163",
    "title": "普發現金1萬　張惇涵：明年1/20上網登記、1/26開始領取",
    "outlet_count": 8,
@@ -3916,12 +4120,12 @@
      }
     },
     {
-     "title": "普發1萬ATM、郵局領取時間出爐  網炸鍋轟：有沒有搞錯",
-     "link": "https://news.ebc.net.tw/news/living/587282",
+     "title": "不用等1/26入帳！普發一萬元 現金領取時間曝光",
+     "link": "https://news.ebc.net.tw/news/living/587266",
      "source": "ebc",
      "source_name": "東森新聞",
      "published": "2026-12-24T12:25:52.821142+08:00",
-     "description": "普發現金1萬元領取時程出爐，1月20日起開放預登記，最快1月26日入帳，但ATM要等到2月15日、郵局2月22日才能領，讓不少網友抱怨太晚。",
+     "description": "普發現金一萬元領取時間確定了！財政部長莊翠雲昨（23日）證實，明年1月20日起開放預先登記，最快1月26日就能入帳。",
      "category": "living",
      "metadata": {
       "schema_version": 1,
@@ -3935,12 +4139,12 @@
      }
     },
     {
-     "title": "不用等1/26入帳！普發一萬元 現金領取時間曝光",
-     "link": "https://news.ebc.net.tw/news/living/587266",
+     "title": "普發1萬ATM、郵局領取時間出爐  網炸鍋轟：有沒有搞錯",
+     "link": "https://news.ebc.net.tw/news/living/587282",
      "source": "ebc",
      "source_name": "東森新聞",
      "published": "2026-12-24T12:25:52.821142+08:00",
-     "description": "普發現金一萬元領取時間確定了！財政部長莊翠雲昨（23日）證實，明年1月20日起開放預先登記，最快1月26日就能入帳。",
+     "description": "普發現金1萬元領取時程出爐，1月20日起開放預登記，最快1月26日入帳，但ATM要等到2月15日、郵局2月22日才能領，讓不少網友抱怨太晚。",
      "category": "living",
      "metadata": {
       "schema_version": 1,
@@ -4436,204 +4640,8 @@
    ]
   },
   {
-   "id": "c0b164ea8180",
-   "title": "奧美總監高姿態「公審台電測量員」！前同事曝為人：遲早被自傲反噬",
-   "outlet_count": 8,
-   "outlets": [
-    "chinatimes",
-    "ebc",
-    "ettoday",
-    "ltn",
-    "mirror",
-    "nownews",
-    "storm",
-    "tvbs"
-   ],
-   "article_count": 17,
-   "first_seen": "2026-12-22T09:48:00+08:00",
-   "last_updated": "2026-12-23T15:19:00+08:00",
-   "tags": [
-    "奧美總監",
-    "獵巫台電"
-   ],
-   "articles": [
-    {
-     "title": "民進黨團批奧美總監獵巫涉誹謗 談廢死爭議籲「藍白勿政治鬥爭」 | 黃信維 | 新聞",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBIVDVOTUVDZ0hPOVBEYXpLMHBMNE5YQ3lZU0Y4eEhkMWczWXhjRkJrOUJSUkIydXpPNDVSZmtSQWZZRnF2cW1mRmV1VzRGUQ?oc=5",
-     "source": "storm",
-     "source_name": "風傳媒",
-     "published": "2026-12-23T15:19:00+08:00",
-     "description": "民進黨團批奧美總監獵巫涉誹謗 談廢死爭議籲「藍白勿政治鬥爭」 | 黃信維 | 新聞  風傳媒",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:storm.mg%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "奧美主管獵巫台電包商　綠黨團：提高警覺是好事但不該無端指控，奧美應進一步說明",
-     "link": "https://www.mirrormedia.mg/story/20261223edi039",
-     "source": "mirror",
-     "source_name": "鏡週刊",
-     "published": "2026-12-23T13:06:00+08:00",
-     "description": "",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
-     }
-    },
-    {
-     "title": "家屬不接受奧美總監道歉 綠黨團：光歉意不足以平息當事人精神創傷",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TRC1Iam1Qbzd1TGhyOEpNQUZyVWtzVHN0UUYxNGprSm5Oa19rWHpDcVowbF9VaDQ2dFlzR1BURUlRYXFtUkxBTUduc3NzRlpqNlMyZkd5SHFUaG1ybDgtVDdlME9uanU3b2ktQkdB?oc=5",
-     "source": "chinatimes",
-     "source_name": "中時新聞網",
-     "published": "2026-12-23T13:02:04+08:00",
-     "description": "家屬不接受奧美總監道歉 綠黨團：光歉意不足以平息當事人精神創傷  中時新聞網",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "奧美總監獵巫台電基層 莊瑞雄：光道歉恐難平創傷",
-     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5681292",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-23T12:10:06+08:00",
-     "description": "台電測量員近日在國防部附近進行衛星定位地下管線工程時，遭奧美廣告創意總監林昭吟拍照上傳公審，指控有「匪諜」。民進黨團幹事長莊瑞雄今受訪時呼籲，奧美身為大型廣告公司，高階管理階層...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "獵巫台電員工惹議！民進黨團批奧美主管輕率、亂貼標籤 | 政治快訊 | 要聞",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnekZUYWxSMG05eFZFd2swbGp2VWVTZnhydzV0SHJRcGZJc0VEX1o1MWpmcEJjWEl4b0tPck4wZzUyaVFZUGYxNW44cUg?oc=5",
-     "source": "nownews",
-     "source_name": "今日新聞",
-     "published": "2026-12-23T12:07:44+08:00",
-     "description": "獵巫台電員工惹議！民進黨團批奧美主管輕率、亂貼標籤 | 政治快訊 | 要聞  NOWnews今日新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "奧美總監獵巫台電外包惹議　綠黨團：光道歉不足以平息當事人創傷",
-     "link": "https://www.ettoday.net/news/20261223/3293490.htm",
-     "source": "ettoday",
-     "source_name": "ETtoday",
-     "published": "2026-12-23T11:53:00+08:00",
-     "description": "台灣奧美創意總監日前將台電包商人員拍照公審，道歉聲明卻引發更大爭議。對此，民進黨團幹事長莊瑞雄今（23日）直言，提高國安警覺是好事，但毫無證據亂貼標籤已涉及誹謗，自己的言責自己要去負責；他也呼籲奧美應進一步對外說明，光表達歉意恐不足以平息當事人精神創傷。 《詳全文...》",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
-     }
-    },
-    {
-     "title": "奧美總監大翻車公審測量員前發文護沈伯洋1事網傻：雙標到沒下限- 生活",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WMms4bkpzSEQ3M01QdTVzd1RSOFJhSXkyMEJzbllyX3o4QzJNTEJzUWZfTC1abEUtOWowS1FzOHdTU3Q2Q19GeW5tMk1RaDBqbE54UVltaXNuU3pSdi1yak9NWmtNcF9PVWJ2TVdR?oc=5",
-     "source": "chinatimes",
-     "source_name": "中時新聞網",
-     "published": "2026-12-22T23:47:53+08:00",
-     "description": "奧美總監大翻車公審測量員前發文護沈伯洋1事網傻：雙標到沒下限- 生活  中時新聞網",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "奧美總監道歉沒用！台電包商哥陷恐慌 妹怒喊告",
-     "link": "https://news.ebc.net.tw/news/society/586983",
-     "source": "ebc",
-     "source_name": "東森新聞",
-     "published": "2026-12-22T16:26:38.921264+08:00",
-     "description": "台灣奧美一名創意總監日前將台電包商測量人員PO網公審，事後雖發布道歉聲明，但家屬顯然不買單。當事人的妹妹今（22）日再度發聲。",
-     "category": "society",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "scraper",
-      "category": "society",
-      "feed_url": "https://news.ebc.net.tw/realtime"
-     }
-    },
-    {
-     "title": "奧美廣告總監「撤回」獵巫言論家屬難接受！ 妹妹揭哥哥恐慌心聲：我上班錯了嗎？",
-     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5680505",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-22T16:13:09+08:00",
-     "description": "台電測量員近日在國防部附近進行衛星定位地下管線工程時，遭1名女網友拍照上傳公審，質疑是「匪諜」，翻車後遭網肉搜出是任職於奧美廣告創意總監，台灣奧美集團緊急發表聲明，同時轉貼女總監...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "奧美總監道歉沒用！台電包商哥陷恐慌 妹怒喊告",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96UTBTTmJHdlRidHRqbjYwVFBRNkRNY3lfNHN0VzBSU2JqMUFNZWNOeVQ2UThfcUt1QmdrRWpKakNhXzJMR1pKTEc1ekppLUdpU1J1dGln?oc=5",
-     "source": "ebc",
-     "source_name": "東森新聞",
-     "published": "2026-12-22T16:04:00+08:00",
-     "description": "奧美總監道歉沒用！台電包商哥陷恐慌 妹怒喊告  東森新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:news.ebc.net.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    }
-   ]
-  },
-  {
-   "id": "4260ad103503",
-   "title": "距離寒流只差不到1度！氣象署：周末下探9度 台灣急凍全變藍色 | 天氣預報 | 生活",
+   "id": "4db15d2c644f",
+   "title": "聖誕連假先濕再凍！林得恩：強冷空氣挑戰寒流 北部低溫只剩9度 | 天氣預報 | 生活",
    "outlet_count": 7,
    "outlets": [
     "ebc",
@@ -4644,15 +4652,32 @@
     "setn",
     "storm"
    ],
-   "article_count": 23,
-   "first_seen": "2026-12-22T07:24:26+08:00",
-   "last_updated": "2026-12-25T06:03:25+08:00",
+   "article_count": 18,
+   "first_seen": "2026-12-22T10:54:40+08:00",
+   "last_updated": "2026-12-25T06:31:00+08:00",
    "tags": [
     "天氣預報",
     "寒流",
     "生活"
    ],
    "articles": [
+    {
+     "title": "今清晨台東16.1度！北北基18縣市低溫特報 寒流強襲入夜將剩6度 | 天氣預報 | 生活",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jT1NEQ3o1RlFLSXl1c3BKZEdjSEttcjVDQ2h6Q0sybmk0c1dTTVF2eHNtZ2JENFMzN2FKRTFOakFhcTVINnRRWFdwSzY?oc=5",
+     "source": "nownews",
+     "source_name": "今日新聞",
+     "published": "2026-12-25T06:31:00+08:00",
+     "description": "今清晨台東16.1度！北北基18縣市低溫特報 寒流強襲入夜將剩6度 | 天氣預報 | 生活  NOWnews今日新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
     {
      "title": "寒流來襲 17縣市低溫特報",
      "link": "https://news.ltn.com.tw/news/life/breakingnews/5683279",
@@ -4685,59 +4710,6 @@
       },
       "acquisition": "rss",
       "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
-     }
-    },
-    {
-     "title": "12/25天氣預報》首波寒流衝進台灣！明後天跌破8度 全台濕冷有感 | 天氣預報 | 生活",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jQnN3TTExTFRXcXV3bUVGYUFETzlVSzBmVU4yN1RKZHNhb0Rua0o5XzVFZ3M0WWx5a0NiOVM4UllpeFF0VUNiNW5yOUk?oc=5",
-     "source": "nownews",
-     "source_name": "今日新聞",
-     "published": "2026-12-25T04:00:00+08:00",
-     "description": "12/25天氣預報》首波寒流衝進台灣！明後天跌破8度 全台濕冷有感 | 天氣預報 | 生活  NOWnews今日新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "寒流明天南下 27日清晨中部以北低溫探8度",
-     "link": "https://news.ebc.net.tw/news/living/587374",
-     "source": "ebc",
-     "source_name": "東森新聞",
-     "published": "2026-12-24T20:28:22.765910+08:00",
-     "description": "氣象署指出，寒流明起南下影響至28日清晨，27日中部以北低溫下探8度，局部空曠地區更冷，26日至27日高山及北部中高海拔地區有零星降雪機會。",
-     "category": "living",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "scraper",
-      "category": "living",
-      "feed_url": "https://news.ebc.net.tw/realtime"
-     }
-    },
-    {
-     "title": "寒流明天南下　27日清晨中部以北低溫探8度",
-     "link": "https://news.ltn.com.tw/news/life/breakingnews/5683008",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-24T18:12:04+08:00",
-     "description": "氣象署今天表示，明天寒流南下，影響至28日清晨，27日清晨中部以北探8度，局部空曠地區更低；26日至27日清晨3000公尺以上高山及北部1500至2000公尺以上高山有零星降雪機會。\n\n交通...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
      }
     },
     {
@@ -4792,20 +4764,20 @@
      }
     },
     {
-     "title": "寒流明天來襲「全台急凍」　周末低溫下探9度",
-     "link": "https://www.ettoday.net/news/20261224/3294022.htm",
-     "source": "ettoday",
-     "source_name": "ETtoday",
-     "published": "2026-12-24T10:42:00+08:00",
-     "description": "寒流明天（25日）逐漸南下，全台氣溫下滑，周五及周六水氣多較濕冷，周日轉為乾冷，這波冷空氣最強時間落在周六晚間至周日清晨，中部以北、東北部局部低溫下探9至10度，山區氣溫更低，高山有機會降雪，預計下周一白天才逐漸回暖。 《詳全文...》",
+     "title": "好天氣沒了！氣象署：聖誕節寒流、半個台灣有雨 連假濕冷剩9度 | 天氣預報 | 生活",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6WjlUTXdDR08yaTByNlZLaEVSUVd5MkdONzU5am1vN2phVnMxV0NiYVhPaWM2X1FHQXZSZnUwdnVDa2NyaHpVSlFBc2c?oc=5",
+     "source": "nownews",
+     "source_name": "今日新聞",
+     "published": "2026-12-24T11:02:41+08:00",
+     "description": "好天氣沒了！氣象署：聖誕節寒流、半個台灣有雨 連假濕冷剩9度 | 天氣預報 | 生活  NOWnews今日新聞",
      "metadata": {
       "schema_version": 1,
       "author": {
        "name": null,
        "source": "unknown"
       },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
     },
     {
@@ -4824,6 +4796,40 @@
       "acquisition": "gnews",
       "feed_url": "https://news.google.com/rss/search?q=site:storm.mg%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
+    },
+    {
+     "title": "聖誕節連假變天！挑戰寒流北部下探9度 林得恩：連冷4天到下周一 | 天氣預報 | 生活",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAyUTlnWV9MMHZESE9GcVpvckxWVE1BQnljNHFjZU5rRlYwemZaYkxhTHZkS2cxWjZIZkxQcDVaUGtDT0hEZWhCS0pDOFo?oc=5",
+     "source": "nownews",
+     "source_name": "今日新聞",
+     "published": "2026-12-24T07:28:15+08:00",
+     "description": "聖誕節連假變天！挑戰寒流北部下探9度 林得恩：連冷4天到下周一 | 天氣預報 | 生活  NOWnews今日新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "明天天氣／平安夜好天氣！新竹以南氣溫最高29度 中南部防濃霧 | 天氣預報 | 生活",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43ZlIwaHY4NDlpaFdwMWJZVmtKUVIwV1NaWU1NYTZxb09iV0Rwc1F2eGFaTjNhc0xfTWVhd2J6SWNsYUpLNjBQOUNINEc?oc=5",
+     "source": "nownews",
+     "source_name": "今日新聞",
+     "published": "2026-12-23T20:24:40+08:00",
+     "description": "明天天氣／平安夜好天氣！新竹以南氣溫最高29度 中南部防濃霧 | 天氣預報 | 生活  NOWnews今日新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
     }
    ]
   },
@@ -4840,15 +4846,32 @@
     "nownews",
     "udn"
    ],
-   "article_count": 10,
+   "article_count": 11,
    "first_seen": "2026-12-23T15:55:29+08:00",
-   "last_updated": "2026-12-24T23:10:08+08:00",
+   "last_updated": "2026-12-24T23:37:20+08:00",
    "tags": [
     "火鍋店",
     "老闆",
     "求償"
    ],
    "articles": [
+    {
+     "title": "Google Vids 關鍵字",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtZ05HNDBrcVdfQVZnTWhpQ05vME9oN3I0MWtXUFJTZFRrNXdoYlVUdjZrZF9BVy1EZWczUFlVNnotdHpITndUVHgzcDl1UnJOWjEteWJn?oc=5",
+     "source": "nownews",
+     "source_name": "今日新聞",
+     "published": "2026-12-24T23:37:20+08:00",
+     "description": "Google Vids 關鍵字  NOWnews今日新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
     {
      "title": "Google Vids 關鍵字",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80T2tqb3BSNWxzUFZDMWx3R1gyWTF5SEJHYXN4NldhSTZ4WW5ERVJlV2Rpa3VBOURsNWd6LU13X29EZ0NvbUp4LTB3YllfWWhFT3Rz?oc=5",
@@ -5003,14 +5026,36 @@
       "acquisition": "gnews",
       "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
-    },
+    }
+   ]
+  },
+  {
+   "id": "28a2139c80c6",
+   "title": "2026年度運動精英獎揭曉 林郁婷亞運摘金奪最佳女運動員",
+   "outlet_count": 7,
+   "outlets": [
+    "ebc",
+    "ettoday",
+    "ltn",
+    "newtalk",
+    "nownews",
+    "pts",
+    "udn"
+   ],
+   "article_count": 11,
+   "first_seen": "2026-12-22T11:42:39+08:00",
+   "last_updated": "2026-12-24T19:39:43+08:00",
+   "tags": [
+    "運動"
+   ],
+   "articles": [
     {
-     "title": "火鍋店求償500萬反被罵爆！Google評論遭灌1星 網抵制喊「吃相難看」",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zTjVIdmlDYWpJVjYtZ1dCTGMwMTZVWEQ0Q0VCZ2VxbkxBT2JWUC16U1dvbEZzd09JV1phNzNWeEZzV3hmSDd1V0lCLVBYUE5tRzZSVmpXV3duOG1CSnd2QThKZ2t6LUp6OWFKV2Rn?oc=5",
-     "source": "chinatimes",
-     "source_name": "中時新聞網",
-     "published": "2026-12-23T15:55:29+08:00",
-     "description": "火鍋店求償500萬反被罵爆！Google評論遭灌1星 網抵制喊「吃相難看」  中時新聞網",
+     "title": "2026.12.24 - 白桕花園",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QbWxMYTlOYkRjbEswQS13czJqdC1ncVRNeFNwdUtDd3FDRXdiU21jTzBkV1dUU18wUExBeFhCTzVRUnJPbGpYSWdpYXAxNWRm?oc=5",
+     "source": "udn",
+     "source_name": "聯合新聞網",
+     "published": "2026-12-24T19:39:43+08:00",
+     "description": "2026.12.24 - 白桕花園  udn部落格",
      "metadata": {
       "schema_version": 1,
       "author": {
@@ -5018,7 +5063,161 @@
        "source": "unknown"
       },
       "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "2026臺北文創記憶中心《旅：Recover→Discover》　12/24盛大開展",
+     "link": "https://www.ettoday.net/news/20261224/3294379.htm",
+     "source": "ettoday",
+     "source_name": "ETtoday",
+     "published": "2026-12-24T17:43:00+08:00",
+     "description": "一首老歌，帶旅人走進西門町的夜晚；一縷香火，牽引旅人走過艋舺的街巷；跟著狗狗的腳步，重新發現山林裡的細節；搭上東海岸列車，在繪本上描繪車窗外的山海風景；走到坪林溪畔，在流水與茶香之間，找回久違的從容。2026臺北文創記憶中心《旅：Recover → Discover》今（24）日開展，將用五段旅程，帶大家找回被日常慣性節奏掩蓋的感受力，也開啟五段重新感受生活的過程。 《詳全文...》",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
+     }
+    },
+    {
+     "title": "●民進黨立委補選名單曝光 ●川普改口認台積電晶片 | Newtalk電子報 2026-12-24",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV2xDMWMyaUFxRVNMYU42S3NpaGlna2wxVDdhTEZzTU11ZzM2SHNMTjFvZmtrTUhrNXdVUUxjWmFFY0N4bF9HSXVpWkZJNWxLQm42UEg5WWFDTVRaeXA4SDRBQU5UYWxGMEtRUGxQNTM2ektFeGJhYVg2TGlIanVVdWV6YlcwUQ?oc=5",
+     "source": "newtalk",
+     "source_name": "新頭殼",
+     "published": "2026-12-24T12:56:02+08:00",
+     "description": "●民進黨立委補選名單曝光 ●川普改口認台積電晶片 | Newtalk電子報 2026-12-24  Newtalk新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:newtalk.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "國考英文每日一題2026.12.24",
+     "link": "https://news.ltn.com.tw/news/life/breakingnews/5682443",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-24T12:12:37+08:00",
+     "description": "題目：\nTo improve the road safety, the government is ______ increasingly heavy fines for minor traffic...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "林郁婷三度獲最佳女運動員獎紅了眼眶！哽咽談重回國際賽場前至暗時刻：我甚至想放棄| NOW運動",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkV0d1TnhZM1BJc2tSM0hiNnlaUE54ZHVBM2I0dmVPVmpiU09Mc19HbVI3YWU3bXRvRVhqcVF6SVRGNm5xU0pPTTV3TQ?oc=5",
+     "source": "nownews",
+     "source_name": "今日新聞",
+     "published": "2026-12-23T21:23:48+08:00",
+     "description": "林郁婷三度獲最佳女運動員獎紅了眼眶！哽咽談重回國際賽場前至暗時刻：我甚至想放棄| NOW運動  NOWnews今日新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "2026年度運動精英獎揭曉 林郁婷亞運摘金奪最佳女運動員",
+     "link": "https://news.pts.org.tw/article/841324",
+     "source": "pts",
+     "source_name": "公視新聞",
+     "published": "2026-12-23T21:08:41+08:00",
+     "description": "2026年運動精英獎今（23）日頒獎，今年最大贏家是田徑代表隊。亞運跳高金牌傅兆玄拿下最佳男運動員；亞運男子4x100接力銀牌隊伍，和亞運軟網金牌余凱文、黃詩媛並列最佳團隊；亞運田徑教練孫念祖拿下最佳教練。最佳新秀運動員是亞運滑板銀牌林逸凡，最佳運動精神獎是亞運拳擊銀牌陳念琴，最佳女運動員則是走出低谷、勇奪亞運金牌的拳擊好手林郁婷。",
+     "author": "林曉慧、沈志明",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": "林曉慧、沈志明",
+       "source": "rss"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.pts.org.tw/xml/newsfeed.xml"
+     }
+    },
+    {
+     "title": "林郁婷、傅兆玄奪精英獎最佳女男運動員！李灝宇獲特別獎",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5Q2xjbzcyckFQSUtVMkNOc2pKcG9tYVV4VTZuQ0ZVMFBEOW9hX2NfdkFmclFDdnRidndObmlnUEx5OEwwQlRLek5NYU5hTGpJNXFB?oc=5",
+     "source": "ebc",
+     "source_name": "東森新聞",
+     "published": "2026-12-23T17:45:00+08:00",
+     "description": "林郁婷、傅兆玄奪精英獎最佳女男運動員！李灝宇獲特別獎  東森新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.ebc.net.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "傅兆玄、林郁婷男女運動員獎！精英獎完整名單速看 田徑最大贏家 | 綜合 | 運動",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MRDhZZVZJX1lJQXc0eGFubEFiT0drTUc4WEszYzRmaU1tejJfZ1hjLXc1eVFkblF1M29aQW1TSFhENFJIMzlNRHBVbVc?oc=5",
+     "source": "nownews",
+     "source_name": "今日新聞",
+     "published": "2026-12-23T16:44:03+08:00",
+     "description": "傅兆玄、林郁婷男女運動員獎！精英獎完整名單速看 田徑最大贏家 | 綜合 | 運動  NOWnews今日新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "20261223 美國 猶他州 - 大狗狂想曲",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xaS1lbzdPYUpLZGpEWnpwbHpNWEhDdmhuR2ZyR1ZXcnlpNE1naUFZTEU1TGxKMDBiZnNyQ3R2TDZwRE90NW5yeDd5c3ZuWU9hWWc?oc=5",
+     "source": "udn",
+     "source_name": "聯合新聞網",
+     "published": "2026-12-23T16:12:49+08:00",
+     "description": "20261223 美國 猶他州 - 大狗狂想曲  Udn部落格",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "2026運動精英獎懶人包》12/23頒獎 完整入圍名單、直播一次看 | 綜合 | 運動",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HMXNwbktEc3h6RTkxRkkzZHJZUC0zMTBYZXp6NUpBM2RpOFJiaHAyTE84LUJzMzllZEtZSXZyZ29NRUNrdDRpcFVZU2I?oc=5",
+     "source": "nownews",
+     "source_name": "今日新聞",
+     "published": "2026-12-22T16:33:45+08:00",
+     "description": "2026運動精英獎懶人包》12/23頒獎 完整入圍名單、直播一次看 | 綜合 | 運動  NOWnews今日新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
     }
    ]
@@ -5385,6 +5584,202 @@
    ]
   },
   {
+   "id": "3fb1a70d43e4",
+   "title": "蘋果釋出iOS 27.3.1修補3漏洞！官方急籲：快更新 疑遭駭客利用 | 3C車市 | 生活",
+   "outlet_count": 7,
+   "outlets": [
+    "ebc",
+    "ettoday",
+    "ltn",
+    "mirror",
+    "nownews",
+    "storm",
+    "tvbs"
+   ],
+   "article_count": 12,
+   "first_seen": "2026-12-22T12:44:34+08:00",
+   "last_updated": "2026-12-24T08:30:00+08:00",
+   "tags": [
+    "蘋果",
+    "更新",
+    "漏洞"
+   ],
+   "articles": [
+    {
+     "title": "蘋果 iPhone 問世 20 週年備受矚目！傳新一代旗艦將迎來三大關鍵升級",
+     "link": "https://3c.ltn.com.tw/news/68780",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-24T08:30:00+08:00",
+     "description": "2027年將迎來 iPhone 問世 20 週年，繼 2017 年的 iPhone X 之後，蘋果（Apple）預計在明年秋季發表的「iPhone 20 Pro」系列上再次進行外觀大改款。根據外媒《9to5Mac》最新彙整的爆料資訊，iPhone 20 Pro 系列將帶來三大設計升級亮點，涵蓋螢幕形態、尺寸放大與機身材質回歸。…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "iPhone容量不足先別刪照片！蘋果官方教5招釋放儲存空間， 這些設定沒關超佔容量",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yWU1pSmpqX0F3NV9pT3pJZ01KbEt3a2kzVG90ekN5cXBQdXczb0dla2QtRkh1YS1RZXEwZ0F4Q0ZmeVhhNXA0cUdjb2FxVnR1?oc=5",
+     "source": "storm",
+     "source_name": "風傳媒",
+     "published": "2026-12-23T17:21:00+08:00",
+     "description": "iPhone容量不足先別刪照片！蘋果官方教5招釋放儲存空間， 這些設定沒關超佔容量  風傳媒",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:storm.mg%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "iPhone爆高風險「零日漏洞」！蘋果急推更新　特定用戶恐遭駭客鎖定",
+     "link": "https://www.mirrormedia.mg/story/20261223edi057",
+     "source": "mirror",
+     "source_name": "鏡週刊",
+     "published": "2026-12-23T13:24:00+08:00",
+     "description": "",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
+     }
+    },
+    {
+     "title": "iPhone還停在iOS 26小心了！蘋果疑停止安全更新　連iOS 18都有份",
+     "link": "https://3c.ltn.com.tw/news/68767",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-23T12:00:00+08:00",
+     "description": "還不想升級iOS 27的果粉要注意了，蘋果近日釋出最新一波安全性更新，就連停留在iOS 18的舊款iPhone都有份，唯獨跳過iOS 26，引發外界懷疑，蘋果可能已悄悄停止為iOS 26提供安全更新，想獲得最新的資安防護，恐怕得升級至iOS 27…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "Threads、IG、FB跳安全警告?Meta證實非詐騙 iPhone不更新恐遭駭 | 3C車市 | 生活",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53T2dMaHNleTJqbHJybGM3aU9LamFNOGlJb3ViUlZ6b2p3WVZSZzdkOXRPOWdiX2pLa0JpTHM2X3pXdHIyeVJDOTNOdm8?oc=5",
+     "source": "nownews",
+     "source_name": "今日新聞",
+     "published": "2026-12-23T10:54:27+08:00",
+     "description": "Threads、IG、FB跳安全警告?Meta證實非詐騙 iPhone不更新恐遭駭 | 3C車市 | 生活  NOWnews今日新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "快更新！蘋果曝iPhone安全漏洞 證實「恐遭攻擊」",
+     "link": "https://news.ebc.net.tw/news/living/587062",
+     "source": "ebc",
+     "source_name": "東森新聞",
+     "published": "2026-12-23T08:40:25.160853+08:00",
+     "description": "蘋果警告iPhone安全漏洞恐遭駭客利用，已釋出iOS 27.3.1更新修補3項漏洞，呼籲用戶儘速更新，降低資安風險。",
+     "category": "living",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "scraper",
+      "category": "living",
+      "feed_url": "https://news.ebc.net.tw/realtime"
+     }
+    },
+    {
+     "title": "快更新！蘋果曝iPhone安全漏洞 證實「恐遭攻擊」",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Eb09VOUYwQWxXNmdsTDVxaEdWbnNzb3hMSktoZzd3eFpibU9WcS0yVkJwV0ppcHBqX2xBWDdiZGtTUEt0Q0w4VFRPT1NvMEpWemVlSQ?oc=5",
+     "source": "ebc",
+     "source_name": "東森新聞",
+     "published": "2026-12-23T08:16:00+08:00",
+     "description": "快更新！蘋果曝iPhone安全漏洞 證實「恐遭攻擊」  東森新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.ebc.net.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "蘋果突襲上線iOS 27.3.1更新！緊急修補3漏洞 官方證實疑遭駭客利用",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JdkpSVlJlZVFDT1VlYkxrRlpOLXRVb2w1dl9FMFR6QlFlZUVHQm9sVVBDSFo1VUYtS0t1YUx1X1o2WU1KekFuRmFhbzhtZw?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-22T19:40:00+08:00",
+     "description": "蘋果突襲上線iOS 27.3.1更新！緊急修補3漏洞 官方證實疑遭駭客利用  TVBS新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "快升級！蘋果緊急釋出 iOS 27.3.1 更新　iPhone 漏洞已遭利用",
+     "link": "https://www.ettoday.net/news/20261222/3293097.htm",
+     "source": "ettoday",
+     "source_name": "ETtoday",
+     "published": "2026-12-22T17:43:00+08:00",
+     "description": "蘋果今日緊急釋出 iOS 27.3.1 版本，雖然僅標註是「安全性修復」，但已經有漏洞遭到利用，建議民眾盡快升級，以確保設備安全。 《詳全文...》",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
+     }
+    },
+    {
+     "title": "iOS 27.3.1 關鍵字",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKVG1sc2pfQThJZko5MzJSbkZOd3ZSN3pFdjBwbklzdW9JdnByeDZJM25rMnFsOFRZa2RycDBXUE4yTDloUHhPdUhIUmRWdGIzd3RneA?oc=5",
+     "source": "nownews",
+     "source_name": "今日新聞",
+     "published": "2026-12-22T15:37:54+08:00",
+     "description": "iOS 27.3.1 關鍵字  NOWnews今日新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    }
+   ]
+  },
+  {
    "id": "283e1533f46d",
    "title": "賴清德：議長選舉黨籍議員一致投票　違者嚴厲處分",
    "outlet_count": 7,
@@ -5563,7 +5958,7 @@
    "first_seen": "2026-12-23T17:29:00+08:00",
    "last_updated": "2026-12-23T22:34:00+08:00",
    "tags": [
-    "平山見晴步道",
+    "太平山見晴步",
     "拍照失足",
     "米深谷"
    ],
@@ -5893,6 +6288,164 @@
    ]
   },
   {
+   "id": "ad5908eb0c31",
+   "title": "新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
+   "outlet_count": 6,
+   "outlets": [
+    "cna",
+    "ettoday",
+    "ltn",
+    "storm",
+    "tvbs",
+    "udn"
+   ],
+   "article_count": 7,
+   "first_seen": "2026-12-23T22:21:00+08:00",
+   "last_updated": "2026-12-25T07:30:00+08:00",
+   "tags": [
+    "醫療集團疑遭",
+    "駭客入侵",
+    "個資恐外"
+   ],
+   "claims": [
+    {
+     "type": "金額",
+     "agree": true,
+     "outlet_count": 2,
+     "values": [
+      {
+       "value": "100萬元",
+       "outlets": [
+        "中央社",
+        "自由時報"
+       ]
+      }
+     ]
+    }
+   ],
+   "articles": [
+    {
+     "title": "110萬人個資恐遭未經授權存取！新加坡公立醫療集團疑遭AI網路攻擊，8至9月3次存取到12月22日才查出| 中央社 | 新聞",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZQ1NHN3BCdE9oRFZNbml4LVd0a213X3JOM25nOGlvUEJ5bEhOcGk5bWJxSURPZm81TXRvTXJyVFk0dmFRb0M1aDl4SGoyQQ?oc=5",
+     "source": "storm",
+     "source_name": "風傳媒",
+     "published": "2026-12-25T07:30:00+08:00",
+     "description": "110萬人個資恐遭未經授權存取！新加坡公立醫療集團疑遭AI網路攻擊，8至9月3次存取到12月22日才查出| 中央社 | 新聞  風傳媒",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:storm.mg%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "新加坡醫療集團疑遭AI駭客入侵　110萬人個資外洩",
+     "link": "https://www.ettoday.net/news/20261225/3294519.htm",
+     "source": "ettoday",
+     "source_name": "ETtoday",
+     "published": "2026-12-25T06:18:00+08:00",
+     "description": "新加坡爆發大規模資安事件！新加坡國立健保集團（NHG Health）24日證實，旗下系統遭駭客入侵，約110萬人個資遭未經授權存取，涉及姓名、身分證字號及慢性病管理代碼等。新加坡衛生部長王乙康懷疑，這可能又是一起駭客利用人工智慧（AI）工具發動的網路攻擊。 《詳全文...》",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
+     }
+    },
+    {
+     "title": "新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
+     "link": "https://news.ltn.com.tw/news/world/breakingnews/5683274",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-25T03:45:07+08:00",
+     "description": "新加坡公立醫療集團NHG Health與國家醫療科技機構Synapxe發布聯合新聞稿表示，NHG Health疑似遭到利用AI工具發動的網路攻擊，可能導致超過100萬居民的個人資料外洩。\n\n...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
+     "link": "https://www.cna.com.tw/news/aopl/202612250007.aspx",
+     "source": "cna",
+     "source_name": "中央社",
+     "published": "2026-12-25T03:38:41+08:00",
+     "description": "（中央社新加坡24日綜合外電報導）新加坡公立醫療集團NHG Health與國家醫療科技機構Synapxe發布聯合新聞稿表示，NHG Health疑似遭到利用AI工具發動的網路攻擊，可能導致超過100萬居民的個人資料外洩。",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/rsscna/intworld"
+     }
+    },
+    {
+     "title": "診所電子病歷疑遭駭客入侵 衛福部將與資安署比對資料追查外洩來源",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE95b083OWNPSWVZb2lyOW9DNGZSSXlPQ0tvekRFN2VHMXd3WG9zTURicDlvLWx6MEloMEYtZFZzcWE3Tk9CVllyc1BvQ1pySGFB0gFWQVVfeXFMUEVNVzNHemc1VEJ3TXFMTDVCTDdiVFRiQWZnbmctNEVqRi1OeDRucEhpQW9yLThzaFd6aDd4YWN3ZzE2YUhQUHlIc1Y3dHIwZWxMekdORnc?oc=5",
+     "source": "udn",
+     "source_name": "聯合新聞網",
+     "published": "2026-12-24T21:33:53+08:00",
+     "description": "診所電子病歷疑遭駭客入侵 衛福部將與資安署比對資料追查外洩來源  UDN",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "大量個資恐外流！台灣診所電子病歷疑遭駭客入侵 衛福部將追查外洩來源",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CV3h2SjZ4QkJtMVdTS0VGT0M4NWgwbzMxMTZGM2VVVXplb0dhUDNHbHNYQ1dlYnJMOWpLakRPVm1TMHhCdXRHcHBWblQ4TTMt0gFWQVVfeXFMTkdRQ3dmV0ZaVlVycDIzVHI1SWt6eml6WlBPOWFfdm85b3JpTGRkOXhxTW9nRkI0c2Npd2lPeGNHM21JRVVGaHc1MzlqeWpnU0dVRUhHT0E?oc=5",
+     "source": "udn",
+     "source_name": "聯合新聞網",
+     "published": "2026-12-24T21:33:53+08:00",
+     "description": "大量個資恐外流！台灣診所電子病歷疑遭駭客入侵 衛福部將追查外洩來源  udn",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "勞力士遭駭客入侵！韓國、香港客戶個資外洩 恐影響逾15萬人",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SRmlBckQ1MjV2T1ZyV2tKT015Y1Q3ODM4aWVnZXRuZDdrZjdRZUV3LXplNm5vbVdqRUQwR25sc1ZKZEZTYkI5NU9BZHJ0MjQ?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-23T22:21:00+08:00",
+     "description": "勞力士遭駭客入侵！韓國、香港客戶個資外洩 恐影響逾15萬人  TVBS新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    }
+   ]
+  },
+  {
    "id": "33f1c4319a94",
    "title": "川普改口澄清：魏哲家掌握全球近100%市場　晶片都來自台灣",
    "outlet_count": 6,
@@ -6021,149 +6574,6 @@
    ]
   },
   {
-   "id": "ee7a324d8080",
-   "title": "甫退出國民黨　基隆市議員藍敏煌表態參選議長",
-   "outlet_count": 6,
-   "outlets": [
-    "chinatimes",
-    "cna",
-    "ettoday",
-    "ltn",
-    "mirror",
-    "tvbs"
-   ],
-   "article_count": 7,
-   "first_seen": "2026-12-24T09:56:00+08:00",
-   "last_updated": "2026-12-24T19:06:38+08:00",
-   "tags": [
-    "退出國民黨",
-    "藍敏煌",
-    "議長"
-   ],
-   "articles": [
-    {
-     "title": "蔡孟娥宣布退出國民黨 林孟麗：黨不是衛生紙不能用完就丟",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBESVVHZTNiLWVlQzI2THh4V1YwU0wtSzN5MGMxMjlndkp2MVh2YkkzN1AwUVpmS0VjM3E2ZWI5SFB4WDl6b2FuUHdQbk5WQWtxVkh6M0xNRFhoZ2hOQWJLNGVRbUZCb0N1UXhOYmtR?oc=5",
-     "source": "chinatimes",
-     "source_name": "中時新聞網",
-     "published": "2026-12-24T19:06:38+08:00",
-     "description": "蔡孟娥宣布退出國民黨 林孟麗：黨不是衛生紙不能用完就丟  中時新聞網",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "競選南投竹山鎮長失利　蔡孟娥退出國民黨",
-     "link": "https://www.cna.com.tw/news/aloc/202612240188.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-24T15:15:47+08:00",
-     "description": "（中央社記者蕭博陽南投縣24日電）2022年以無黨籍身分選上南投縣議員的蔡孟娥，今年以中國國民黨籍轉戰竹山鎮長失利。她今天宣布退黨，並指從政理念與地方黨部不同；國民黨竹山鎮黨部表示尊重與遺憾。",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/local"
-     }
-    },
-    {
-     "title": "甫退出國民黨　基隆市議員藍敏煌表態參選議長",
-     "link": "https://www.cna.com.tw/news/aloc/202612240105.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-24T12:24:47+08:00",
-     "description": "（中央社記者沈如峰基隆24日電）基隆市議員藍敏煌日前不滿國民黨主席鄭麗文未辭職擔責，退出國民黨。藍敏煌今天再指出，這次國民黨基隆市議會正副議長人選早已事先內定，也是促使他決定退黨的原因之一，也宣布將以無黨籍身分投入議長選舉。",
-     "author": "沈如峰",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": "沈如峰",
-       "source": "description"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/local"
-     }
-    },
-    {
-     "title": "才剛退出國民黨…6連霸議員拋震撼彈　宣布「參選議長」：若當選秉持中立原則",
-     "link": "https://www.mirrormedia.mg/story/20261224edi017",
-     "source": "mirror",
-     "source_name": "鏡週刊",
-     "published": "2026-12-24T11:24:00+08:00",
-     "description": "",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
-     }
-    },
-    {
-     "title": "基隆6連霸議員藍敏煌退國民黨後再出招！宣布無黨籍角逐議長",
-     "link": "https://www.ettoday.net/news/20261224/3293983.htm",
-     "source": "ettoday",
-     "source_name": "ETtoday",
-     "published": "2026-12-24T10:27:00+08:00",
-     "description": "基隆六連霸議員藍敏煌、蔡旺璉於21日相繼宣布退黨，引發地方政壇議論，沉寂3天後，今天（24日）藍敏煌突然臉書發聲明表示，除了政治理念與國民黨現階段發展方向有所分歧外，本屆正副議長人選的決策過程，也是促使他決定退黨的原因之一，因此明天（25日）將以無黨籍身分投入議長選舉。 《詳全文...》",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
-     }
-    },
-    {
-     "title": "參選基隆市議長 藍敏煌坦言：國民黨人選早內定是退黨原因之一",
-     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5682243",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-24T10:00:46+08:00",
-     "description": "國民黨資深基隆市議員藍敏煌、蔡旺璉接連退黨，藍敏煌今天在臉書發表聲明，除了政治理念與國民黨現階段發展方向有所分歧之外，這次正副議長人選的決策過程，早已事先內定人選，促使他決定退...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "退黨後宣布搶議長！ 基隆藍敏煌指藍營人選早內定",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTSXBPekZMOWkxQ2VkLW9vb1Ryc2YydmZMNDhjVnc2QUVMal9paXdHSUVtcEk4YUI2bjk4Nk1SV1hYZUtkT19GeDlhM3l2SzNRZV9Z?oc=5",
-     "source": "tvbs",
-     "source_name": "TVBS",
-     "published": "2026-12-24T09:56:00+08:00",
-     "description": "退黨後宣布搶議長！ 基隆藍敏煌指藍營人選早內定  TVBS新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    }
-   ]
-  },
-  {
    "id": "dc68635f64f4",
    "title": "台南殺警案　民進黨團聲明：對改判感痛心、支持檢提上訴",
    "outlet_count": 6,
@@ -6175,15 +6585,31 @@
     "newtalk",
     "nownews"
    ],
-   "article_count": 10,
+   "article_count": 11,
    "first_seen": "2026-12-22T10:39:53+08:00",
-   "last_updated": "2026-12-24T10:45:16+08:00",
+   "last_updated": "2026-12-25T03:25:47+08:00",
    "tags": [
     "警案改判無期",
-    "上訴",
-    "支持"
+    "上訴"
    ],
    "articles": [
+    {
+     "title": "殺警案改判無期徒刑檢方提第三審上訴 總統府：維護司法獨立回應社會期待",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54QlBpRGowMVozeVJac2RDZmtlN3p6Q0ZzdXEtWGNqbm54R0U4ak1ZU0hhNXh4UHVwTkdOQUdpNFBFaVM5eG5haFRTX1o?oc=5",
+     "source": "newtalk",
+     "source_name": "新頭殼",
+     "published": "2026-12-25T03:25:47+08:00",
+     "description": "殺警案改判無期徒刑檢方提第三審上訴 總統府：維護司法獨立回應社會期待  Newtalk新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:newtalk.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
     {
      "title": "殺警案改判無期劉世芳：上訴並負擔家屬全額律師費| NOW政治",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMTXNZZlNUU3VIOHhxcXRUZEZoa2U1aUZYdXNEckhqYmtnVFZTQkpGVHYzZ0JqWG5QSmxOUzFEdzlIc3ZSS1RFckhmOA?oc=5",
@@ -6339,14 +6765,37 @@
       "acquisition": "rss",
       "feed_url": "https://feeds.feedburner.com/rsscna/politics"
      }
-    },
+    }
+   ]
+  },
+  {
+   "id": "ee7a324d8080",
+   "title": "甫退出國民黨　基隆市議員藍敏煌表態參選議長",
+   "outlet_count": 6,
+   "outlets": [
+    "chinatimes",
+    "cna",
+    "ettoday",
+    "ltn",
+    "mirror",
+    "tvbs"
+   ],
+   "article_count": 7,
+   "first_seen": "2026-12-24T09:56:00+08:00",
+   "last_updated": "2026-12-24T19:06:38+08:00",
+   "tags": [
+    "退出國民黨",
+    "藍敏煌",
+    "議長"
+   ],
+   "articles": [
     {
-     "title": "台南殺警案改判 卓揆：政院全力支援檢方提起的第三審上訴",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84LWZpTlp6aGZwWXF4di13NXIxNHRNYWpDSUhGVEh0ZEh0VE9ocXNZV19JR0lwdVNPS3pzRk1ZUGRmTU9PQll0SmpDRmNXc083eS1mOVZEZnotdlU?oc=5",
-     "source": "newtalk",
-     "source_name": "新頭殼",
-     "published": "2026-12-22T10:39:53+08:00",
-     "description": "台南殺警案改判 卓揆：政院全力支援檢方提起的第三審上訴  Newtalk新聞",
+     "title": "蔡孟娥宣布退出國民黨 林孟麗：黨不是衛生紙不能用完就丟",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBESVVHZTNiLWVlQzI2THh4V1YwU0wtSzN5MGMxMjlndkp2MVh2YkkzN1AwUVpmS0VjM3E2ZWI5SFB4WDl6b2FuUHdQbk5WQWtxVkh6M0xNRFhoZ2hOQWJLNGVRbUZCb0N1UXhOYmtR?oc=5",
+     "source": "chinatimes",
+     "source_name": "中時新聞網",
+     "published": "2026-12-24T19:06:38+08:00",
+     "description": "蔡孟娥宣布退出國民黨 林孟麗：黨不是衛生紙不能用完就丟  中時新聞網",
      "metadata": {
       "schema_version": 1,
       "author": {
@@ -6354,39 +6803,16 @@
        "source": "unknown"
       },
       "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:newtalk.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+      "feed_url": "https://news.google.com/rss/search?q=site:chinatimes.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
-    }
-   ]
-  },
-  {
-   "id": "3fb1a70d43e4",
-   "title": "蘋果釋出iOS 27.3.1修補3漏洞！官方急籲：快更新 疑遭駭客利用 | 3C車市 | 生活",
-   "outlet_count": 6,
-   "outlets": [
-    "ebc",
-    "ettoday",
-    "ltn",
-    "mirror",
-    "nownews",
-    "tvbs"
-   ],
-   "article_count": 11,
-   "first_seen": "2026-12-22T12:44:34+08:00",
-   "last_updated": "2026-12-24T08:30:00+08:00",
-   "tags": [
-    "蘋果",
-    "更新",
-    "漏洞"
-   ],
-   "articles": [
+    },
     {
-     "title": "蘋果 iPhone 問世 20 週年備受矚目！傳新一代旗艦將迎來三大關鍵升級",
-     "link": "https://3c.ltn.com.tw/news/68780",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-24T08:30:00+08:00",
-     "description": "2027年將迎來 iPhone 問世 20 週年，繼 2017 年的 iPhone X 之後，蘋果（Apple）預計在明年秋季發表的「iPhone 20 Pro」系列上再次進行外觀大改款。根據外媒《9to5Mac》最新彙整的爆料資訊，iPhone 20 Pro 系列將帶來三大設計升級亮點，涵蓋螢幕形態、尺寸放大與機身材質回歸。…",
+     "title": "競選南投竹山鎮長失利　蔡孟娥退出國民黨",
+     "link": "https://www.cna.com.tw/news/aloc/202612240188.aspx",
+     "source": "cna",
+     "source_name": "中央社",
+     "published": "2026-12-24T15:15:47+08:00",
+     "description": "（中央社記者蕭博陽南投縣24日電）2022年以無黨籍身分選上南投縣議員的蔡孟娥，今年以中國國民黨籍轉戰竹山鎮長失利。她今天宣布退黨，並指從政理念與地方黨部不同；國民黨竹山鎮黨部表示尊重與遺憾。",
      "metadata": {
       "schema_version": 1,
       "author": {
@@ -6394,15 +6820,33 @@
        "source": "unknown"
       },
       "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+      "feed_url": "https://feeds.feedburner.com/rsscna/local"
      }
     },
     {
-     "title": "iPhone爆高風險「零日漏洞」！蘋果急推更新　特定用戶恐遭駭客鎖定",
-     "link": "https://www.mirrormedia.mg/story/20261223edi057",
+     "title": "甫退出國民黨　基隆市議員藍敏煌表態參選議長",
+     "link": "https://www.cna.com.tw/news/aloc/202612240105.aspx",
+     "source": "cna",
+     "source_name": "中央社",
+     "published": "2026-12-24T12:24:47+08:00",
+     "description": "（中央社記者沈如峰基隆24日電）基隆市議員藍敏煌日前不滿國民黨主席鄭麗文未辭職擔責，退出國民黨。藍敏煌今天再指出，這次國民黨基隆市議會正副議長人選早已事先內定，也是促使他決定退黨的原因之一，也宣布將以無黨籍身分投入議長選舉。",
+     "author": "沈如峰",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": "沈如峰",
+       "source": "description"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/rsscna/local"
+     }
+    },
+    {
+     "title": "才剛退出國民黨…6連霸議員拋震撼彈　宣布「參選議長」：若當選秉持中立原則",
+     "link": "https://www.mirrormedia.mg/story/20261224edi017",
      "source": "mirror",
      "source_name": "鏡週刊",
-     "published": "2026-12-23T13:24:00+08:00",
+     "published": "2026-12-24T11:24:00+08:00",
      "description": "",
      "metadata": {
       "schema_version": 1,
@@ -6415,99 +6859,12 @@
      }
     },
     {
-     "title": "iPhone還停在iOS 26小心了！蘋果疑停止安全更新　連iOS 18都有份",
-     "link": "https://3c.ltn.com.tw/news/68767",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-23T12:00:00+08:00",
-     "description": "還不想升級iOS 27的果粉要注意了，蘋果近日釋出最新一波安全性更新，就連停留在iOS 18的舊款iPhone都有份，唯獨跳過iOS 26，引發外界懷疑，蘋果可能已悄悄停止為iOS 26提供安全更新，想獲得最新的資安防護，恐怕得升級至iOS 27…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "Threads、IG、FB跳安全警告?Meta證實非詐騙 iPhone不更新恐遭駭 | 3C車市 | 生活",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53T2dMaHNleTJqbHJybGM3aU9LamFNOGlJb3ViUlZ6b2p3WVZSZzdkOXRPOWdiX2pLa0JpTHM2X3pXdHIyeVJDOTNOdm8?oc=5",
-     "source": "nownews",
-     "source_name": "今日新聞",
-     "published": "2026-12-23T10:54:27+08:00",
-     "description": "Threads、IG、FB跳安全警告?Meta證實非詐騙 iPhone不更新恐遭駭 | 3C車市 | 生活  NOWnews今日新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "快更新！蘋果曝iPhone安全漏洞 證實「恐遭攻擊」",
-     "link": "https://news.ebc.net.tw/news/living/587062",
-     "source": "ebc",
-     "source_name": "東森新聞",
-     "published": "2026-12-23T08:40:25.160853+08:00",
-     "description": "蘋果警告iPhone安全漏洞恐遭駭客利用，已釋出iOS 27.3.1更新修補3項漏洞，呼籲用戶儘速更新，降低資安風險。",
-     "category": "living",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "scraper",
-      "category": "living",
-      "feed_url": "https://news.ebc.net.tw/realtime"
-     }
-    },
-    {
-     "title": "快更新！蘋果曝iPhone安全漏洞 證實「恐遭攻擊」",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Eb09VOUYwQWxXNmdsTDVxaEdWbnNzb3hMSktoZzd3eFpibU9WcS0yVkJwV0ppcHBqX2xBWDdiZGtTUEt0Q0w4VFRPT1NvMEpWemVlSQ?oc=5",
-     "source": "ebc",
-     "source_name": "東森新聞",
-     "published": "2026-12-23T08:16:00+08:00",
-     "description": "快更新！蘋果曝iPhone安全漏洞 證實「恐遭攻擊」  東森新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:news.ebc.net.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "蘋果突襲上線iOS 27.3.1更新！緊急修補3漏洞 官方證實疑遭駭客利用",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JdkpSVlJlZVFDT1VlYkxrRlpOLXRVb2w1dl9FMFR6QlFlZUVHQm9sVVBDSFo1VUYtS0t1YUx1X1o2WU1KekFuRmFhbzhtZw?oc=5",
-     "source": "tvbs",
-     "source_name": "TVBS",
-     "published": "2026-12-22T19:40:00+08:00",
-     "description": "蘋果突襲上線iOS 27.3.1更新！緊急修補3漏洞 官方證實疑遭駭客利用  TVBS新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "快升級！蘋果緊急釋出 iOS 27.3.1 更新　iPhone 漏洞已遭利用",
-     "link": "https://www.ettoday.net/news/20261222/3293097.htm",
+     "title": "基隆6連霸議員藍敏煌退國民黨後再出招！宣布無黨籍角逐議長",
+     "link": "https://www.ettoday.net/news/20261224/3293983.htm",
      "source": "ettoday",
      "source_name": "ETtoday",
-     "published": "2026-12-22T17:43:00+08:00",
-     "description": "蘋果今日緊急釋出 iOS 27.3.1 版本，雖然僅標註是「安全性修復」，但已經有漏洞遭到利用，建議民眾盡快升級，以確保設備安全。 《詳全文...》",
+     "published": "2026-12-24T10:27:00+08:00",
+     "description": "基隆六連霸議員藍敏煌、蔡旺璉於21日相繼宣布退黨，引發地方政壇議論，沉寂3天後，今天（24日）藍敏煌突然臉書發聲明表示，除了政治理念與國民黨現階段發展方向有所分歧外，本屆正副議長人選的決策過程，也是促使他決定退黨的原因之一，因此明天（25日）將以無黨籍身分投入議長選舉。 《詳全文...》",
      "metadata": {
       "schema_version": 1,
       "author": {
@@ -6519,29 +6876,29 @@
      }
     },
     {
-     "title": "iOS 27.3.1 關鍵字",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKVG1sc2pfQThJZko5MzJSbkZOd3ZSN3pFdjBwbklzdW9JdnByeDZJM25rMnFsOFRZa2RycDBXUE4yTDloUHhPdUhIUmRWdGIzd3RneA?oc=5",
-     "source": "nownews",
-     "source_name": "今日新聞",
-     "published": "2026-12-22T15:37:54+08:00",
-     "description": "iOS 27.3.1 關鍵字  NOWnews今日新聞",
+     "title": "參選基隆市議長 藍敏煌坦言：國民黨人選早內定是退黨原因之一",
+     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5682243",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-24T10:00:46+08:00",
+     "description": "國民黨資深基隆市議員藍敏煌、蔡旺璉接連退黨，藍敏煌今天在臉書發表聲明，除了政治理念與國民黨現階段發展方向有所分歧之外，這次正副議長人選的決策過程，早已事先內定人選，促使他決定退...…",
      "metadata": {
       "schema_version": 1,
       "author": {
        "name": null,
        "source": "unknown"
       },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
      }
     },
     {
-     "title": "iOS 27.3.1 關鍵字",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0bHZiNk44UkgxSXFvdG1jRFpTdUg2VUlGM0xkdU9QaTR0VGYyUUlyVGRmNC1ObldyclJGZDNGVk5qTi1BeGpnTlRvY09RaThDVGc?oc=5",
-     "source": "nownews",
-     "source_name": "今日新聞",
-     "published": "2026-12-22T14:47:00+08:00",
-     "description": "iOS 27.3.1 關鍵字  NOWnews今日新聞",
+     "title": "退黨後宣布搶議長！ 基隆藍敏煌指藍營人選早內定",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTSXBPekZMOWkxQ2VkLW9vb1Ryc2YydmZMNDhjVnc2QUVMal9paXdHSUVtcEk4YUI2bjk4Nk1SV1hYZUtkT19GeDlhM3l2SzNRZV9Z?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-24T09:56:00+08:00",
+     "description": "退黨後宣布搶議長！ 基隆藍敏煌指藍營人選早內定  TVBS新聞",
      "metadata": {
       "schema_version": 1,
       "author": {
@@ -6549,7 +6906,7 @@
        "source": "unknown"
       },
       "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:nownews.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
     }
    ]
@@ -6745,7 +7102,7 @@
    "first_seen": "2026-12-22T17:40:00+08:00",
    "last_updated": "2026-12-24T00:24:26.602766+08:00",
    "tags": [
-    "正副議長人選",
+    "綠營正副議長",
     "張勝富搭檔角",
     "康裕成"
    ],
@@ -7375,7 +7732,7 @@
    "tags": [
     "奧美",
     "經濟部",
-    "行銷"
+    "得標"
    ],
    "claims": [
     {
@@ -7395,12 +7752,12 @@
    ],
    "articles": [
     {
-     "title": "獵巫惹議…奧美廣告 10年獲經部2.64億元",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2Rmc4clVLaGFydWhCbExzbWlBb0pDMjdvZXNqQndfMFNPVDdBSHFsWkllYi1YVkI2SzFUV3BLSDVxLWQ2UGMzTlZfSnpzeDJ30gFWQVVfeXFMTlZSS2Y4MEgtYXNyVlhSaXBjMU1BU3N0SkFad0xQZkR0WkpFLVJPa0RXT2ktbWJvblJCVXUyc2RZN0pNbG5laUhXRzJZLUJCZVF4dzVDSUE?oc=5",
+     "title": "奧美廣告 10年獲經部2.64億元",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1na3A2VWd4eXk3ODJyYXJ4MUNkSkJvWl81MjJjeTFHaDJlcGlqR2pfeS1xX0RzQmZpaEdneXliWU9jOTcycDdZRnFTdEtmU0hB0gFWQVVfeXFMT3N6aklueEk3NkNfdEN6bUQ5MUVqbEFYNXBQMGIzcHFWLWx2VEVnUFJOR3dka294UHhSdHF5bTNraTkzWjE4c3BuMnBocUc5SFhaZ3RkQ3c?oc=5",
      "source": "udn",
      "source_name": "聯合新聞網",
      "published": "2026-12-23T00:05:00+08:00",
-     "description": "獵巫惹議…奧美廣告 10年獲經部2.64億元  UDN",
+     "description": "奧美廣告 10年獲經部2.64億元  UDN",
      "metadata": {
       "schema_version": 1,
       "author": {
@@ -7412,12 +7769,12 @@
      }
     },
     {
-     "title": "奧美廣告 10年獲經部2.64億元",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1na3A2VWd4eXk3ODJyYXJ4MUNkSkJvWl81MjJjeTFHaDJlcGlqR2pfeS1xX0RzQmZpaEdneXliWU9jOTcycDdZRnFTdEtmU0hB0gFWQVVfeXFMT3N6aklueEk3NkNfdEN6bUQ5MUVqbEFYNXBQMGIzcHFWLWx2VEVnUFJOR3dka294UHhSdHF5bTNraTkzWjE4c3BuMnBocUc5SFhaZ3RkQ3c?oc=5",
+     "title": "獵巫惹議…奧美廣告 10年獲經部2.64億元",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2Rmc4clVLaGFydWhCbExzbWlBb0pDMjdvZXNqQndfMFNPVDdBSHFsWkllYi1YVkI2SzFUV3BLSDVxLWQ2UGMzTlZfSnpzeDJ30gFWQVVfeXFMTlZSS2Y4MEgtYXNyVlhSaXBjMU1BU3N0SkFad0xQZkR0WkpFLVJPa0RXT2ktbWJvblJCVXUyc2RZN0pNbG5laUhXRzJZLUJCZVF4dzVDSUE?oc=5",
      "source": "udn",
      "source_name": "聯合新聞網",
      "published": "2026-12-23T00:05:00+08:00",
-     "description": "奧美廣告 10年獲經部2.64億元  UDN",
+     "description": "獵巫惹議…奧美廣告 10年獲經部2.64億元  UDN",
      "metadata": {
       "schema_version": 1,
       "author": {
@@ -7692,6 +8049,109 @@
    ]
   },
   {
+   "id": "8308b878f58c",
+   "title": "「將戰場帶往未來」　Netflix《3體》第2季預告來襲",
+   "outlet_count": 5,
+   "outlets": [
+    "ltn",
+    "mirror",
+    "setn",
+    "storm",
+    "udn"
+   ],
+   "article_count": 5,
+   "first_seen": "2026-12-24T11:23:00+08:00",
+   "last_updated": "2026-12-25T08:25:55+08:00",
+   "tags": [],
+   "articles": [
+    {
+     "title": "《新聊齋》穩居Disney+前三！神像突睜眼...「剖腹換心」詭譎畫面網嚇壞",
+     "link": "https://ent.ltn.com.tw/news/breakingnews/5683246",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-25T08:25:55+08:00",
+     "description": "Disney+古裝奇幻劇《新聊齋》，改編自蒲松齡經典文學名著《聊齋志異》，近日上線穩居Disney+收視排行前三、同時於騰訊熱度突破26000，展現東方志怪經典歷久不衰的魅力。...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "電信三雄強化與 Disney+ 合作",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2dHQ5SWk1VFZjbHNpY3BqZ1JsTnlLaDdsMGRhdGJ2NWlFMEFMTHNMcFhIRlB3RC0zVHBLS1dLTHl1NWVBMjkxTkZLcXdhMEJrR2NXNkVxcVE4d9IBX0FVX3lxTFBvcFdWMzNOMk90bjN0bDgwNHlHWWZjQ3BRMFJ3U2VyN2dNQXFTbUJRYUxieDVKbF9yVEFYVlRnVnFYMWh0ZEVWMHZJWl9abkVsdnRzbGVaNmF5bFZ5Z0lV?oc=5",
+     "source": "udn",
+     "source_name": "聯合新聞網",
+     "published": "2026-12-24T23:15:50+08:00",
+     "description": "電信三雄強化與 Disney+ 合作  經濟日報",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "Disney+＋Netflix雙享標準組相關報導",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xT19nX2RiNXRDdGlIYUhhZGlTbFY5UjZET0xmN2ZQSXNLTlNhV1NDY1ZkbEd1c184b2hJTHZwTWdrUnBibUdpTQ?oc=5",
+     "source": "setn",
+     "source_name": "三立新聞網",
+     "published": "2026-12-24T19:34:26+08:00",
+     "description": "Disney+＋Netflix雙享標準組相關報導  三立新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "Netflix「1神劇」等近3年終於回歸！1月必看3部大作， 完整片單一次看",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCQ0ltTWlnYkhORWw3NjFrNkJCSUVpS29oZGlzUjV5TFlwdGJ4bWF6SldvV2IwbkdKMXh3OG1JX3dQSGJ4YU1xYmU1bTF0Mm93?oc=5",
+     "source": "storm",
+     "source_name": "風傳媒",
+     "published": "2026-12-24T13:25:00+08:00",
+     "description": "Netflix「1神劇」等近3年終於回歸！1月必看3部大作， 完整片單一次看  風傳媒",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:storm.mg%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "「將戰場帶往未來」　Netflix《3體》第2季預告來襲",
+     "link": "https://www.mirrormedia.mg/story/20261224-191ent-112310",
+     "source": "mirror",
+     "source_name": "鏡週刊",
+     "published": "2026-12-24T11:23:00+08:00",
+     "description": "",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
+     }
+    }
+   ]
+  },
+  {
    "id": "563d7555efc4",
    "title": "三軍聯合火力實彈測考 M1A2T首度參與聯勇操演",
    "outlet_count": 5,
@@ -7712,23 +8172,6 @@
    ],
    "articles": [
     {
-     "title": "地表最強戰車M1A2T首度參與聯勇測考 賴總統視導勉國軍強化聯合作戰",
-     "link": "https://news.ltn.com.tw/news/politics/paper/1783562",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-25T05:30:00+08:00",
-     "description": "〔記者黃靖媗、蔡宗憲／屏東報導〕我國向美國採購一〇八輛、號稱「地表最強戰車」的M1A2T戰車，首度在屏東恆春三軍聯合作戰訓練基地接受「聯勇操演」實彈測考。總統賴清德昨視導操演並表示，面對區域安全情勢與敵情威脅，國軍必須以實戰要求持續精進。這也是賴清德上任以來，首度親赴屏東公開視導「聯勇操演」。\nM…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
      "title": "首度參與聯勇操演 M1A2T戰車 118砲彈全命中",
      "link": "https://news.ltn.com.tw/news/politics/paper/1783524",
      "source": "ltn",
@@ -7741,6 +8184,23 @@
       "author": {
        "name": "黃靖媗",
        "source": "description"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "地表最強戰車M1A2T首度參與聯勇測考 賴總統視導勉國軍強化聯合作戰",
+     "link": "https://news.ltn.com.tw/news/politics/paper/1783562",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-25T05:30:00+08:00",
+     "description": "〔記者黃靖媗、蔡宗憲／屏東報導〕我國向美國採購一〇八輛、號稱「地表最強戰車」的M1A2T戰車，首度在屏東恆春三軍聯合作戰訓練基地接受「聯勇操演」實彈測考。總統賴清德昨視導操演並表示，面對區域安全情勢與敵情威脅，國軍必須以實戰要求持續精進。這也是賴清德上任以來，首度親赴屏東公開視導「聯勇操演」。\nM…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
       },
       "acquisition": "rss",
       "feed_url": "https://news.ltn.com.tw/rss/all.xml"
@@ -8831,6 +9291,164 @@
    ]
   },
   {
+   "id": "b8a8b39cf196",
+   "title": "王鴻薇指林飛帆喬貸款遭訴誹謗獲判無罪　林飛帆：一定上訴",
+   "outlet_count": 4,
+   "outlets": [
+    "cna",
+    "ettoday",
+    "ltn",
+    "setn"
+   ],
+   "article_count": 8,
+   "first_seen": "2026-12-24T14:21:00+08:00",
+   "last_updated": "2026-12-25T07:32:32+08:00",
+   "tags": [
+    "獲判無罪",
+    "林飛帆",
+    "王鴻薇"
+   ],
+   "articles": [
+    {
+     "title": "她搭高鐵2度被摸手背怒告性騷！男獲判無罪理由曝",
+     "link": "https://news.ltn.com.tw/news/society/breakingnews/5683291",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-25T07:32:32+08:00",
+     "description": "男子阿凱（化名）去年5月搭乘高鐵行經苗栗站時，與女子小奈（化名）鄰座，小奈指控阿凱伸手抓住其左手背，被拍開後又再度觸碰，檢方依違反性騷擾防治法起訴。苗栗地院法官審理後認為，案發...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "王鴻薇誹謗案獲判無罪　林飛帆指未經合理查證",
+     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5683166",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-24T21:06:03+08:00",
+     "description": "國民黨立委王鴻薇於民國112年底指控公股行庫替前民進黨副秘書長林飛帆喬貸款，遭林飛帆提起誹謗自訴，台北地方法院今天判王鴻薇無罪。現任國安會副秘書長林飛帆表示，法院調閱八大公股行庫徵信紀錄，證...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "王鴻薇誹謗案獲判無罪　林飛帆指未經合理查證",
+     "link": "https://www.cna.com.tw/news/aipl/202612240346.aspx",
+     "source": "cna",
+     "source_name": "中央社",
+     "published": "2026-12-24T20:56:28+08:00",
+     "description": "（中央社記者葉素萍台北24日電）國民黨立委王鴻薇於民國112年底指控公股行庫替前民進黨副秘書長林飛帆喬貸款，遭林飛帆提起誹謗自訴，台北地方法院今天判王鴻薇無罪。現任國安會副秘書長林飛帆表示，法院調閱八大公股行庫徵信紀錄，證明他未曾貸款，王鴻薇並未進行合理查證，他絕對會上訴。",
+     "author": "葉素萍",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": "葉素萍",
+       "source": "description"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/rsscna/politics"
+     }
+    },
+    {
+     "title": "指卓榮泰幫林飛帆「喬貸款」挨告  王鴻薇獲判無罪理由曝光",
+     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5682792",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-24T16:12:04+08:00",
+     "description": "國民黨籍立委王鴻薇2023年底召開記者會，公布錄音檔，指控時任民進黨總統候選人賴清德競選總部督導、現任行政院長卓榮泰，找公股行庫替原擬參選立委的林飛帆「喬貸款」，遭林飛帆提起誹...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "王鴻薇指林飛帆喬貸款遭訴誹謗獲判無罪　林飛帆：一定上訴",
+     "link": "https://news.ltn.com.tw/news/society/breakingnews/5682817",
+     "source": "ltn",
+     "source_name": "自由時報",
+     "published": "2026-12-24T16:12:03+08:00",
+     "description": "國民黨立委王鴻薇於民國112年底指控公股行庫替前民進黨副秘書長林飛帆喬貸款，林飛帆向台北地方法院提起誹謗自訴；北院今天判處王鴻薇無罪，林飛帆表示一定上訴。\n\n王鴻薇於民國112年12月28日...…",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+     }
+    },
+    {
+     "title": "王鴻薇指林飛帆喬貸款遭訴誹謗獲判無罪　林飛帆：一定上訴",
+     "link": "https://www.cna.com.tw/news/asoc/202612240210.aspx",
+     "source": "cna",
+     "source_name": "中央社",
+     "published": "2026-12-24T16:05:34+08:00",
+     "description": "（中央社記者林長順、葉素萍台北24日電）國民黨立委王鴻薇於民國112年底指控公股行庫替前民進黨副秘書長林飛帆喬貸款，林飛帆向台北地方法院提起誹謗自訴；北院今天判處王鴻薇無罪，林飛帆表示一定上訴。",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/rsscna/social"
+     }
+    },
+    {
+     "title": "爆林飛帆「喬貸款」挨告誹謗　王鴻薇一審獲判無罪",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAyZXhNeGVKdlQ2TGthMGtoWnA4bUdoZ3ZLMnFvc0czTFhlQl9OWDFnYWNNaUFFYkZNOVY0Ym5pWjZCX0wzb3VkdNIBTEFVX3lxTE1UWkxUOHpzbnhmZ0pEYVVuNnlmQzVDby1GTDRTSHpiNXdFTndIVGIxVWRQdzFZd3BkSklJM0JZSFJ1NHhpR1d2VG8zSEc?oc=5",
+     "source": "setn",
+     "source_name": "三立新聞網",
+     "published": "2026-12-24T14:30:00+08:00",
+     "description": "爆林飛帆「喬貸款」挨告誹謗　王鴻薇一審獲判無罪  三立新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "遭爆「喬貸款」！林飛帆怒告王鴻薇加重誹謗　北院一審判無罪",
+     "link": "https://www.ettoday.net/news/20261224/3294192.htm",
+     "source": "ettoday",
+     "source_name": "ETtoday",
+     "published": "2026-12-24T14:21:00+08:00",
+     "description": "國家安全會議副秘書長林飛帆原獲民進黨徵召參選2024年立委，後因故退選，他不滿國民黨立委王鴻薇說他找行政院長卓榮泰向公股行庫「喬貸款」，提自訴告王鴻薇涉嫌加重誹謗，王鴻薇不認罪，反譏林飛帆無理取鬧濫訴，台北地院審結，今（24日）判決王鴻薇無罪，可上訴。 《詳全文...》",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "rss",
+      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
+     }
+    }
+   ]
+  },
+  {
    "id": "368c121e8eb0",
    "title": "期交所蟬聯「運動推手獎」雙項肯定 實踐「信任金融、共好社會」理念",
    "outlet_count": 4,
@@ -8984,12 +9602,12 @@
      }
     },
     {
-     "title": "長榮航空再度蟬聯「運動推手獎」《金質獎》和《長期贊助獎》 潘政琮、鄭怡靜等六位體壇好手齊聚見證榮耀",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTTVN3ZjNhSm40allkMnNFMklaM1dBaUx2ck5PRUZoX3hSQXU3YUU2eTlKQlJ4T21Sb19CdGZQQlpabnhUZDhjVnRmTTNsUGtvaFkxRVMzdkpqM0YxNERNamhZM1Rod1dxcXc?oc=5",
+     "title": "深耕體育不間斷全球人壽第12度獲頒運動推手獎- 其他",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12LS1GTHhrbWtoNW52UEFmYzc5c0FfbGlqdTNTQllTYmFPd3I2LS1DcFVlbUV6dVVpMzJ3eVNocTVLN1VQc1BnOERRcVNuSkU0b3lhU0s1Y1lJci1nbXlYZ1hWaEZMa3NKQ3c?oc=5",
      "source": "chinatimes",
      "source_name": "中時新聞網",
      "published": "2026-12-24T19:33:05+08:00",
-     "description": "長榮航空再度蟬聯「運動推手獎」《金質獎》和《長期贊助獎》 潘政琮、鄭怡靜等六位體壇好手齊聚見證榮耀  旺得富理財網",
+     "description": "深耕體育不間斷全球人壽第12度獲頒運動推手獎- 其他  旺得富理財網",
      "metadata": {
       "schema_version": 1,
       "author": {
@@ -9001,12 +9619,12 @@
      }
     },
     {
-     "title": "深耕體育不間斷全球人壽第12度獲頒運動推手獎- 其他",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12LS1GTHhrbWtoNW52UEFmYzc5c0FfbGlqdTNTQllTYmFPd3I2LS1DcFVlbUV6dVVpMzJ3eVNocTVLN1VQc1BnOERRcVNuSkU0b3lhU0s1Y1lJci1nbXlYZ1hWaEZMa3NKQ3c?oc=5",
+     "title": "長榮航空再度蟬聯「運動推手獎」《金質獎》和《長期贊助獎》 潘政琮、鄭怡靜等六位體壇好手齊聚見證榮耀",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTTVN3ZjNhSm40allkMnNFMklaM1dBaUx2ck5PRUZoX3hSQXU3YUU2eTlKQlJ4T21Sb19CdGZQQlpabnhUZDhjVnRmTTNsUGtvaFkxRVMzdkpqM0YxNERNamhZM1Rod1dxcXc?oc=5",
      "source": "chinatimes",
      "source_name": "中時新聞網",
      "published": "2026-12-24T19:33:05+08:00",
-     "description": "深耕體育不間斷全球人壽第12度獲頒運動推手獎- 其他  旺得富理財網",
+     "description": "長榮航空再度蟬聯「運動推手獎」《金質獎》和《長期贊助獎》 潘政琮、鄭怡靜等六位體壇好手齊聚見證榮耀  旺得富理財網",
      "metadata": {
       "schema_version": 1,
       "author": {
@@ -9033,7 +9651,7 @@
    "first_seen": "2026-12-24T13:12:30+08:00",
    "last_updated": "2026-12-25T05:30:00+08:00",
    "tags": [
-    "台灣東部海域",
+    "東部海域執法",
     "航港局",
     "中國"
    ],
@@ -9270,495 +9888,6 @@
    ]
   },
   {
-   "id": "ad5908eb0c31",
-   "title": "新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
-   "outlet_count": 4,
-   "outlets": [
-    "cna",
-    "ltn",
-    "tvbs",
-    "udn"
-   ],
-   "article_count": 5,
-   "first_seen": "2026-12-23T22:21:00+08:00",
-   "last_updated": "2026-12-25T03:45:07+08:00",
-   "tags": [
-    "駭客入侵",
-    "所電子病歷疑",
-    "追查外洩來源"
-   ],
-   "claims": [
-    {
-     "type": "金額",
-     "agree": true,
-     "outlet_count": 2,
-     "values": [
-      {
-       "value": "100萬元",
-       "outlets": [
-        "中央社",
-        "自由時報"
-       ]
-      }
-     ]
-    }
-   ],
-   "articles": [
-    {
-     "title": "新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
-     "link": "https://news.ltn.com.tw/news/world/breakingnews/5683274",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-25T03:45:07+08:00",
-     "description": "新加坡公立醫療集團NHG Health與國家醫療科技機構Synapxe發布聯合新聞稿表示，NHG Health疑似遭到利用AI工具發動的網路攻擊，可能導致超過100萬居民的個人資料外洩。\n\n...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
-     "link": "https://www.cna.com.tw/news/aopl/202612250007.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-25T03:38:41+08:00",
-     "description": "（中央社新加坡24日綜合外電報導）新加坡公立醫療集團NHG Health與國家醫療科技機構Synapxe發布聯合新聞稿表示，NHG Health疑似遭到利用AI工具發動的網路攻擊，可能導致超過100萬居民的個人資料外洩。",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/intworld"
-     }
-    },
-    {
-     "title": "診所電子病歷疑遭駭客入侵 衛福部將與資安署比對資料追查外洩來源",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE95b083OWNPSWVZb2lyOW9DNGZSSXlPQ0tvekRFN2VHMXd3WG9zTURicDlvLWx6MEloMEYtZFZzcWE3Tk9CVllyc1BvQ1pySGFB0gFWQVVfeXFMUEVNVzNHemc1VEJ3TXFMTDVCTDdiVFRiQWZnbmctNEVqRi1OeDRucEhpQW9yLThzaFd6aDd4YWN3ZzE2YUhQUHlIc1Y3dHIwZWxMekdORnc?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-24T21:33:53+08:00",
-     "description": "診所電子病歷疑遭駭客入侵 衛福部將與資安署比對資料追查外洩來源  UDN",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "大量個資恐外流！台灣診所電子病歷疑遭駭客入侵 衛福部將追查外洩來源",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CV3h2SjZ4QkJtMVdTS0VGT0M4NWgwbzMxMTZGM2VVVXplb0dhUDNHbHNYQ1dlYnJMOWpLakRPVm1TMHhCdXRHcHBWblQ4TTMt0gFWQVVfeXFMTkdRQ3dmV0ZaVlVycDIzVHI1SWt6eml6WlBPOWFfdm85b3JpTGRkOXhxTW9nRkI0c2Npd2lPeGNHM21JRVVGaHc1MzlqeWpnU0dVRUhHT0E?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-24T21:33:53+08:00",
-     "description": "大量個資恐外流！台灣診所電子病歷疑遭駭客入侵 衛福部將追查外洩來源  UDN",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "勞力士遭駭客入侵！韓國、香港客戶個資外洩 恐影響逾15萬人",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SRmlBckQ1MjV2T1ZyV2tKT015Y1Q3ODM4aWVnZXRuZDdrZjdRZUV3LXplNm5vbVdqRUQwR25sc1ZKZEZTYkI5NU9BZHJ0MjQ?oc=5",
-     "source": "tvbs",
-     "source_name": "TVBS",
-     "published": "2026-12-23T22:21:00+08:00",
-     "description": "勞力士遭駭客入侵！韓國、香港客戶個資外洩 恐影響逾15萬人  TVBS新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    }
-   ]
-  },
-  {
-   "id": "8cb3c539f4eb",
-   "title": "鄭麗文與國民黨團互動受矚　王金平籲溝通團結",
-   "outlet_count": 4,
-   "outlets": [
-    "cna",
-    "ettoday",
-    "ltn",
-    "mirror"
-   ],
-   "article_count": 7,
-   "first_seen": "2026-12-22T06:29:59+08:00",
-   "last_updated": "2026-12-25T00:03:36+08:00",
-   "tags": [
-    "國民黨",
-    "鄭麗文",
-    "王金平籲"
-   ],
-   "articles": [
-    {
-     "title": "鄭麗文：國民黨要重返執政 絕不是變成第二個民進黨",
-     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5683245",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-25T00:03:36+08:00",
-     "description": "國民黨主席鄭麗文說，有70位朋友成為國民黨「終身黨員」，國民黨不會辜負大家的一片心意，相信大家參加國民黨，不是希望國民黨成為一個為了奪權而不擇手段、沒有底線、喪失良知，甚至犧牲...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "黃國昌狂嗆鄭麗文「不鳥我」　國民黨：黨內事多少聯繫請見諒",
-     "link": "https://www.ettoday.net/news/20261223/3293665.htm",
-     "source": "ettoday",
-     "source_name": "ETtoday",
-     "published": "2026-12-23T15:57:00+08:00",
-     "description": "國民黨在九合一選舉丟掉6個執政縣市，除了黨內出現逼宮黨主席鄭麗文聲浪，民眾黨主席黃國昌這一個月來也狂向鄭麗文開炮，自稱完全沒有想打電話給鄭麗文，打給鄭麗文要做什麼？「擺明就沒有要鳥我嘛！我還熱臉貼冷屁股？」今（23日）再度抱怨國民黨中央，「只有派發言人出來嗆我少說兩句！」國民黨文傳會主委陳以信對此回應，國民黨內部有很多議題正在進行，這時間點聯繫上比較少一點，請民眾黨見諒。 《詳全文...》",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
-     }
-    },
-    {
-     "title": "鄭麗文與國民黨團互動受矚　王金平籲溝通團結",
-     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5680167",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-22T14:17:58+08:00",
-     "description": "國民黨立法院黨團決議應於明年3月中旬前提出總統參選人，外界關注黨團與黨主席鄭麗文互動。前立法院長王金平今天表示，雙方應為對方及國民黨著想，利用機會溝通，共同團結。\n\n國民黨立法院黨團16日發...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "鄭麗文、國民黨團大內鬥！ 王金平籲：多溝通為對方設想",
-     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5680112",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-22T12:07:28+08:00",
-     "description": "國史館今日舉辦《淬鍊：游錫堃訪談錄》新書發表會，現場聚集立法院前院長游錫堃、前總統陳水扁、立法院前院長王金平、現任立法院長韓國瑜等四大重磅政治人物。王金平在會前受訪時，頻頻被問...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "鄭麗文與國民黨團互動受矚　王金平籲溝通團結",
-     "link": "https://www.cna.com.tw/news/aipl/202612220069.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-22T11:26:06+08:00",
-     "description": "（中央社記者謝怡璇台北22日電）國民黨立法院黨團決議應於明年3月中旬前提出總統參選人，外界關注黨團與黨主席鄭麗文互動。前立法院長王金平今天表示，雙方應為對方及國民黨著想，利用機會溝通，共同團結。",
-     "author": "謝怡璇",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": "謝怡璇",
-       "source": "description"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/politics"
-     }
-    },
-    {
-     "title": "自由開講》國民黨缺錢 鄭麗文押房救不了黨中央的帳",
-     "link": "https://talk.ltn.com.tw/article/breakingnews/5677396",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-22T10:00:00+08:00",
-     "description": "國民黨主席鄭麗文傳出擬抵押自宅，貸款2500萬元支付黨工薪水。九合一選舉才落幕，百年大黨竟連員工薪資都要靠主席私人房產周轉。這筆貸款尚在申辦階段，卻已把國民黨中央的財務失序攤在陽光下：選...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "鏡觀／國民黨最怕鄭麗文垂死掙扎",
-     "link": "https://www.mirrormedia.mg/story/20261221inf003",
-     "source": "mirror",
-     "source_name": "鏡週刊",
-     "published": "2026-12-22T06:29:59+08:00",
-     "description": "",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
-     }
-    }
-   ]
-  },
-  {
-   "id": "8308b878f58c",
-   "title": "「將戰場帶往未來」　Netflix《3體》第2季預告來襲",
-   "outlet_count": 4,
-   "outlets": [
-    "mirror",
-    "setn",
-    "storm",
-    "udn"
-   ],
-   "article_count": 4,
-   "first_seen": "2026-12-24T11:23:00+08:00",
-   "last_updated": "2026-12-24T23:15:50+08:00",
-   "tags": [],
-   "articles": [
-    {
-     "title": "電信三雄強化與 Disney+ 合作",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2dHQ5SWk1VFZjbHNpY3BqZ1JsTnlLaDdsMGRhdGJ2NWlFMEFMTHNMcFhIRlB3RC0zVHBLS1dLTHl1NWVBMjkxTkZLcXdhMEJrR2NXNkVxcVE4d9IBX0FVX3lxTFBvcFdWMzNOMk90bjN0bDgwNHlHWWZjQ3BRMFJ3U2VyN2dNQXFTbUJRYUxieDVKbF9yVEFYVlRnVnFYMWh0ZEVWMHZJWl9abkVsdnRzbGVaNmF5bFZ5Z0lV?oc=5",
-     "source": "udn",
-     "source_name": "聯合新聞網",
-     "published": "2026-12-24T23:15:50+08:00",
-     "description": "電信三雄強化與 Disney+ 合作  經濟日報",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "Disney+＋Netflix雙享標準組相關報導",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xT19nX2RiNXRDdGlIYUhhZGlTbFY5UjZET0xmN2ZQSXNLTlNhV1NDY1ZkbEd1c184b2hJTHZwTWdrUnBibUdpTQ?oc=5",
-     "source": "setn",
-     "source_name": "三立新聞網",
-     "published": "2026-12-24T19:34:26+08:00",
-     "description": "Disney+＋Netflix雙享標準組相關報導  三立新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "Netflix「1神劇」等近3年終於回歸！1月必看3部大作， 完整片單一次看",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCQ0ltTWlnYkhORWw3NjFrNkJCSUVpS29oZGlzUjV5TFlwdGJ4bWF6SldvV2IwbkdKMXh3OG1JX3dQSGJ4YU1xYmU1bTF0Mm93?oc=5",
-     "source": "storm",
-     "source_name": "風傳媒",
-     "published": "2026-12-24T13:25:00+08:00",
-     "description": "Netflix「1神劇」等近3年終於回歸！1月必看3部大作， 完整片單一次看  風傳媒",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:storm.mg%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "「將戰場帶往未來」　Netflix《3體》第2季預告來襲",
-     "link": "https://www.mirrormedia.mg/story/20261224-191ent-112310",
-     "source": "mirror",
-     "source_name": "鏡週刊",
-     "published": "2026-12-24T11:23:00+08:00",
-     "description": "",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
-     }
-    }
-   ]
-  },
-  {
-   "id": "b8a8b39cf196",
-   "title": "王鴻薇指林飛帆喬貸款遭訴誹謗獲判無罪　林飛帆：一定上訴",
-   "outlet_count": 4,
-   "outlets": [
-    "cna",
-    "ettoday",
-    "ltn",
-    "setn"
-   ],
-   "article_count": 7,
-   "first_seen": "2026-12-24T14:21:00+08:00",
-   "last_updated": "2026-12-24T21:06:03+08:00",
-   "tags": [
-    "獲判無罪",
-    "林飛帆",
-    "王鴻薇"
-   ],
-   "articles": [
-    {
-     "title": "王鴻薇誹謗案獲判無罪　林飛帆指未經合理查證",
-     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5683166",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-24T21:06:03+08:00",
-     "description": "國民黨立委王鴻薇於民國112年底指控公股行庫替前民進黨副秘書長林飛帆喬貸款，遭林飛帆提起誹謗自訴，台北地方法院今天判王鴻薇無罪。現任國安會副秘書長林飛帆表示，法院調閱八大公股行庫徵信紀錄，證...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "王鴻薇誹謗案獲判無罪　林飛帆指未經合理查證",
-     "link": "https://www.cna.com.tw/news/aipl/202612240346.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-24T20:56:28+08:00",
-     "description": "（中央社記者葉素萍台北24日電）國民黨立委王鴻薇於民國112年底指控公股行庫替前民進黨副秘書長林飛帆喬貸款，遭林飛帆提起誹謗自訴，台北地方法院今天判王鴻薇無罪。現任國安會副秘書長林飛帆表示，法院調閱八大公股行庫徵信紀錄，證明他未曾貸款，王鴻薇並未進行合理查證，他絕對會上訴。",
-     "author": "葉素萍",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": "葉素萍",
-       "source": "description"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/politics"
-     }
-    },
-    {
-     "title": "指卓榮泰幫林飛帆「喬貸款」挨告  王鴻薇獲判無罪理由曝光",
-     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5682792",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-24T16:12:04+08:00",
-     "description": "國民黨籍立委王鴻薇2023年底召開記者會，公布錄音檔，指控時任民進黨總統候選人賴清德競選總部督導、現任行政院長卓榮泰，找公股行庫替原擬參選立委的林飛帆「喬貸款」，遭林飛帆提起誹...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "王鴻薇指林飛帆喬貸款遭訴誹謗獲判無罪　林飛帆：一定上訴",
-     "link": "https://news.ltn.com.tw/news/society/breakingnews/5682817",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-24T16:12:03+08:00",
-     "description": "國民黨立委王鴻薇於民國112年底指控公股行庫替前民進黨副秘書長林飛帆喬貸款，林飛帆向台北地方法院提起誹謗自訴；北院今天判處王鴻薇無罪，林飛帆表示一定上訴。\n\n王鴻薇於民國112年12月28日...…",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
-     }
-    },
-    {
-     "title": "王鴻薇指林飛帆喬貸款遭訴誹謗獲判無罪　林飛帆：一定上訴",
-     "link": "https://www.cna.com.tw/news/asoc/202612240210.aspx",
-     "source": "cna",
-     "source_name": "中央社",
-     "published": "2026-12-24T16:05:34+08:00",
-     "description": "（中央社記者林長順、葉素萍台北24日電）國民黨立委王鴻薇於民國112年底指控公股行庫替前民進黨副秘書長林飛帆喬貸款，林飛帆向台北地方法院提起誹謗自訴；北院今天判處王鴻薇無罪，林飛帆表示一定上訴。",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/social"
-     }
-    },
-    {
-     "title": "爆林飛帆「喬貸款」挨告誹謗　王鴻薇一審獲判無罪",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAyZXhNeGVKdlQ2TGthMGtoWnA4bUdoZ3ZLMnFvc0czTFhlQl9OWDFnYWNNaUFFYkZNOVY0Ym5pWjZCX0wzb3VkdNIBTEFVX3lxTE1UWkxUOHpzbnhmZ0pEYVVuNnlmQzVDby1GTDRTSHpiNXdFTndIVGIxVWRQdzFZd3BkSklJM0JZSFJ1NHhpR1d2VG8zSEc?oc=5",
-     "source": "setn",
-     "source_name": "三立新聞網",
-     "published": "2026-12-24T14:30:00+08:00",
-     "description": "爆林飛帆「喬貸款」挨告誹謗　王鴻薇一審獲判無罪  三立新聞",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:setn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-     }
-    },
-    {
-     "title": "遭爆「喬貸款」！林飛帆怒告王鴻薇加重誹謗　北院一審判無罪",
-     "link": "https://www.ettoday.net/news/20261224/3294192.htm",
-     "source": "ettoday",
-     "source_name": "ETtoday",
-     "published": "2026-12-24T14:21:00+08:00",
-     "description": "國家安全會議副秘書長林飛帆原獲民進黨徵召參選2024年立委，後因故退選，他不滿國民黨立委王鴻薇說他找行政院長卓榮泰向公股行庫「喬貸款」，提自訴告王鴻薇涉嫌加重誹謗，王鴻薇不認罪，反譏林飛帆無理取鬧濫訴，台北地院審結，今（24日）判決王鴻薇無罪，可上訴。 《詳全文...》",
-     "metadata": {
-      "schema_version": 1,
-      "author": {
-       "name": null,
-       "source": "unknown"
-      },
-      "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/ettoday/realtime"
-     }
-    }
-   ]
-  },
-  {
    "id": "e660ac72f8bb",
    "title": "賴總統邀韓國瑜任特使　明年1月率跨黨派訪團赴馬紹爾",
    "outlet_count": 4,
@@ -9988,9 +10117,9 @@
    "first_seen": "2026-12-23T09:17:00+08:00",
    "last_updated": "2026-12-24T16:51:21+08:00",
    "tags": [
-    "陳炳甫",
+    "副議長",
     "蔣萬安",
-    "副議長"
+    "陳炳甫"
    ],
    "articles": [
     {
@@ -10095,8 +10224,8 @@
    "last_updated": "2026-12-24T14:18:12+08:00",
    "tags": [
     "最大滿月",
-    "天文館架望遠",
-    "平安夜迎年度"
+    "市天文館架望",
+    "遠鏡免費觀月"
    ],
    "articles": [
     {
@@ -10260,31 +10389,49 @@
    ]
   },
   {
-   "id": "b7905323b765",
-   "title": "強烈冷氣團將來襲　台東農改場籲農民做好防寒措施",
-   "outlet_count": 4,
+   "id": "35c414d94ac8",
+   "title": "伯利恆平安夜湧入數千人　戰火陰霾稍退重現耶誕歡樂",
+   "outlet_count": 3,
    "outlets": [
     "cna",
-    "ltn",
-    "mirror",
-    "newtalk"
+    "ebc",
+    "tvbs"
    ],
-   "article_count": 4,
-   "first_seen": "2026-12-22T06:34:00+08:00",
-   "last_updated": "2026-12-24T09:18:09+08:00",
+   "article_count": 7,
+   "first_seen": "2026-12-24T10:34:42+08:00",
+   "last_updated": "2026-12-25T08:40:31.243141+08:00",
    "tags": [
-    "強烈大陸冷氣",
-    "白天回溫舒適",
-    "新竹關西"
+    "原音呈現",
+    "平安夜",
+    "伯利恆"
    ],
    "articles": [
     {
-     "title": "強烈冷氣團將來襲　台東農改場籲農民做好防寒措施",
-     "link": "https://www.cna.com.tw/news/ahel/202612240031.aspx",
+     "title": "耶誕老人送禮！動保喊「讓馴鹿退休」 美軍回應了",
+     "link": "https://news.ebc.net.tw/news/living/587387",
+     "source": "ebc",
+     "source_name": "東森新聞",
+     "published": "2026-12-25T08:40:31.243141+08:00",
+     "description": "美國動保組織PETA近日致信北美防空司令部，以「釋放魯道夫」呼籲聖誕老人改用電動雪橇取代馴鹿，軍方回應稱無法控制既有的傳說故事。",
+     "category": "living",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "scraper",
+      "category": "living",
+      "feed_url": "https://news.ebc.net.tw/realtime"
+     }
+    },
+    {
+     "title": "伯利恆平安夜湧入數千人　戰火陰霾稍退重現耶誕歡樂",
+     "link": "https://www.cna.com.tw/news/aopl/202612250012.aspx",
      "source": "cna",
      "source_name": "中央社",
-     "published": "2026-12-24T09:18:09+08:00",
-     "description": "（中央社記者盧太城台東縣24日電）中央氣象署預估，25日開始降溫，強度直逼寒流等級。台東區農業改良場呼籲農民做好防寒措施，包括水稻育苗場加強保溫，大目釋迦熟果應儘速採收。",
+     "published": "2026-12-25T07:01:55+08:00",
+     "description": "（中央社約旦河西岸伯利恆24日綜合外電報導）數千民眾今天齊聚約旦河西岸伯利恆（Bethlehem）的馬槽廣場（Manger Square）參加平安夜活動，為這座被視為耶穌誕生地的城市增添節慶氣氛。伯利恆在多年戰爭與衝突後，正努力重振觀光與經濟。",
      "metadata": {
       "schema_version": 1,
       "author": {
@@ -10292,16 +10439,16 @@
        "source": "unknown"
       },
       "acquisition": "rss",
-      "feed_url": "https://feeds.feedburner.com/rsscna/local"
+      "feed_url": "https://feeds.feedburner.com/rsscna/intworld"
      }
     },
     {
-     "title": "新竹關西低溫8.6度！今白天回溫舒適、強烈大陸冷氣團來襲聖誕夜明顯降溫",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2RlU0dEN2MVJneE1OcG4ybTN3cWlyb1hCLTJZQ0ItdHF2cmpndTRzUnRWZExKWlBOV1BJOFU0NHZRbFV0cVo2cDZOVUs5YXdGUXdDX0l6ZGw3Uk0?oc=5",
-     "source": "newtalk",
-     "source_name": "新頭殼",
-     "published": "2026-12-22T08:12:21+08:00",
-     "description": "新竹關西低溫8.6度！今白天回溫舒適、強烈大陸冷氣團來襲聖誕夜明顯降溫  Newtalk新聞",
+     "title": "平安夜送暖！宋逸民偕藝人 警署報佳音｜LIVE",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zcFlESUxCYktJNUdwY2dvMm9IQXlOTnVUaENadktjdERHanZxSzdpN25sMC1mSGdONEZCbnlHRmlpTHFBeXRDOVdoZFdzNnU3UzB0Nnhn?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-24T17:13:26+08:00",
+     "description": "平安夜送暖！宋逸民偕藝人 警署報佳音｜LIVE  TVBS新聞",
      "metadata": {
       "schema_version": 1,
       "author": {
@@ -10309,41 +10456,75 @@
        "source": "unknown"
       },
       "acquisition": "gnews",
-      "feed_url": "https://news.google.com/rss/search?q=site:newtalk.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
     },
     {
-     "title": "新竹關西僅8.6度！ 今日白天回溫舒適 強烈大陸冷氣團耶誕來襲",
-     "link": "https://news.ltn.com.tw/news/life/breakingnews/5679859",
-     "source": "ltn",
-     "source_name": "自由時報",
-     "published": "2026-12-22T07:07:50+08:00",
-     "description": "中央氣象署指出，今日（22日）大陸冷氣團減弱，但各地清晨仍偏冷，氣象署針對5縣市發布低溫特報。今晨平地最低溫位於新竹縣關西鎮的「關西工作站」測站，今晨6點13分僅測得8.6度。\n...…",
+     "title": "耶誕老人送禮到哪了 北美防空司令部追蹤｜原音呈現LIVE",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84RDZmNlRYM01FTDRsRU42VS1RbmxnbTEyZ1owVVlxQU13TjlpSmNfT1pBdUlreGg1Zkx6V2RJQXU4NDNSYXlXOG5FTlZia3B3NjhXS0dB?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-24T14:19:33+08:00",
+     "description": "耶誕老人送禮到哪了 北美防空司令部追蹤｜原音呈現LIVE  TVBS新聞",
      "metadata": {
       "schema_version": 1,
       "author": {
        "name": null,
        "source": "unknown"
       },
-      "acquisition": "rss",
-      "feed_url": "https://news.ltn.com.tw/rss/all.xml"
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
     },
     {
-     "title": "今起逐漸回暖！強烈大陸冷氣團即將來襲　專家：週末再創低溫",
-     "link": "https://www.mirrormedia.mg/story/20261222edi001",
-     "source": "mirror",
-     "source_name": "鏡週刊",
-     "published": "2026-12-22T06:34:00+08:00",
-     "description": "",
+     "title": "伯利恆聖誕景觀 馬槽廣場巨型聖誕樹｜原音呈現LIVE",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iSFU1QjFJWV82dDBRYUMtWkJlaDkyeDJRMnhtLTduVzlXMDN2cVJKZXdhdHVrdURmOWlhekdCMFBVcDhBYXJ1NHU0dUI2cTBIWElMNE53?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-24T12:35:22+08:00",
+     "description": "伯利恆聖誕景觀 馬槽廣場巨型聖誕樹｜原音呈現LIVE  TVBS新聞",
      "metadata": {
       "schema_version": 1,
       "author": {
        "name": null,
        "source": "unknown"
       },
-      "acquisition": "rss",
-      "feed_url": "https://www.mirrormedia.mg/rss/rss.xml"
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "伯利恆平安夜迎聖誕 童軍遊行將登場｜原音呈現LIVE",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rblZNejhGZ3Mycy1EV1hqM2FrZGtDYzFqZXhlVnl5dklkbGxkQXppX0ZSNVBqZGcxZnZzeWpUaUloeGZnY1pCbzNqMVBUeUY3T3otZjBB?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-24T11:37:41+08:00",
+     "description": "伯利恆平安夜迎聖誕 童軍遊行將登場｜原音呈現LIVE  TVBS新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+     }
+    },
+    {
+     "title": "美國假期旅運 紐瓦克機場旅客出行｜原音呈現LIVE",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wdGstWGM4SG9fdFhYSVdENTVzY2NMR3hiUktNOGczdk03QVpHWUY0dTI1R3BHaVdLNmtHSVhweFFPc0V1dkdJQk03SGlrSE44Y1FmalJn?oc=5",
+     "source": "tvbs",
+     "source_name": "TVBS",
+     "published": "2026-12-24T10:34:42+08:00",
+     "description": "美國假期旅運 紐瓦克機場旅客出行｜原音呈現LIVE  TVBS新聞",
+     "metadata": {
+      "schema_version": 1,
+      "author": {
+       "name": null,
+       "source": "unknown"
+      },
+      "acquisition": "gnews",
+      "feed_url": "https://news.google.com/rss/search?q=site:news.tvbs.com.tw%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
      }
     }
    ]
