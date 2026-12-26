@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:23:02.551062+08:00",
+ "generated_at": "2026-12-26T20:26:18.478419+08:00",
  "sources": [
   {
    "id": "cna",
@@ -20,12 +20,10 @@
   {
    "id": "udn",
    "name": "聯合新聞網",
-   "ok": false,
-   "count": 0,
-   "via_fallback": false,
-   "errors": [
-    "fallback: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:udn.com%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-   ]
+   "ok": true,
+   "count": 98,
+   "via_fallback": true,
+   "errors": []
   },
   {
    "id": "ltn",
@@ -71,7 +69,7 @@
    "id": "ebc",
    "name": "東森新聞",
    "ok": true,
-   "count": 11,
+   "count": 12,
    "via_fallback": false,
    "errors": []
   },
